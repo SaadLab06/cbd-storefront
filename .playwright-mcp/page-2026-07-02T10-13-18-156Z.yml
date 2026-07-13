@@ -1,0 +1,2669 @@
+- generic [active] [ref=f2e1]:
+  - paragraph [ref=f2e4]:
+    - strong [ref=f2e5]: 🔥 -20% avec le code SUMMER20 🔥
+  - generic [ref=f2e8]:
+    - link "Icone recherche" [ref=f2e9] [cursor=pointer]
+    - textbox "Chercher" [ref=f2e10]
+    - link "Icone fermer" [ref=f2e11] [cursor=pointer]
+  - banner [ref=f2e12]:
+    - generic [ref=f2e13]:
+      - button "Menu" [ref=f2e14] [cursor=pointer]
+      - link "CBDOO - Boutique CBD en ligne" [ref=f2e19] [cursor=pointer]:
+        - /url: http://localhost:8080/
+        - img "CBDOO - Boutique CBD en ligne" [ref=f2e20]
+      - generic [ref=f2e21]:
+        - link [ref=f2e22] [cursor=pointer]
+        - button "Mon compte" [ref=f2e25] [cursor=pointer]:
+          - link [ref=f2e26]
+        - generic "Panier" [ref=f2e30] [cursor=pointer]:
+          - link [ref=f2e31]
+          - generic [ref=f2e38]: "1"
+    - generic [ref=f2e40]:
+      - generic [ref=f2e41]:
+        - generic [ref=f2e42]: 1 article
+        - link "voir panier" [ref=f2e43] [cursor=pointer]:
+          - /url: http://localhost:8080/cart/
+      - list [ref=f2e44]:
+        - listitem [ref=f2e45]:
+          - generic [ref=f2e46]:
+            - link "G13 HAZE FLEUR DE CBD" [ref=f2e47] [cursor=pointer]:
+              - /url: http://localhost:8080/produit/g13-haze/?attribute_pa_quantite=1-gramme
+              - img "G13 HAZE FLEUR DE CBD" [ref=f2e48]
+            - link "G13 HAZE 1 gramme" [ref=f2e50] [cursor=pointer]:
+              - /url: http://localhost:8080/produit/g13-haze/?attribute_pa_quantite=1-gramme
+              - generic [ref=f2e51]: G13 HAZE
+              - text: 1 gramme
+          - generic [ref=f2e52]:
+            - generic [ref=f2e53]:
+              - generic [ref=f2e54]: 1 ×
+              - generic [ref=f2e55]:
+                - deletion [ref=f2e56]:
+                  - generic [ref=f2e58]: 7,51 €
+                - insertion [ref=f2e59]:
+                  - generic [ref=f2e61]: 4,51 €
+            - link "Remove this item" [ref=f2e62] [cursor=pointer]:
+              - /url: http://localhost:8080/cart/?remove_item=41bc6ce1a51293c7828827d155d52c2d&_wpnonce=bd3cd816cb
+              - text: x
+        - listitem [ref=f2e63]:
+          - generic [ref=f2e64]:
+            - generic [ref=f2e65]: 🎁 - WHITE WIDOW V3 - 2 grammes
+            - generic [ref=f2e66]: 1 × Offert
+        - listitem [ref=f2e67]:
+          - button "Choix du cadeau" [ref=f2e69] [cursor=pointer]
+        - listitem [ref=f2e70]:
+          - generic [ref=f2e71]:
+            - generic [ref=f2e72]: 🎁 - Accessoire surprise
+            - generic [ref=f2e73]: 1 × Offert
+      - paragraph [ref=f2e74]:
+        - generic [ref=f2e75]: 💰 Vous avez économisé
+        - generic [ref=f2e78]: 3,00 €
+      - paragraph [ref=f2e79]:
+        - strong [ref=f2e80]: "Sous-total :"
+        - generic [ref=f2e82]: 4,51 €
+      - link "Commander" [ref=f2e83] [cursor=pointer]:
+        - /url: http://localhost:8080/checkout/
+    - generic [ref=f2e84]:
+      - text: Une question ?
+      - link "06 70 73 89 02" [ref=f2e85] [cursor=pointer]:
+        - /url: tel:+33670738902
+  - main [ref=f2e86]:
+    - generic [ref=f2e89]:
+      - link "image 5 étoiles google merci 97% d’avis 5 étoiles ! Merci pour vos retours ❤️ 100% satisfait ou remboursé !" [ref=f2e92] [cursor=pointer]:
+        - /url: http://localhost:8080/avis/
+        - img "image 5 étoiles google merci" [ref=f2e93]
+        - generic [ref=f2e95]:
+          - paragraph [ref=f2e96]: 97% d’avis 5 étoiles !
+          - paragraph [ref=f2e97]: Merci pour vos retours ❤️
+          - paragraph [ref=f2e98]: 100% satisfait ou remboursé !
+      - generic [ref=f2e103]:
+        - text: Votre boutique CBD en ligne préférée. Le CBD shop où le client est roi !
+        - link "NOS FLEURS DE CBD" [ref=f2e105] [cursor=pointer]:
+          - /url: /produits-CBD/fleurs-de-cbd/
+      - link "image 5 étoiles google merci 97% d’avis 5 étoiles ! Merci pour vos retours ❤️ 100% satisfait ou remboursé !" [ref=f2e108] [cursor=pointer]:
+        - /url: http://localhost:8080/avis/
+        - img "image 5 étoiles google merci" [ref=f2e109]
+        - generic [ref=f2e111]:
+          - paragraph [ref=f2e112]: 97% d’avis 5 étoiles !
+          - paragraph [ref=f2e113]: Merci pour vos retours ❤️
+          - paragraph [ref=f2e114]: 100% satisfait ou remboursé !
+      - generic [ref=f2e119]:
+        - text: Votre boutique CBD en ligne préférée. Le CBD shop où le client est roi !
+        - link "NOS FLEURS DE CBD" [ref=f2e121] [cursor=pointer]:
+          - /url: /produits-CBD/fleurs-de-cbd/
+    - generic [ref=f2e124]:
+      - img [ref=f2e125]
+      - paragraph [ref=f2e126]: LIVRAISON EN 24H OFFERTE DÈS 50€ D’ACHAT
+    - link "SUMMER-RUSH-640x320" [ref=f2e128] [cursor=pointer]:
+      - /url: javascript:void(0)
+      - img "SUMMER-RUSH-640x320" [ref=f2e129]
+    - generic [ref=f2e130]:
+      - generic [ref=f2e131]:
+        - heading "LES BONS PLANS CBDOO" [level=2] [ref=f2e132]
+        - generic [ref=f2e134]:
+          - listitem [ref=f2e136]:
+            - link "🔥 -50% 🔥 SMALL BUD EMERALD JACK FLEUR DE CBD ACHAT FLEURS DE CBD SMALL BUD EMERALD JACK Note 4.50 sur 5 (8 avis) à partir de 1,1 €/g" [ref=f2e137] [cursor=pointer]:
+              - /url: http://localhost:8080/produit/small-bud-emerald-jack/
+              - generic [ref=f2e138]: 🔥 -50% 🔥
+              - img "SMALL BUD EMERALD JACK FLEUR DE CBD" [ref=f2e140]
+              - generic [ref=f2e141]:
+                - generic [ref=f2e142]: ACHAT FLEURS DE CBD
+                - heading "SMALL BUD EMERALD JACK" [level=3] [ref=f2e143]
+                - generic [ref=f2e144]:
+                  - generic [ref=f2e145]:
+                    - img "Note 4.50 sur 5"
+                  - generic [ref=f2e147]: (8 avis)
+                - generic [ref=f2e148]: à partir de 1,1 €/g
+            - generic [ref=f2e149]:
+              - combobox "Choisir une variation" [ref=f2e150]:
+                - option "1g - 2,83 €" [selected]
+                - option "4g - 10,06 €"
+                - option "10g - 22,52 €"
+                - option "20g - 36,29 €"
+                - option "50g - 72,35 €"
+                - option "100g - 109,20 €"
+              - link [ref=f2e151] [cursor=pointer]
+          - listitem [ref=f2e159]:
+            - link "🔥 DÉSTOCKAGE -70% 🔥 HARLEQUIN FLEUR DE CBD ACHAT FLEURS DE CBD HARLEQUIN Note 4.67 sur 5 (12 avis) à partir de 1,3 €/g" [ref=f2e160] [cursor=pointer]:
+              - /url: http://localhost:8080/produit/harlequin/
+              - generic [ref=f2e161]: 🔥 DÉSTOCKAGE -70% 🔥
+              - img "HARLEQUIN FLEUR DE CBD" [ref=f2e163]
+              - generic [ref=f2e164]:
+                - generic [ref=f2e165]: ACHAT FLEURS DE CBD
+                - heading "HARLEQUIN" [level=3] [ref=f2e166]
+                - generic [ref=f2e167]:
+                  - generic [ref=f2e168]:
+                    - img "Note 4.67 sur 5"
+                  - generic [ref=f2e170]: (12 avis)
+                - generic [ref=f2e171]: à partir de 1,3 €/g
+            - generic [ref=f2e172]:
+              - combobox "Choisir une variation" [ref=f2e173]:
+                - option "1g - 2,14 €" [selected]
+                - option "4g - 8,38 €"
+                - option "10g - 18,59 €"
+                - option "20g - 30,87 €"
+                - option "50g - 66,15 €"
+                - option "100g - 126,00 €"
+              - link [ref=f2e174] [cursor=pointer]
+          - listitem [ref=f2e182]:
+            - link "❤️🔥 -55% 🔥❤️ WHITE WIDOW CBD ACHAT FLEURS DE CBD WHITE WIDOW V3 Note 4.82 sur 5 (66 avis) à partir de 1,8 €/g" [ref=f2e183] [cursor=pointer]:
+              - /url: http://localhost:8080/produit/white-widow-3/
+              - generic [ref=f2e184]: ❤️🔥 -55% 🔥❤️
+              - img "WHITE WIDOW CBD" [ref=f2e186]
+              - generic [ref=f2e187]:
+                - generic [ref=f2e188]: ACHAT FLEURS DE CBD
+                - heading "WHITE WIDOW V3" [level=3] [ref=f2e189]
+                - generic [ref=f2e190]:
+                  - generic [ref=f2e191]:
+                    - img "Note 4.82 sur 5"
+                  - generic [ref=f2e193]: (66 avis)
+                - generic [ref=f2e194]: à partir de 1,8 €/g
+            - generic [ref=f2e195]:
+              - combobox "Choisir une variation" [ref=f2e196]:
+                - option "1g - 3,47 €" [selected]
+                - option "4g - 13,07 €"
+                - option "10g - 29,63 €"
+                - option "20g - 45,93 €"
+                - option "50g - 97,67 €"
+                - option "100g - 176,72 €"
+              - link [ref=f2e197] [cursor=pointer]
+          - listitem [ref=f2e205]:
+            - link "🔥 -65% 🔥 TANGERINE DREAM FLEUR DE CBD ACHAT FLEURS DE CBD TANGERINE DREAM Note 4.59 sur 5 (49 avis) à partir de 1,4 €/g" [ref=f2e206] [cursor=pointer]:
+              - /url: http://localhost:8080/produit/tangerine-dream/
+              - generic [ref=f2e207]: 🔥 -65% 🔥
+              - img "TANGERINE DREAM FLEUR DE CBD" [ref=f2e209]
+              - generic [ref=f2e210]:
+                - generic [ref=f2e211]: ACHAT FLEURS DE CBD
+                - heading "TANGERINE DREAM" [level=3] [ref=f2e212]
+                - generic [ref=f2e213]:
+                  - generic [ref=f2e214]:
+                    - img "Note 4.59 sur 5"
+                  - generic [ref=f2e216]: (49 avis)
+                - generic [ref=f2e217]: à partir de 1,4 €/g
+            - generic [ref=f2e218]:
+              - combobox "Choisir une variation" [ref=f2e219]:
+                - option "1g - 2,59 €" [selected]
+                - option "4g - 10,17 €"
+                - option "10g - 22,41 €"
+                - option "20g - 34,93 €"
+                - option "50g - 75,96 €"
+                - option "100g - 137,59 €"
+              - link [ref=f2e220] [cursor=pointer]
+          - listitem [ref=f2e228]:
+            - link "🔥 NOUVEAU LOT -55% 🔥 SMALL BUD OG ACHAT FLEURS DE CBD SMALL BUD OG Note 4.73 sur 5 (11 avis) à partir de 1 €/g" [ref=f2e229] [cursor=pointer]:
+              - /url: http://localhost:8080/produit/small-bud-og/
+              - generic [ref=f2e230]: 🔥 NOUVEAU LOT -55% 🔥
+              - img "SMALL BUD OG" [ref=f2e232]
+              - generic [ref=f2e233]:
+                - generic [ref=f2e234]: ACHAT FLEURS DE CBD
+                - heading "SMALL BUD OG" [level=3] [ref=f2e235]
+                - generic [ref=f2e236]:
+                  - generic [ref=f2e237]:
+                    - img "Note 4.73 sur 5"
+                  - generic [ref=f2e239]: (11 avis)
+                - generic [ref=f2e240]: à partir de 1 €/g
+            - generic [ref=f2e241]:
+              - combobox "Choisir une variation" [ref=f2e242]:
+                - option "1g - 2,54 €" [selected]
+                - option "4g - 9,05 €"
+                - option "10g - 20,27 €"
+                - option "20g - 32,66 €"
+                - option "50g - 65,11 €"
+                - option "100g - 98,28 €"
+              - link [ref=f2e243] [cursor=pointer]
+          - listitem [ref=f2e251]:
+            - link "🔥 DÉSTOCKAGE -75% 🔥 SEED WEED FLEUR DE CBD ACHAT FLEURS DE CBD SEED WEED Note 5.00 sur 5 (9 avis) à partir de 1 €/g" [ref=f2e252] [cursor=pointer]:
+              - /url: http://localhost:8080/produit/seed-weed/
+              - generic [ref=f2e253]: 🔥 DÉSTOCKAGE -75% 🔥
+              - img "SEED WEED FLEUR DE CBD" [ref=f2e255]
+              - generic [ref=f2e256]:
+                - generic [ref=f2e257]: ACHAT FLEURS DE CBD
+                - heading "SEED WEED" [level=3] [ref=f2e258]
+                - generic [ref=f2e259]:
+                  - generic [ref=f2e260]:
+                    - img "Note 5.00 sur 5"
+                  - generic [ref=f2e262]: (9 avis)
+                - generic [ref=f2e263]: à partir de 1 €/g
+            - generic [ref=f2e264]:
+              - combobox "Choisir une variation" [ref=f2e265]:
+                - option "1g - 1,79 €" [selected]
+                - option "4g - 6,98 €"
+                - option "10g - 15,49 €"
+                - option "20g - 25,73 €"
+                - option "50g - 55,13 €"
+                - option "100g - 102,38 €"
+              - link [ref=f2e266] [cursor=pointer]
+          - listitem [ref=f2e274]:
+            - link "🔥 NOUVEAU LOT -15% 🔥 LA CREME HASHICH DE CBD RÉSINES CBD LA CRÈME Note 4.15 sur 5 (27 avis) à partir de 2,7 €/g" [ref=f2e275] [cursor=pointer]:
+              - /url: http://localhost:8080/produit/la-creme/
+              - generic [ref=f2e276]: 🔥 NOUVEAU LOT -15% 🔥
+              - img "LA CREME HASHICH DE CBD" [ref=f2e278]
+              - generic [ref=f2e279]:
+                - generic [ref=f2e280]: RÉSINES CBD
+                - heading "LA CRÈME" [level=3] [ref=f2e281]
+                - generic [ref=f2e282]:
+                  - generic [ref=f2e283]:
+                    - img "Note 4.15 sur 5"
+                  - generic [ref=f2e285]: (27 avis)
+                - generic [ref=f2e286]: à partir de 2,7 €/g
+            - generic [ref=f2e287]:
+              - combobox "Choisir une variation" [ref=f2e288]:
+                - option "1g - 5,19 €" [selected]
+                - option "2g - 8,99 €"
+                - option "4g - 15,71 €"
+                - option "10g - 32,47 €"
+                - option "20g - 59,98 €"
+                - option "50g - 147,26 €"
+                - option "100g - 269,98 €"
+              - link [ref=f2e289] [cursor=pointer]
+          - listitem [ref=f2e297]:
+            - link "🔥 -50% 🔥 SMALL BUD EMERALD JACK FLEUR DE CBD ACHAT FLEURS DE CBD SMALL BUD EMERALD JACK Note 4.50 sur 5 (8 avis) à partir de 1,1 €/g" [ref=f2e298] [cursor=pointer]:
+              - /url: http://localhost:8080/produit/small-bud-emerald-jack/
+              - generic [ref=f2e299]: 🔥 -50% 🔥
+              - img "SMALL BUD EMERALD JACK FLEUR DE CBD" [ref=f2e301]
+              - generic [ref=f2e302]:
+                - generic [ref=f2e303]: ACHAT FLEURS DE CBD
+                - heading "SMALL BUD EMERALD JACK" [level=3] [ref=f2e304]
+                - generic [ref=f2e305]:
+                  - generic [ref=f2e306]:
+                    - img "Note 4.50 sur 5"
+                  - generic [ref=f2e308]: (8 avis)
+                - generic [ref=f2e309]: à partir de 1,1 €/g
+            - generic [ref=f2e310]:
+              - combobox "Choisir une variation" [ref=f2e311]:
+                - option "1g - 2,83 €" [selected]
+                - option "4g - 10,06 €"
+                - option "10g - 22,52 €"
+                - option "20g - 36,29 €"
+                - option "50g - 72,35 €"
+                - option "100g - 109,20 €"
+              - link [ref=f2e312] [cursor=pointer]
+          - listitem [ref=f2e320]:
+            - link "🔥 DÉSTOCKAGE -70% 🔥 HARLEQUIN FLEUR DE CBD ACHAT FLEURS DE CBD HARLEQUIN Note 4.67 sur 5 (12 avis) à partir de 1,3 €/g" [ref=f2e321] [cursor=pointer]:
+              - /url: http://localhost:8080/produit/harlequin/
+              - generic [ref=f2e322]: 🔥 DÉSTOCKAGE -70% 🔥
+              - img "HARLEQUIN FLEUR DE CBD" [ref=f2e324]
+              - generic [ref=f2e325]:
+                - generic [ref=f2e326]: ACHAT FLEURS DE CBD
+                - heading "HARLEQUIN" [level=3] [ref=f2e327]
+                - generic [ref=f2e328]:
+                  - generic [ref=f2e329]:
+                    - img "Note 4.67 sur 5"
+                  - generic [ref=f2e331]: (12 avis)
+                - generic [ref=f2e332]: à partir de 1,3 €/g
+            - generic [ref=f2e333]:
+              - combobox "Choisir une variation" [ref=f2e334]:
+                - option "1g - 2,14 €" [selected]
+                - option "4g - 8,38 €"
+                - option "10g - 18,59 €"
+                - option "20g - 30,87 €"
+                - option "50g - 66,15 €"
+                - option "100g - 126,00 €"
+              - link [ref=f2e335] [cursor=pointer]
+          - listitem [ref=f2e343]:
+            - link "❤️🔥 -55% 🔥❤️ WHITE WIDOW CBD ACHAT FLEURS DE CBD WHITE WIDOW V3 Note 4.82 sur 5 (66 avis) à partir de 1,8 €/g" [ref=f2e344] [cursor=pointer]:
+              - /url: http://localhost:8080/produit/white-widow-3/
+              - generic [ref=f2e345]: ❤️🔥 -55% 🔥❤️
+              - img "WHITE WIDOW CBD" [ref=f2e347]
+              - generic [ref=f2e348]:
+                - generic [ref=f2e349]: ACHAT FLEURS DE CBD
+                - heading "WHITE WIDOW V3" [level=3] [ref=f2e350]
+                - generic [ref=f2e351]:
+                  - generic [ref=f2e352]:
+                    - img "Note 4.82 sur 5"
+                  - generic [ref=f2e354]: (66 avis)
+                - generic [ref=f2e355]: à partir de 1,8 €/g
+            - generic [ref=f2e356]:
+              - combobox "Choisir une variation" [ref=f2e357]:
+                - option "1g - 3,47 €" [selected]
+                - option "4g - 13,07 €"
+                - option "10g - 29,63 €"
+                - option "20g - 45,93 €"
+                - option "50g - 97,67 €"
+                - option "100g - 176,72 €"
+              - link [ref=f2e358] [cursor=pointer]
+          - listitem [ref=f2e366]:
+            - link "🔥 -65% 🔥 TANGERINE DREAM FLEUR DE CBD ACHAT FLEURS DE CBD TANGERINE DREAM Note 4.59 sur 5 (49 avis) à partir de 1,4 €/g" [ref=f2e367] [cursor=pointer]:
+              - /url: http://localhost:8080/produit/tangerine-dream/
+              - generic [ref=f2e368]: 🔥 -65% 🔥
+              - img "TANGERINE DREAM FLEUR DE CBD" [ref=f2e370]
+              - generic [ref=f2e371]:
+                - generic [ref=f2e372]: ACHAT FLEURS DE CBD
+                - heading "TANGERINE DREAM" [level=3] [ref=f2e373]
+                - generic [ref=f2e374]:
+                  - generic [ref=f2e375]:
+                    - img "Note 4.59 sur 5"
+                  - generic [ref=f2e377]: (49 avis)
+                - generic [ref=f2e378]: à partir de 1,4 €/g
+            - generic [ref=f2e379]:
+              - combobox "Choisir une variation" [ref=f2e380]:
+                - option "1g - 2,59 €" [selected]
+                - option "4g - 10,17 €"
+                - option "10g - 22,41 €"
+                - option "20g - 34,93 €"
+                - option "50g - 75,96 €"
+                - option "100g - 137,59 €"
+              - link [ref=f2e381] [cursor=pointer]
+      - generic [ref=f2e388]:
+        - heading "NOUVEAUTÉS" [level=2] [ref=f2e389]:
+          - link "NOUVEAUTÉS" [ref=f2e390] [cursor=pointer]:
+            - /url: http://localhost:8080/produits-CBD/fleurs-de-cbd/
+        - generic [ref=f2e392]:
+          - listitem [ref=f2e394]:
+            - link "🔥 -25% 🔥 BIG DADDY FLEUR DE CBD HYDROPONIQUE CBD HYDROPONIQUE BIG DADDY Note 5.00 sur 5 (2 avis) à partir de 4,8 €/g" [ref=f2e395] [cursor=pointer]:
+              - /url: http://localhost:8080/produit/big-daddy/
+              - generic [ref=f2e396]: 🔥 -25% 🔥
+              - img "BIG DADDY FLEUR DE CBD HYDROPONIQUE" [ref=f2e398]
+              - generic [ref=f2e399]:
+                - generic [ref=f2e400]: CBD HYDROPONIQUE
+                - heading "BIG DADDY" [level=3] [ref=f2e401]
+                - generic [ref=f2e402]:
+                  - generic [ref=f2e403]:
+                    - img "Note 5.00 sur 5"
+                  - generic [ref=f2e405]: (2 avis)
+                - generic [ref=f2e406]: à partir de 4,8 €/g
+            - generic [ref=f2e407]:
+              - combobox "Choisir une variation" [ref=f2e408]:
+                - option "1g - 8,08 €" [selected]
+                - option "4g - 27,98 €"
+                - option "10g - 59,23 €"
+                - option "20g - 109,55 €"
+                - option "50g - 248,06 €"
+                - option "100g - 476,44 €"
+              - link [ref=f2e409] [cursor=pointer]
+          - listitem [ref=f2e417]:
+            - link "🔥 NOUVEAUTÉ - 30% 🔥 POLLEN CBG RÉSINES CBD DRY POLLEN CBG à partir de 2,9 €/g" [ref=f2e418] [cursor=pointer]:
+              - /url: http://localhost:8080/produit/dry-pollen-cbg/
+              - generic [ref=f2e419]: 🔥 NOUVEAUTÉ - 30% 🔥
+              - img "POLLEN CBG" [ref=f2e421]
+              - generic [ref=f2e422]:
+                - generic [ref=f2e423]: RÉSINES CBD
+                - heading "DRY POLLEN CBG" [level=3] [ref=f2e424]
+                - generic [ref=f2e425]: à partir de 2,9 €/g
+            - generic [ref=f2e426]:
+              - combobox "Choisir une variation" [ref=f2e427]:
+                - option "1g - 6,03 €" [selected]
+                - option "2g - 10,54 €"
+                - option "4g - 18,11 €"
+                - option "10g - 37,75 €"
+                - option "20g - 70,39 €"
+                - option "50g - 162,05 €"
+                - option "100g - 293,88 €"
+              - link [ref=f2e428] [cursor=pointer]
+          - listitem [ref=f2e436]:
+            - link "🔥 NOUVEAUTÉ - 30% 🔥 CALI KIEF POLLEN DE CBD RÉSINES CBD CALI KIEF à partir de 2,9 €/g" [ref=f2e437] [cursor=pointer]:
+              - /url: http://localhost:8080/produit/cali-kief/
+              - generic [ref=f2e438]: 🔥 NOUVEAUTÉ - 30% 🔥
+              - img "CALI KIEF POLLEN DE CBD" [ref=f2e440]
+              - generic [ref=f2e441]:
+                - generic [ref=f2e442]: RÉSINES CBD
+                - heading "CALI KIEF" [level=3] [ref=f2e443]
+                - generic [ref=f2e444]: à partir de 2,9 €/g
+            - generic [ref=f2e445]:
+              - combobox "Choisir une variation" [ref=f2e446]:
+                - option "1g - 6,03 €" [selected]
+                - option "2g - 10,54 €"
+                - option "4g - 18,11 €"
+                - option "10g - 37,75 €"
+                - option "20g - 70,39 €"
+                - option "50g - 162,05 €"
+                - option "100g - 293,88 €"
+              - link [ref=f2e447] [cursor=pointer]
+          - listitem [ref=f2e455]:
+            - link "🔥 -40% 🔥 STRAWBERRY FLEUR DE CBD ACHAT FLEURS DE CBD STRAWBERRY Note 4.50 sur 5 (4 avis) à partir de 2,6 €/g" [ref=f2e456] [cursor=pointer]:
+              - /url: http://localhost:8080/produit/strawberry/
+              - generic [ref=f2e457]: 🔥 -40% 🔥
+              - img "STRAWBERRY FLEUR DE CBD" [ref=f2e459]
+              - generic [ref=f2e460]:
+                - generic [ref=f2e461]: ACHAT FLEURS DE CBD
+                - heading "STRAWBERRY" [level=3] [ref=f2e462]
+                - generic [ref=f2e463]:
+                  - generic [ref=f2e464]:
+                    - img "Note 4.50 sur 5"
+                  - generic [ref=f2e466]: (4 avis)
+                - generic [ref=f2e467]: à partir de 2,6 €/g
+            - generic [ref=f2e468]:
+              - combobox "Choisir une variation" [ref=f2e469]:
+                - option "1g - 4,93 €" [selected]
+                - option "4g - 18,77 €"
+                - option "10g - 40,89 €"
+                - option "20g - 66,68 €"
+                - option "50g - 140,24 €"
+                - option "100g - 255,53 €"
+              - link [ref=f2e470] [cursor=pointer]
+          - listitem [ref=f2e478]:
+            - link "🔥 NOUVEAU LOT -30% 🔥 DRY POLLEN DE CBD RÉSINES CBD DRY POLLEN à partir de 3,7 €/g" [ref=f2e479] [cursor=pointer]:
+              - /url: http://localhost:8080/produit/dry-pollen/
+              - generic [ref=f2e480]: 🔥 NOUVEAU LOT -30% 🔥
+              - img "DRY POLLEN DE CBD" [ref=f2e482]
+              - generic [ref=f2e483]:
+                - generic [ref=f2e484]: RÉSINES CBD
+                - heading "DRY POLLEN" [level=3] [ref=f2e485]
+                - generic [ref=f2e486]: à partir de 3,7 €/g
+            - generic [ref=f2e487]:
+              - combobox "Choisir une variation" [ref=f2e488]:
+                - option "1g - 7,54 €" [selected]
+                - option "2g - 13,99 €"
+                - option "4g - 25,87 €"
+                - option "10g - 55,06 €"
+                - option "20g - 92,61 €"
+                - option "50g - 202,57 €"
+                - option "100g - 367,35 €"
+              - link [ref=f2e489] [cursor=pointer]
+          - listitem [ref=f2e497]:
+            - link "🔥 -25% 🔥 TROPICAL BREEZE FLEUR DE CBD HYDROPONIQUE CBD HYDROPONIQUE TROPICAL BREEZE Note 4.53 sur 5 (15 avis) à partir de 4,3 €/g" [ref=f2e498] [cursor=pointer]:
+              - /url: http://localhost:8080/produit/tropical-breeze/
+              - generic [ref=f2e499]: 🔥 -25% 🔥
+              - img "TROPICAL BREEZE FLEUR DE CBD HYDROPONIQUE" [ref=f2e501]
+              - generic [ref=f2e502]:
+                - generic [ref=f2e503]: CBD HYDROPONIQUE
+                - heading "TROPICAL BREEZE" [level=3] [ref=f2e504]
+                - generic [ref=f2e505]:
+                  - generic [ref=f2e506]:
+                    - img "Note 4.53 sur 5"
+                  - generic [ref=f2e508]: (15 avis)
+                - generic [ref=f2e509]: à partir de 4,3 €/g
+            - generic [ref=f2e510]:
+              - combobox "Choisir une variation" [ref=f2e511]:
+                - option "1g - 7,09 €" [selected]
+                - option "4g - 25,20 €"
+                - option "10g - 54,34 €"
+                - option "20g - 102,38 €"
+                - option "50g - 236,25 €"
+                - option "100g - 433,13 €"
+              - link [ref=f2e512] [cursor=pointer]
+          - listitem [ref=f2e520]:
+            - link "🔥 NOUVEAUTÉ - 30% 🔥 SWEET GOLD POLLEN DE CBD RÉSINES CBD SWEET GOLD POLLEN Note 5.00 sur 5 (1 avis) à partir de 2,9 €/g" [ref=f2e521] [cursor=pointer]:
+              - /url: http://localhost:8080/produit/sweet-gold-pollen/
+              - generic [ref=f2e522]: 🔥 NOUVEAUTÉ - 30% 🔥
+              - img "SWEET GOLD POLLEN DE CBD" [ref=f2e524]
+              - generic [ref=f2e525]:
+                - generic [ref=f2e526]: RÉSINES CBD
+                - heading "SWEET GOLD POLLEN" [level=3] [ref=f2e527]
+                - generic [ref=f2e528]:
+                  - generic [ref=f2e529]:
+                    - img "Note 5.00 sur 5"
+                  - generic [ref=f2e531]: (1 avis)
+                - generic [ref=f2e532]: à partir de 2,9 €/g
+            - generic [ref=f2e533]:
+              - combobox "Choisir une variation" [ref=f2e534]:
+                - option "1g - 6,03 €" [selected]
+                - option "2g - 10,54 €"
+                - option "4g - 18,11 €"
+                - option "10g - 37,75 €"
+                - option "20g - 70,39 €"
+                - option "50g - 162,05 €"
+                - option "100g - 293,88 €"
+              - link [ref=f2e535] [cursor=pointer]
+          - listitem [ref=f2e543]:
+            - link "🔥 DÉSTOCKAGE FLEUR SÈCHE -70% 🔥 mobydick FLEUR DE CBD ACHAT FLEURS DE CBD MOBYDICK Note 4.96 sur 5 (46 avis) à partir de 1,1 €/g" [ref=f2e544] [cursor=pointer]:
+              - /url: http://localhost:8080/produit/mobydick/
+              - generic [ref=f2e545]: 🔥 DÉSTOCKAGE FLEUR SÈCHE -70% 🔥
+              - img "mobydick FLEUR DE CBD" [ref=f2e547]
+              - generic [ref=f2e548]:
+                - generic [ref=f2e549]: ACHAT FLEURS DE CBD
+                - heading "MOBYDICK" [level=3] [ref=f2e550]
+                - generic [ref=f2e551]:
+                  - generic [ref=f2e552]:
+                    - img "Note 4.96 sur 5"
+                  - generic [ref=f2e554]: (46 avis)
+                - generic [ref=f2e555]: à partir de 1,1 €/g
+            - generic [ref=f2e556]:
+              - combobox "Choisir une variation" [ref=f2e557]:
+                - option "1g - 2,01 €" [selected]
+                - option "4g - 7,78 €"
+                - option "10g - 17,96 €"
+                - option "20g - 28,35 €"
+                - option "50g - 59,85 €"
+                - option "100g - 110,25 €"
+              - link [ref=f2e558] [cursor=pointer]
+          - listitem [ref=f2e566]:
+            - link "🔥 NOUVEAUTÉ -60% 🔥 WATERMELON HAZE FLEUR DE CBD ACHAT FLEURS DE CBD WATERMELON HAZE Note 5.00 sur 5 (1 avis) à partir de 1,6 €/g" [ref=f2e567] [cursor=pointer]:
+              - /url: http://localhost:8080/produit/watermelon-haze-fleur-de-cbd/
+              - generic [ref=f2e568]: 🔥 NOUVEAUTÉ -60% 🔥
+              - img "WATERMELON HAZE FLEUR DE CBD" [ref=f2e570]
+              - generic [ref=f2e571]:
+                - generic [ref=f2e572]: ACHAT FLEURS DE CBD
+                - heading "WATERMELON HAZE" [level=3] [ref=f2e573]
+                - generic [ref=f2e574]:
+                  - generic [ref=f2e575]:
+                    - img "Note 5.00 sur 5"
+                  - generic [ref=f2e577]: (1 avis)
+                - generic [ref=f2e578]: à partir de 1,6 €/g
+            - generic [ref=f2e579]:
+              - combobox "Choisir une variation" [ref=f2e580]:
+                - option "1g - 2,96 €" [selected]
+                - option "4g - 11,62 €"
+                - option "10g - 25,62 €"
+                - option "20g - 39,92 €"
+                - option "50g - 86,82 €"
+                - option "100g - 157,25 €"
+              - link [ref=f2e581] [cursor=pointer]
+          - listitem [ref=f2e589]:
+            - link "🔥 -25% 🔥 BIG DADDY FLEUR DE CBD HYDROPONIQUE CBD HYDROPONIQUE BIG DADDY Note 5.00 sur 5 (2 avis) à partir de 4,8 €/g" [ref=f2e590] [cursor=pointer]:
+              - /url: http://localhost:8080/produit/big-daddy/
+              - generic [ref=f2e591]: 🔥 -25% 🔥
+              - img "BIG DADDY FLEUR DE CBD HYDROPONIQUE" [ref=f2e593]
+              - generic [ref=f2e594]:
+                - generic [ref=f2e595]: CBD HYDROPONIQUE
+                - heading "BIG DADDY" [level=3] [ref=f2e596]
+                - generic [ref=f2e597]:
+                  - generic [ref=f2e598]:
+                    - img "Note 5.00 sur 5"
+                  - generic [ref=f2e600]: (2 avis)
+                - generic [ref=f2e601]: à partir de 4,8 €/g
+            - generic [ref=f2e602]:
+              - combobox "Choisir une variation" [ref=f2e603]:
+                - option "1g - 8,08 €" [selected]
+                - option "4g - 27,98 €"
+                - option "10g - 59,23 €"
+                - option "20g - 109,55 €"
+                - option "50g - 248,06 €"
+                - option "100g - 476,44 €"
+              - link [ref=f2e604] [cursor=pointer]
+          - listitem [ref=f2e612]:
+            - link "🔥 NOUVEAUTÉ - 30% 🔥 POLLEN CBG RÉSINES CBD DRY POLLEN CBG à partir de 2,9 €/g" [ref=f2e613] [cursor=pointer]:
+              - /url: http://localhost:8080/produit/dry-pollen-cbg/
+              - generic [ref=f2e614]: 🔥 NOUVEAUTÉ - 30% 🔥
+              - img "POLLEN CBG" [ref=f2e616]
+              - generic [ref=f2e617]:
+                - generic [ref=f2e618]: RÉSINES CBD
+                - heading "DRY POLLEN CBG" [level=3] [ref=f2e619]
+                - generic [ref=f2e620]: à partir de 2,9 €/g
+            - generic [ref=f2e621]:
+              - combobox "Choisir une variation" [ref=f2e622]:
+                - option "1g - 6,03 €" [selected]
+                - option "2g - 10,54 €"
+                - option "4g - 18,11 €"
+                - option "10g - 37,75 €"
+                - option "20g - 70,39 €"
+                - option "50g - 162,05 €"
+                - option "100g - 293,88 €"
+              - link [ref=f2e623] [cursor=pointer]
+          - listitem [ref=f2e631]:
+            - link "🔥 NOUVEAUTÉ - 30% 🔥 CALI KIEF POLLEN DE CBD RÉSINES CBD CALI KIEF à partir de 2,9 €/g" [ref=f2e632] [cursor=pointer]:
+              - /url: http://localhost:8080/produit/cali-kief/
+              - generic [ref=f2e633]: 🔥 NOUVEAUTÉ - 30% 🔥
+              - img "CALI KIEF POLLEN DE CBD" [ref=f2e635]
+              - generic [ref=f2e636]:
+                - generic [ref=f2e637]: RÉSINES CBD
+                - heading "CALI KIEF" [level=3] [ref=f2e638]
+                - generic [ref=f2e639]: à partir de 2,9 €/g
+            - generic [ref=f2e640]:
+              - combobox "Choisir une variation" [ref=f2e641]:
+                - option "1g - 6,03 €" [selected]
+                - option "2g - 10,54 €"
+                - option "4g - 18,11 €"
+                - option "10g - 37,75 €"
+                - option "20g - 70,39 €"
+                - option "50g - 162,05 €"
+                - option "100g - 293,88 €"
+              - link [ref=f2e642] [cursor=pointer]
+          - listitem [ref=f2e650]:
+            - link "🔥 -40% 🔥 STRAWBERRY FLEUR DE CBD ACHAT FLEURS DE CBD STRAWBERRY Note 4.50 sur 5 (4 avis) à partir de 2,6 €/g" [ref=f2e651] [cursor=pointer]:
+              - /url: http://localhost:8080/produit/strawberry/
+              - generic [ref=f2e652]: 🔥 -40% 🔥
+              - img "STRAWBERRY FLEUR DE CBD" [ref=f2e654]
+              - generic [ref=f2e655]:
+                - generic [ref=f2e656]: ACHAT FLEURS DE CBD
+                - heading "STRAWBERRY" [level=3] [ref=f2e657]
+                - generic [ref=f2e658]:
+                  - generic [ref=f2e659]:
+                    - img "Note 4.50 sur 5"
+                  - generic [ref=f2e661]: (4 avis)
+                - generic [ref=f2e662]: à partir de 2,6 €/g
+            - generic [ref=f2e663]:
+              - combobox "Choisir une variation" [ref=f2e664]:
+                - option "1g - 4,93 €" [selected]
+                - option "4g - 18,77 €"
+                - option "10g - 40,89 €"
+                - option "20g - 66,68 €"
+                - option "50g - 140,24 €"
+                - option "100g - 255,53 €"
+              - link [ref=f2e665] [cursor=pointer]
+      - generic [ref=f2e672]:
+        - heading "NOS FLEURS CBD PRÉFÉRÉES" [level=2] [ref=f2e673]:
+          - link "NOS FLEURS CBD PRÉFÉRÉES" [ref=f2e674] [cursor=pointer]:
+            - /url: http://localhost:8080/produits-CBD/fleurs-de-cbd/
+        - generic [ref=f2e676]:
+          - listitem [ref=f2e678]:
+            - link "🔥 -30% 🔥 Blue Sherbet etoile premium cbd ACHAT FLEURS DE CBD BLUE SHERBET Note 4.67 sur 5 (15 avis) à partir de 3,5 €/g" [ref=f2e679] [cursor=pointer]:
+              - /url: http://localhost:8080/produit/blue-sherbet/
+              - generic [ref=f2e680]: 🔥 -30% 🔥
+              - generic [ref=f2e681]:
+                - img "Blue Sherbet" [ref=f2e682]
+                - img "etoile premium cbd" [ref=f2e684]
+              - generic [ref=f2e685]:
+                - generic [ref=f2e686]: ACHAT FLEURS DE CBD
+                - heading "BLUE SHERBET" [level=3] [ref=f2e687]
+                - generic [ref=f2e688]:
+                  - generic [ref=f2e689]:
+                    - img "Note 4.67 sur 5"
+                  - generic [ref=f2e691]: (15 avis)
+                - generic [ref=f2e692]: à partir de 3,5 €/g
+            - generic [ref=f2e693]:
+              - combobox "Choisir une variation" [ref=f2e694]:
+                - option "1g - 6,76 €" [selected]
+                - option "4g - 22,31 €"
+                - option "10g - 51,74 €"
+                - option "20g - 93,67 €"
+                - option "50g - 194,78 €"
+                - option "100g - 351,62 €"
+              - link [ref=f2e695] [cursor=pointer]
+          - listitem [ref=f2e703]:
+            - link "🔥 -40% 🔥 CANDY OG FLEUR DE CBD ACHAT FLEURS DE CBD CANDY OG Note 5.00 sur 5 (2 avis) à partir de 3 €/g" [ref=f2e704] [cursor=pointer]:
+              - /url: http://localhost:8080/produit/candy-og/
+              - generic [ref=f2e705]: 🔥 -40% 🔥
+              - img "CANDY OG FLEUR DE CBD" [ref=f2e707]
+              - generic [ref=f2e708]:
+                - generic [ref=f2e709]: ACHAT FLEURS DE CBD
+                - heading "CANDY OG" [level=3] [ref=f2e710]
+                - generic [ref=f2e711]:
+                  - generic [ref=f2e712]:
+                    - img "Note 5.00 sur 5"
+                  - generic [ref=f2e714]: (2 avis)
+                - generic [ref=f2e715]: à partir de 3 €/g
+            - generic [ref=f2e716]:
+              - combobox "Choisir une variation" [ref=f2e717]:
+                - option "1g - 5,80 €" [selected]
+                - option "4g - 19,76 €"
+                - option "10g - 44,35 €"
+                - option "20g - 80,29 €"
+                - option "50g - 166,95 €"
+                - option "100g - 301,39 €"
+              - link [ref=f2e718] [cursor=pointer]
+          - listitem [ref=f2e726]:
+            - link "❤️🔥 -40% 🔥❤️ BUBBLEGUM FLEUR DE CBD ACHAT FLEURS DE CBD BUBBLEGUM Note 4.75 sur 5 (32 avis) à partir de 2,6 €/g" [ref=f2e727] [cursor=pointer]:
+              - /url: http://localhost:8080/produit/bubblegum/
+              - generic [ref=f2e728]: ❤️🔥 -40% 🔥❤️
+              - img "BUBBLEGUM FLEUR DE CBD" [ref=f2e730]
+              - generic [ref=f2e731]:
+                - generic [ref=f2e732]: ACHAT FLEURS DE CBD
+                - heading "BUBBLEGUM" [level=3] [ref=f2e733]
+                - generic [ref=f2e734]:
+                  - generic [ref=f2e735]:
+                    - img "Note 4.75 sur 5"
+                  - generic [ref=f2e737]: (32 avis)
+                - generic [ref=f2e738]: à partir de 2,6 €/g
+            - generic [ref=f2e739]:
+              - combobox "Choisir une variation" [ref=f2e740]:
+                - option "1g - 4,93 €" [selected]
+                - option "4g - 18,77 €"
+                - option "10g - 40,89 €"
+                - option "20g - 66,68 €"
+                - option "50g - 140,24 €"
+                - option "100g - 255,53 €"
+              - link [ref=f2e741] [cursor=pointer]
+          - listitem [ref=f2e749]:
+            - link "❤️🔥 -25% 🔥❤️ AMNESIA FLEUR DE CBD ACHAT FLEURS DE CBD AMNESIA HAZE Note 4.88 sur 5 (25 avis) à partir de 2,9 €/g" [ref=f2e750] [cursor=pointer]:
+              - /url: http://localhost:8080/produit/amnesia-haze/
+              - generic [ref=f2e751]: ❤️🔥 -25% 🔥❤️
+              - img "AMNESIA FLEUR DE CBD" [ref=f2e753]
+              - generic [ref=f2e754]:
+                - generic [ref=f2e755]: ACHAT FLEURS DE CBD
+                - heading "AMNESIA HAZE" [level=3] [ref=f2e756]
+                - generic [ref=f2e757]:
+                  - generic [ref=f2e758]:
+                    - img "Note 4.88 sur 5"
+                  - generic [ref=f2e760]: (25 avis)
+                - generic [ref=f2e761]: à partir de 2,9 €/g
+            - generic [ref=f2e762]:
+              - combobox "Choisir une variation" [ref=f2e763]:
+                - option "1g - 5,78 €" [selected]
+                - option "4g - 21,78 €"
+                - option "10g - 49,38 €"
+                - option "20g - 76,55 €"
+                - option "50g - 162,78 €"
+                - option "100g - 294,84 €"
+              - link [ref=f2e764] [cursor=pointer]
+          - listitem [ref=f2e772]:
+            - link "❤️🔥 -35% 🔥❤️ PINEAPPLE - FLEUR - CBD ACHAT FLEURS DE CBD PINEAPPLE Note 4.38 sur 5 (26 avis) à partir de 2,6 €/g" [ref=f2e773] [cursor=pointer]:
+              - /url: http://localhost:8080/produit/pineapple/
+              - generic [ref=f2e774]: ❤️🔥 -35% 🔥❤️
+              - img "PINEAPPLE - FLEUR - CBD" [ref=f2e776]
+              - generic [ref=f2e777]:
+                - generic [ref=f2e778]: ACHAT FLEURS DE CBD
+                - heading "PINEAPPLE" [level=3] [ref=f2e779]
+                - generic [ref=f2e780]:
+                  - generic [ref=f2e781]:
+                    - img "Note 4.38 sur 5"
+                  - generic [ref=f2e783]: (26 avis)
+                - generic [ref=f2e784]: à partir de 2,6 €/g
+            - generic [ref=f2e785]:
+              - combobox "Choisir une variation" [ref=f2e786]:
+                - option "1g - 5,01 €" [selected]
+                - option "4g - 18,89 €"
+                - option "10g - 42,80 €"
+                - option "20g - 66,34 €"
+                - option "50g - 141,08 €"
+                - option "100g - 255,53 €"
+              - link [ref=f2e787] [cursor=pointer]
+          - listitem [ref=f2e795]:
+            - link "🔥 -30% 🔥 Blue Sherbet etoile premium cbd ACHAT FLEURS DE CBD BLUE SHERBET Note 4.67 sur 5 (15 avis) à partir de 3,5 €/g" [ref=f2e796] [cursor=pointer]:
+              - /url: http://localhost:8080/produit/blue-sherbet/
+              - generic [ref=f2e797]: 🔥 -30% 🔥
+              - generic [ref=f2e798]:
+                - img "Blue Sherbet" [ref=f2e799]
+                - img "etoile premium cbd" [ref=f2e801]
+              - generic [ref=f2e802]:
+                - generic [ref=f2e803]: ACHAT FLEURS DE CBD
+                - heading "BLUE SHERBET" [level=3] [ref=f2e804]
+                - generic [ref=f2e805]:
+                  - generic [ref=f2e806]:
+                    - img "Note 4.67 sur 5"
+                  - generic [ref=f2e808]: (15 avis)
+                - generic [ref=f2e809]: à partir de 3,5 €/g
+            - generic [ref=f2e810]:
+              - combobox "Choisir une variation" [ref=f2e811]:
+                - option "1g - 6,76 €" [selected]
+                - option "4g - 22,31 €"
+                - option "10g - 51,74 €"
+                - option "20g - 93,67 €"
+                - option "50g - 194,78 €"
+                - option "100g - 351,62 €"
+              - link [ref=f2e812] [cursor=pointer]
+          - listitem [ref=f2e820]:
+            - link "🔥 -40% 🔥 CANDY OG FLEUR DE CBD ACHAT FLEURS DE CBD CANDY OG Note 5.00 sur 5 (2 avis) à partir de 3 €/g" [ref=f2e821] [cursor=pointer]:
+              - /url: http://localhost:8080/produit/candy-og/
+              - generic [ref=f2e822]: 🔥 -40% 🔥
+              - img "CANDY OG FLEUR DE CBD" [ref=f2e824]
+              - generic [ref=f2e825]:
+                - generic [ref=f2e826]: ACHAT FLEURS DE CBD
+                - heading "CANDY OG" [level=3] [ref=f2e827]
+                - generic [ref=f2e828]:
+                  - generic [ref=f2e829]:
+                    - img "Note 5.00 sur 5"
+                  - generic [ref=f2e831]: (2 avis)
+                - generic [ref=f2e832]: à partir de 3 €/g
+            - generic [ref=f2e833]:
+              - combobox "Choisir une variation" [ref=f2e834]:
+                - option "1g - 5,80 €" [selected]
+                - option "4g - 19,76 €"
+                - option "10g - 44,35 €"
+                - option "20g - 80,29 €"
+                - option "50g - 166,95 €"
+                - option "100g - 301,39 €"
+              - link [ref=f2e835] [cursor=pointer]
+          - listitem [ref=f2e843]:
+            - link "❤️🔥 -40% 🔥❤️ BUBBLEGUM FLEUR DE CBD ACHAT FLEURS DE CBD BUBBLEGUM Note 4.75 sur 5 (32 avis) à partir de 2,6 €/g" [ref=f2e844] [cursor=pointer]:
+              - /url: http://localhost:8080/produit/bubblegum/
+              - generic [ref=f2e845]: ❤️🔥 -40% 🔥❤️
+              - img "BUBBLEGUM FLEUR DE CBD" [ref=f2e847]
+              - generic [ref=f2e848]:
+                - generic [ref=f2e849]: ACHAT FLEURS DE CBD
+                - heading "BUBBLEGUM" [level=3] [ref=f2e850]
+                - generic [ref=f2e851]:
+                  - generic [ref=f2e852]:
+                    - img "Note 4.75 sur 5"
+                  - generic [ref=f2e854]: (32 avis)
+                - generic [ref=f2e855]: à partir de 2,6 €/g
+            - generic [ref=f2e856]:
+              - combobox "Choisir une variation" [ref=f2e857]:
+                - option "1g - 4,93 €" [selected]
+                - option "4g - 18,77 €"
+                - option "10g - 40,89 €"
+                - option "20g - 66,68 €"
+                - option "50g - 140,24 €"
+                - option "100g - 255,53 €"
+              - link [ref=f2e858] [cursor=pointer]
+          - listitem [ref=f2e866]:
+            - link "❤️🔥 -25% 🔥❤️ AMNESIA FLEUR DE CBD ACHAT FLEURS DE CBD AMNESIA HAZE Note 4.88 sur 5 (25 avis) à partir de 2,9 €/g" [ref=f2e867] [cursor=pointer]:
+              - /url: http://localhost:8080/produit/amnesia-haze/
+              - generic [ref=f2e868]: ❤️🔥 -25% 🔥❤️
+              - img "AMNESIA FLEUR DE CBD" [ref=f2e870]
+              - generic [ref=f2e871]:
+                - generic [ref=f2e872]: ACHAT FLEURS DE CBD
+                - heading "AMNESIA HAZE" [level=3] [ref=f2e873]
+                - generic [ref=f2e874]:
+                  - generic [ref=f2e875]:
+                    - img "Note 4.88 sur 5"
+                  - generic [ref=f2e877]: (25 avis)
+                - generic [ref=f2e878]: à partir de 2,9 €/g
+            - generic [ref=f2e879]:
+              - combobox "Choisir une variation" [ref=f2e880]:
+                - option "1g - 5,78 €" [selected]
+                - option "4g - 21,78 €"
+                - option "10g - 49,38 €"
+                - option "20g - 76,55 €"
+                - option "50g - 162,78 €"
+                - option "100g - 294,84 €"
+              - link [ref=f2e881] [cursor=pointer]
+      - generic [ref=f2e888]:
+        - heading "NOS RÉSINES CBD PRÉFÉRÉES" [level=2] [ref=f2e889]:
+          - link "NOS RÉSINES CBD PRÉFÉRÉES" [ref=f2e890] [cursor=pointer]:
+            - /url: http://localhost:8080/produits-CBD/resines-cbd/
+        - generic [ref=f2e892]:
+          - listitem [ref=f2e894]:
+            - link "🔥 NOUVEAU LOT -15% 🔥 LA CREME HASHICH DE CBD RÉSINES CBD LA CRÈME Note 4.15 sur 5 (27 avis) à partir de 2,7 €/g" [ref=f2e895] [cursor=pointer]:
+              - /url: http://localhost:8080/produit/la-creme/
+              - generic [ref=f2e896]: 🔥 NOUVEAU LOT -15% 🔥
+              - img "LA CREME HASHICH DE CBD" [ref=f2e898]
+              - generic [ref=f2e899]:
+                - generic [ref=f2e900]: RÉSINES CBD
+                - heading "LA CRÈME" [level=3] [ref=f2e901]
+                - generic [ref=f2e902]:
+                  - generic [ref=f2e903]:
+                    - img "Note 4.15 sur 5"
+                  - generic [ref=f2e905]: (27 avis)
+                - generic [ref=f2e906]: à partir de 2,7 €/g
+            - generic [ref=f2e907]:
+              - combobox "Choisir une variation" [ref=f2e908]:
+                - option "1g - 5,19 €" [selected]
+                - option "2g - 8,99 €"
+                - option "4g - 15,71 €"
+                - option "10g - 32,47 €"
+                - option "20g - 59,98 €"
+                - option "50g - 147,26 €"
+                - option "100g - 269,98 €"
+              - link [ref=f2e909] [cursor=pointer]
+          - listitem [ref=f2e917]:
+            - link "🔥 DE RETOUR -30% 🔥 MOROCCAN POLLEN MOUSSEUX Résine CBD RÉSINES CBD MOROCCAN POLLEN Note 4.42 sur 5 (19 avis) à partir de 2,9 €/g" [ref=f2e918] [cursor=pointer]:
+              - /url: http://localhost:8080/produit/moroccan-pollen/
+              - generic [ref=f2e919]: 🔥 DE RETOUR -30% 🔥
+              - img "MOROCCAN POLLEN MOUSSEUX Résine CBD" [ref=f2e921]
+              - generic [ref=f2e922]:
+                - generic [ref=f2e923]: RÉSINES CBD
+                - heading "MOROCCAN POLLEN" [level=3] [ref=f2e924]
+                - generic [ref=f2e925]:
+                  - generic [ref=f2e926]:
+                    - img "Note 4.42 sur 5"
+                  - generic [ref=f2e928]: (19 avis)
+                - generic [ref=f2e929]: à partir de 2,9 €/g
+            - generic [ref=f2e930]:
+              - combobox "Choisir une variation" [ref=f2e931]:
+                - option "1g - 6,80 €" [selected]
+                - option "2g - 11,86 €"
+                - option "4g - 20,38 €"
+                - option "10g - 42,47 €"
+                - option "20g - 79,18 €"
+                - option "50g - 182,32 €"
+                - option "100g - 293,88 €"
+              - link [ref=f2e932] [cursor=pointer]
+          - listitem [ref=f2e940]:
+            - link "🔥 DE RETOUR -30% 🔥 olivette amnesia RÉSINES CBD OLIVETTE AMNESIA Note 4.45 sur 5 (47 avis) à partir de 2 €/g" [ref=f2e941] [cursor=pointer]:
+              - /url: http://localhost:8080/produit/olivette-amnesia/
+              - generic [ref=f2e942]: 🔥 DE RETOUR -30% 🔥
+              - img "olivette amnesia" [ref=f2e944]
+              - generic [ref=f2e945]:
+                - generic [ref=f2e946]: RÉSINES CBD
+                - heading "OLIVETTE AMNESIA" [level=3] [ref=f2e947]
+                - generic [ref=f2e948]:
+                  - generic [ref=f2e949]:
+                    - img "Note 4.45 sur 5"
+                  - generic [ref=f2e951]: (47 avis)
+                - generic [ref=f2e952]: à partir de 2 €/g
+            - generic [ref=f2e953]:
+              - combobox "Choisir une variation" [ref=f2e954]:
+                - option "1g - 4,07 €" [selected]
+                - option "2g - 7,06 €"
+                - option "4g - 12,32 €"
+                - option "10g - 25,47 €"
+                - option "20g - 47,04 €"
+                - option "50g - 109,20 €"
+                - option "100g - 196,35 €"
+              - link [ref=f2e955] [cursor=pointer]
+          - listitem [ref=f2e963]:
+            - link "🔥 DE RETOUR -35% 🔥 le royal résine de cbd RÉSINES CBD LE ROYAL Note 4.50 sur 5 (24 avis) à partir de 2,7 €/g" [ref=f2e964] [cursor=pointer]:
+              - /url: http://localhost:8080/produit/le-royal-hash-cbd/
+              - generic [ref=f2e965]: 🔥 DE RETOUR -35% 🔥
+              - img "le royal résine de cbd" [ref=f2e967]
+              - generic [ref=f2e968]:
+                - generic [ref=f2e969]: RÉSINES CBD
+                - heading "LE ROYAL" [level=3] [ref=f2e970]
+                - generic [ref=f2e971]:
+                  - generic [ref=f2e972]:
+                    - img "Note 4.50 sur 5"
+                  - generic [ref=f2e974]: (24 avis)
+                - generic [ref=f2e975]: à partir de 2,7 €/g
+            - generic [ref=f2e976]:
+              - combobox "Choisir une variation" [ref=f2e977]:
+                - option "1g - 5,60 €" [selected]
+                - option "2g - 9,79 €"
+                - option "4g - 16,82 €"
+                - option "10g - 35,05 €"
+                - option "20g - 65,36 €"
+                - option "50g - 150,48 €"
+                - option "100g - 272,89 €"
+              - link [ref=f2e978] [cursor=pointer]
+          - listitem [ref=f2e986]:
+            - link "🔥 -20% 🔥 3x filtré 80% - résine CBD RÉSINES CBD 3X FILTRÉ 80% Note 4.58 sur 5 (40 avis) à partir de 3,4 €/g" [ref=f2e987] [cursor=pointer]:
+              - /url: http://localhost:8080/produit/3x-filtre-80/
+              - generic [ref=f2e988]: 🔥 -20% 🔥
+              - img "3x filtré 80% - résine CBD" [ref=f2e990]
+              - generic [ref=f2e991]:
+                - generic [ref=f2e992]: RÉSINES CBD
+                - heading "3X FILTRÉ 80%" [level=3] [ref=f2e993]
+                - generic [ref=f2e994]:
+                  - generic [ref=f2e995]:
+                    - img "Note 4.58 sur 5"
+                  - generic [ref=f2e997]: (40 avis)
+                - generic [ref=f2e998]: à partir de 3,4 €/g
+            - generic [ref=f2e999]:
+              - combobox "Choisir une variation" [ref=f2e1000]:
+                - option "1g - 6,90 €" [disabled]
+                - option "2g - 12,05 €" [disabled]
+                - option "4g - 20,70 €" [disabled]
+                - option "10g - 43,14 €" [disabled]
+                - option "20g - 80,44 €" [disabled]
+                - option "50g - 185,20 €" [disabled]
+                - option "100g - 335,86 €" [disabled]
+              - link [ref=f2e1001] [cursor=pointer]
+          - listitem [ref=f2e1009]:
+            - link "🔥 -30% 🔥 POLLEN - CBD - RÉSINE RÉSINES CBD POLLEN CBD Note 4.92 sur 5 (13 avis) à partir de 3,3 €/g" [ref=f2e1010] [cursor=pointer]:
+              - /url: http://localhost:8080/produit/pollen-cbd/
+              - generic [ref=f2e1011]: 🔥 -30% 🔥
+              - img "POLLEN - CBD - RÉSINE" [ref=f2e1013]
+              - generic [ref=f2e1014]:
+                - generic [ref=f2e1015]: RÉSINES CBD
+                - heading "POLLEN CBD" [level=3] [ref=f2e1016]
+                - generic [ref=f2e1017]:
+                  - generic [ref=f2e1018]:
+                    - img "Note 4.92 sur 5"
+                  - generic [ref=f2e1020]: (13 avis)
+                - generic [ref=f2e1021]: à partir de 3,3 €/g
+            - generic [ref=f2e1022]:
+              - combobox "Choisir une variation" [ref=f2e1023]:
+                - option "1g - 6,78 €" [selected]
+                - option "2g - 11,86 €"
+                - option "4g - 20,38 €"
+                - option "10g - 42,47 €"
+                - option "20g - 79,18 €"
+                - option "50g - 182,31 €"
+                - option "100g - 329,87 €"
+              - link [ref=f2e1024] [cursor=pointer]
+          - listitem [ref=f2e1032]:
+            - link "🔥 NOUVEAU LOT -30% 🔥 DRY POLLEN DE CBD RÉSINES CBD DRY POLLEN à partir de 3,7 €/g" [ref=f2e1033] [cursor=pointer]:
+              - /url: http://localhost:8080/produit/dry-pollen/
+              - generic [ref=f2e1034]: 🔥 NOUVEAU LOT -30% 🔥
+              - img "DRY POLLEN DE CBD" [ref=f2e1036]
+              - generic [ref=f2e1037]:
+                - generic [ref=f2e1038]: RÉSINES CBD
+                - heading "DRY POLLEN" [level=3] [ref=f2e1039]
+                - generic [ref=f2e1040]: à partir de 3,7 €/g
+            - generic [ref=f2e1041]:
+              - combobox "Choisir une variation" [ref=f2e1042]:
+                - option "1g - 7,54 €" [selected]
+                - option "2g - 13,99 €"
+                - option "4g - 25,87 €"
+                - option "10g - 55,06 €"
+                - option "20g - 92,61 €"
+                - option "50g - 202,57 €"
+                - option "100g - 367,35 €"
+              - link [ref=f2e1043] [cursor=pointer]
+          - listitem [ref=f2e1051]:
+            - link "🔥 NOUVEAU LOT -15% 🔥 LA CREME HASHICH DE CBD RÉSINES CBD LA CRÈME Note 4.15 sur 5 (27 avis) à partir de 2,7 €/g" [ref=f2e1052] [cursor=pointer]:
+              - /url: http://localhost:8080/produit/la-creme/
+              - generic [ref=f2e1053]: 🔥 NOUVEAU LOT -15% 🔥
+              - img "LA CREME HASHICH DE CBD" [ref=f2e1055]
+              - generic [ref=f2e1056]:
+                - generic [ref=f2e1057]: RÉSINES CBD
+                - heading "LA CRÈME" [level=3] [ref=f2e1058]
+                - generic [ref=f2e1059]:
+                  - generic [ref=f2e1060]:
+                    - img "Note 4.15 sur 5"
+                  - generic [ref=f2e1062]: (27 avis)
+                - generic [ref=f2e1063]: à partir de 2,7 €/g
+            - generic [ref=f2e1064]:
+              - combobox "Choisir une variation" [ref=f2e1065]:
+                - option "1g - 5,19 €" [selected]
+                - option "2g - 8,99 €"
+                - option "4g - 15,71 €"
+                - option "10g - 32,47 €"
+                - option "20g - 59,98 €"
+                - option "50g - 147,26 €"
+                - option "100g - 269,98 €"
+              - link [ref=f2e1066] [cursor=pointer]
+          - listitem [ref=f2e1074]:
+            - link "🔥 DE RETOUR -30% 🔥 MOROCCAN POLLEN MOUSSEUX Résine CBD RÉSINES CBD MOROCCAN POLLEN Note 4.42 sur 5 (19 avis) à partir de 2,9 €/g" [ref=f2e1075] [cursor=pointer]:
+              - /url: http://localhost:8080/produit/moroccan-pollen/
+              - generic [ref=f2e1076]: 🔥 DE RETOUR -30% 🔥
+              - img "MOROCCAN POLLEN MOUSSEUX Résine CBD" [ref=f2e1078]
+              - generic [ref=f2e1079]:
+                - generic [ref=f2e1080]: RÉSINES CBD
+                - heading "MOROCCAN POLLEN" [level=3] [ref=f2e1081]
+                - generic [ref=f2e1082]:
+                  - generic [ref=f2e1083]:
+                    - img "Note 4.42 sur 5"
+                  - generic [ref=f2e1085]: (19 avis)
+                - generic [ref=f2e1086]: à partir de 2,9 €/g
+            - generic [ref=f2e1087]:
+              - combobox "Choisir une variation" [ref=f2e1088]:
+                - option "1g - 6,80 €" [selected]
+                - option "2g - 11,86 €"
+                - option "4g - 20,38 €"
+                - option "10g - 42,47 €"
+                - option "20g - 79,18 €"
+                - option "50g - 182,32 €"
+                - option "100g - 293,88 €"
+              - link [ref=f2e1089] [cursor=pointer]
+          - listitem [ref=f2e1097]:
+            - link "🔥 DE RETOUR -30% 🔥 olivette amnesia RÉSINES CBD OLIVETTE AMNESIA Note 4.45 sur 5 (47 avis) à partir de 2 €/g" [ref=f2e1098] [cursor=pointer]:
+              - /url: http://localhost:8080/produit/olivette-amnesia/
+              - generic [ref=f2e1099]: 🔥 DE RETOUR -30% 🔥
+              - img "olivette amnesia" [ref=f2e1101]
+              - generic [ref=f2e1102]:
+                - generic [ref=f2e1103]: RÉSINES CBD
+                - heading "OLIVETTE AMNESIA" [level=3] [ref=f2e1104]
+                - generic [ref=f2e1105]:
+                  - generic [ref=f2e1106]:
+                    - img "Note 4.45 sur 5"
+                  - generic [ref=f2e1108]: (47 avis)
+                - generic [ref=f2e1109]: à partir de 2 €/g
+            - generic [ref=f2e1110]:
+              - combobox "Choisir une variation" [ref=f2e1111]:
+                - option "1g - 4,07 €" [selected]
+                - option "2g - 7,06 €"
+                - option "4g - 12,32 €"
+                - option "10g - 25,47 €"
+                - option "20g - 47,04 €"
+                - option "50g - 109,20 €"
+                - option "100g - 196,35 €"
+              - link [ref=f2e1112] [cursor=pointer]
+          - listitem [ref=f2e1120]:
+            - link "🔥 DE RETOUR -35% 🔥 le royal résine de cbd RÉSINES CBD LE ROYAL Note 4.50 sur 5 (24 avis) à partir de 2,7 €/g" [ref=f2e1121] [cursor=pointer]:
+              - /url: http://localhost:8080/produit/le-royal-hash-cbd/
+              - generic [ref=f2e1122]: 🔥 DE RETOUR -35% 🔥
+              - img "le royal résine de cbd" [ref=f2e1124]
+              - generic [ref=f2e1125]:
+                - generic [ref=f2e1126]: RÉSINES CBD
+                - heading "LE ROYAL" [level=3] [ref=f2e1127]
+                - generic [ref=f2e1128]:
+                  - generic [ref=f2e1129]:
+                    - img "Note 4.50 sur 5"
+                  - generic [ref=f2e1131]: (24 avis)
+                - generic [ref=f2e1132]: à partir de 2,7 €/g
+            - generic [ref=f2e1133]:
+              - combobox "Choisir une variation" [ref=f2e1134]:
+                - option "1g - 5,60 €" [selected]
+                - option "2g - 9,79 €"
+                - option "4g - 16,82 €"
+                - option "10g - 35,05 €"
+                - option "20g - 65,36 €"
+                - option "50g - 150,48 €"
+                - option "100g - 272,89 €"
+              - link [ref=f2e1135] [cursor=pointer]
+    - iframe [ref=f2e1142]:
+      - generic [ref=f3e2]:
+        - text: 
+        - generic [ref=f3e3]:
+          - generic:
+            - button "Go to last slide" [ref=f3e4]:
+              - img [ref=f3e5]
+            - button "Next slide" [ref=f3e7]:
+              - img [ref=f3e8]
+          - list [ref=f3e11]:
+            - listitem [ref=f3e12] [cursor=pointer]:
+              - generic [ref=f3e13]:
+                - img "Cocarde Société des Avis Garantis" [ref=f3e14]
+                - generic "5" [ref=f3e15]:
+                  - generic "5" [ref=f3e16]: 
+                  - generic "5" [ref=f3e17]: 
+                  - generic "5" [ref=f3e18]: 
+                  - generic "5" [ref=f3e19]: 
+                  - generic "5" [ref=f3e20]: 
+                - generic [ref=f3e22]: i
+              - paragraph [ref=f3e24]: Encantado de CBDOO
+              - generic [ref=f3e25]:
+                - img [ref=f3e27]
+                - generic [ref=f3e30]:
+                  - generic [ref=f3e31]: Francesc O.
+                  - generic [ref=f3e33]: Le 26/06/2026 à 13h27
+                - generic [ref=f3e34]:
+                  - img [ref=f3e35]
+                  - generic [ref=f3e37]: Acheteur authentifié
+                  - img [ref=f3e38]
+            - listitem [ref=f3e40] [cursor=pointer]:
+              - generic [ref=f3e41]:
+                - img "Cocarde Société des Avis Garantis" [ref=f3e42]
+                - generic "5" [ref=f3e43]:
+                  - generic "5" [ref=f3e44]: 
+                  - generic "5" [ref=f3e45]: 
+                  - generic "5" [ref=f3e46]: 
+                  - generic "5" [ref=f3e47]: 
+                  - generic "5" [ref=f3e48]: 
+                - generic [ref=f3e50]: i
+              - paragraph [ref=f3e52]: Très bien
+              - generic [ref=f3e53]:
+                - img [ref=f3e55]
+                - generic [ref=f3e58]:
+                  - generic [ref=f3e59]: Clément S.
+                  - generic [ref=f3e61]: Le 25/06/2026 à 20h16
+                - generic [ref=f3e62]:
+                  - img [ref=f3e63]
+                  - generic [ref=f3e65]: Acheteur authentifié
+                  - img [ref=f3e66]
+            - listitem [ref=f3e68] [cursor=pointer]:
+              - link "Logo Société des Avis Garantis" [ref=f3e69]:
+                - /url: javascript:void(0)
+                - img "Logo Société des Avis Garantis" [ref=f3e70]
+              - generic [ref=f3e71]:
+                - generic [ref=f3e72]: 9.7/10
+                - generic "4.9" [ref=f3e73]:
+                  - generic "4.9" [ref=f3e74]: 
+                  - generic "4.9" [ref=f3e75]: 
+                  - generic "4.9" [ref=f3e76]: 
+                  - generic "4.9" [ref=f3e77]: 
+                  - generic "4.9" [ref=f3e78]: 
+                - link "1860 avis" [ref=f3e79]:
+                  - /url: javascript:void(0)
+                  - text: 1860 avis
+                  - img [ref=f3e80]
+                - paragraph [ref=f3e82]:
+                  - text: Contrôle & qualité
+                  - img [ref=f3e83]
+                  - text: Nos derniers avis positifs
+            - listitem [ref=f3e87] [cursor=pointer]:
+              - generic [ref=f3e88]:
+                - img "Cocarde Société des Avis Garantis" [ref=f3e89]
+                - generic "5" [ref=f3e90]:
+                  - generic "5" [ref=f3e91]: 
+                  - generic "5" [ref=f3e92]: 
+                  - generic "5" [ref=f3e93]: 
+                  - generic "5" [ref=f3e94]: 
+                  - generic "5" [ref=f3e95]: 
+                - generic [ref=f3e97]: i
+              - paragraph [ref=f3e99]: Nickel
+              - generic [ref=f3e100]:
+                - img [ref=f3e102]
+                - generic [ref=f3e105]:
+                  - generic [ref=f3e106]: Emilien L.
+                  - generic [ref=f3e108]: Le 01/07/2026 à 16h15
+                - generic [ref=f3e109]:
+                  - img [ref=f3e110]
+                  - generic [ref=f3e112]: Acheteur authentifié
+                  - img [ref=f3e113]
+            - listitem [ref=f3e115] [cursor=pointer]:
+              - generic [ref=f3e116]:
+                - img "Cocarde Société des Avis Garantis" [ref=f3e117]
+                - generic "5" [ref=f3e118]:
+                  - generic "5" [ref=f3e119]: 
+                  - generic "5" [ref=f3e120]: 
+                  - generic "5" [ref=f3e121]: 
+                  - generic "5" [ref=f3e122]: 
+                  - generic "5" [ref=f3e123]: 
+                - generic [ref=f3e125]: i
+              - paragraph [ref=f3e127]: Top
+              - generic [ref=f3e128]:
+                - img [ref=f3e130]
+                - generic [ref=f3e133]:
+                  - generic [ref=f3e134]: Vincent D.
+                  - generic [ref=f3e136]: Le 01/07/2026 à 14h35
+                - generic [ref=f3e137]:
+                  - img [ref=f3e138]
+                  - generic [ref=f3e140]: Acheteur authentifié
+                  - img [ref=f3e141]
+            - listitem [ref=f3e143] [cursor=pointer]:
+              - generic [ref=f3e144]:
+                - img "Cocarde Société des Avis Garantis" [ref=f3e145]
+                - generic "5" [ref=f3e146]:
+                  - generic "5" [ref=f3e147]: 
+                  - generic "5" [ref=f3e148]: 
+                  - generic "5" [ref=f3e149]: 
+                  - generic "5" [ref=f3e150]: 
+                  - generic "5" [ref=f3e151]: 
+                - generic [ref=f3e153]: i
+              - paragraph [ref=f3e155]: Service client a votre écoute Apparence et texture top qualité Effet relaxant prix super abordable
+              - generic [ref=f3e156]:
+                - img [ref=f3e158]
+                - generic [ref=f3e161]:
+                  - generic [ref=f3e162]: Danoun M.
+                  - generic [ref=f3e164]: Le 01/07/2026 à 14h28
+                - generic [ref=f3e165]:
+                  - img [ref=f3e166]
+                  - generic [ref=f3e168]: Acheteur authentifié
+                  - img [ref=f3e169]
+            - listitem [ref=f3e171] [cursor=pointer]:
+              - generic [ref=f3e172]:
+                - img "Cocarde Société des Avis Garantis" [ref=f3e173]
+                - generic "5" [ref=f3e174]:
+                  - generic "5" [ref=f3e175]: 
+                  - generic "5" [ref=f3e176]: 
+                  - generic "5" [ref=f3e177]: 
+                  - generic "5" [ref=f3e178]: 
+                  - generic "5" [ref=f3e179]: 
+                - generic [ref=f3e181]: i
+              - paragraph [ref=f3e183]: Envois sur la Belgique, Reçu 4 jours apres la commande, merci a vous
+              - generic [ref=f3e184]:
+                - img [ref=f3e186]
+                - generic [ref=f3e189]:
+                  - generic [ref=f3e190]: Fred L.
+                  - generic [ref=f3e192]: Le 01/07/2026 à 10h44
+                - generic [ref=f3e193]:
+                  - img [ref=f3e194]
+                  - generic [ref=f3e196]: Acheteur authentifié
+                  - img [ref=f3e197]
+            - listitem [ref=f3e199] [cursor=pointer]:
+              - generic [ref=f3e200]:
+                - img "Cocarde Société des Avis Garantis" [ref=f3e201]
+                - generic "5" [ref=f3e202]:
+                  - generic "5" [ref=f3e203]: 
+                  - generic "5" [ref=f3e204]: 
+                  - generic "5" [ref=f3e205]: 
+                  - generic "5" [ref=f3e206]: 
+                  - generic "5" [ref=f3e207]: 
+                - generic [ref=f3e209]: i
+              - paragraph [ref=f3e211]: Nickel
+              - generic [ref=f3e212]:
+                - img [ref=f3e214]
+                - generic [ref=f3e217]:
+                  - generic [ref=f3e218]: Madison J.
+                  - generic [ref=f3e220]: Le 01/07/2026 à 10h07
+                - generic [ref=f3e221]:
+                  - img [ref=f3e222]
+                  - generic [ref=f3e224]: Acheteur authentifié
+                  - img [ref=f3e225]
+            - listitem [ref=f3e227] [cursor=pointer]:
+              - generic [ref=f3e228]:
+                - img "Cocarde Société des Avis Garantis" [ref=f3e229]
+                - generic "5" [ref=f3e230]:
+                  - generic "5" [ref=f3e231]: 
+                  - generic "5" [ref=f3e232]: 
+                  - generic "5" [ref=f3e233]: 
+                  - generic "5" [ref=f3e234]: 
+                  - generic "5" [ref=f3e235]: 
+                - generic [ref=f3e237]: i
+              - paragraph [ref=f3e239]: Bonjour, je tiens à vous signaler encore une fois que tous étaient parfaits , d’ailleurs je ne commande plus ailleurs depuis que je suis chez vous, je ...
+              - generic [ref=f3e240]:
+                - img [ref=f3e242]
+                - generic [ref=f3e245]:
+                  - generic [ref=f3e246]: Patrick G.
+                  - generic [ref=f3e248]: Le 01/07/2026 à 09h57
+                - generic [ref=f3e249]:
+                  - img [ref=f3e250]
+                  - generic [ref=f3e252]: Acheteur authentifié
+                  - img [ref=f3e253]
+            - listitem [ref=f3e255] [cursor=pointer]:
+              - generic [ref=f3e256]:
+                - img "Cocarde Société des Avis Garantis" [ref=f3e257]
+                - generic "5" [ref=f3e258]:
+                  - generic "5" [ref=f3e259]: 
+                  - generic "5" [ref=f3e260]: 
+                  - generic "5" [ref=f3e261]: 
+                  - generic "5" [ref=f3e262]: 
+                  - generic "5" [ref=f3e263]: 
+                - generic [ref=f3e265]: i
+              - paragraph [ref=f3e267]: Excellente qualité comme d'habitude et livraison rapide même étant belge 👌
+              - generic [ref=f3e268]:
+                - img [ref=f3e270]
+                - generic [ref=f3e273]:
+                  - generic [ref=f3e274]: Florian J.
+                  - generic [ref=f3e276]: Le 01/07/2026 à 09h09
+                - generic [ref=f3e277]:
+                  - img [ref=f3e278]
+                  - generic [ref=f3e280]: Acheteur authentifié
+                  - img [ref=f3e281]
+            - listitem [ref=f3e283] [cursor=pointer]:
+              - generic [ref=f3e284]:
+                - img "Cocarde Société des Avis Garantis" [ref=f3e285]
+                - generic "5" [ref=f3e286]:
+                  - generic "5" [ref=f3e287]: 
+                  - generic "5" [ref=f3e288]: 
+                  - generic "5" [ref=f3e289]: 
+                  - generic "5" [ref=f3e290]: 
+                  - generic "5" [ref=f3e291]: 
+                - generic [ref=f3e293]: i
+              - paragraph [ref=f3e295]: Satisfait
+              - generic [ref=f3e296]:
+                - img [ref=f3e298]
+                - generic [ref=f3e301]:
+                  - generic [ref=f3e302]: Rodolphe G.
+                  - generic [ref=f3e304]: Le 01/07/2026 à 08h56
+                - generic [ref=f3e305]:
+                  - img [ref=f3e306]
+                  - generic [ref=f3e308]: Acheteur authentifié
+                  - img [ref=f3e309]
+            - listitem [ref=f3e311] [cursor=pointer]:
+              - generic [ref=f3e312]:
+                - img "Cocarde Société des Avis Garantis" [ref=f3e313]
+                - generic "5" [ref=f3e314]:
+                  - generic "5" [ref=f3e315]: 
+                  - generic "5" [ref=f3e316]: 
+                  - generic "5" [ref=f3e317]: 
+                  - generic "5" [ref=f3e318]: 
+                  - generic "5" [ref=f3e319]: 
+                - generic [ref=f3e321]: i
+              - paragraph [ref=f3e323]: Assez bien...merci
+              - generic [ref=f3e324]:
+                - img [ref=f3e326]
+                - generic [ref=f3e329]:
+                  - generic [ref=f3e330]: Ben F.
+                  - generic [ref=f3e332]: Le 30/06/2026 à 01h25
+                - generic [ref=f3e333]:
+                  - img [ref=f3e334]
+                  - generic [ref=f3e336]: Acheteur authentifié
+                  - img [ref=f3e337]
+            - listitem [ref=f3e339] [cursor=pointer]:
+              - generic [ref=f3e340]:
+                - img "Cocarde Société des Avis Garantis" [ref=f3e341]
+                - generic "5" [ref=f3e342]:
+                  - generic "5" [ref=f3e343]: 
+                  - generic "5" [ref=f3e344]: 
+                  - generic "5" [ref=f3e345]: 
+                  - generic "5" [ref=f3e346]: 
+                  - generic "5" [ref=f3e347]: 
+                - generic [ref=f3e349]: i
+              - paragraph [ref=f3e351]: Bon produit avec une livraison rapide, et souvent des pomos qui tué ! franchement au top !
+              - generic [ref=f3e352]:
+                - img [ref=f3e354]
+                - generic [ref=f3e357]:
+                  - generic [ref=f3e358]: Sebastien L.
+                  - generic [ref=f3e360]: Le 29/06/2026 à 06h42
+                - generic [ref=f3e361]:
+                  - img [ref=f3e362]
+                  - generic [ref=f3e364]: Acheteur authentifié
+                  - img [ref=f3e365]
+            - listitem [ref=f3e367] [cursor=pointer]:
+              - generic [ref=f3e368]:
+                - img "Cocarde Société des Avis Garantis" [ref=f3e369]
+                - generic "5" [ref=f3e370]:
+                  - generic "5" [ref=f3e371]: 
+                  - generic "5" [ref=f3e372]: 
+                  - generic "5" [ref=f3e373]: 
+                  - generic "5" [ref=f3e374]: 
+                  - generic "5" [ref=f3e375]: 
+                - generic [ref=f3e377]: i
+              - paragraph [ref=f3e379]: Merci CBDOO😜. C'EST PARFAIT
+              - generic [ref=f3e380]:
+                - img [ref=f3e382]
+                - generic [ref=f3e385]:
+                  - generic [ref=f3e386]: Sébastien L.
+                  - generic [ref=f3e388]: Le 27/06/2026 à 19h36
+                - generic [ref=f3e389]:
+                  - img [ref=f3e390]
+                  - generic [ref=f3e392]: Acheteur authentifié
+                  - img [ref=f3e393]
+            - listitem [ref=f3e395] [cursor=pointer]:
+              - generic [ref=f3e396]:
+                - img "Cocarde Société des Avis Garantis" [ref=f3e397]
+                - generic "5" [ref=f3e398]:
+                  - generic "5" [ref=f3e399]: 
+                  - generic "5" [ref=f3e400]: 
+                  - generic "5" [ref=f3e401]: 
+                  - generic "5" [ref=f3e402]: 
+                  - generic "5" [ref=f3e403]: 
+                - generic [ref=f3e405]: i
+              - paragraph [ref=f3e407]: Très commerciaux et à l'écoute
+              - generic [ref=f3e408]:
+                - img [ref=f3e410]
+                - generic [ref=f3e413]:
+                  - generic [ref=f3e414]: Didier D.
+                  - generic [ref=f3e416]: Le 27/06/2026 à 13h06
+                - generic [ref=f3e417]:
+                  - img [ref=f3e418]
+                  - generic [ref=f3e420]: Acheteur authentifié
+                  - img [ref=f3e421]
+            - listitem [ref=f3e423] [cursor=pointer]:
+              - generic [ref=f3e424]:
+                - img "Cocarde Société des Avis Garantis" [ref=f3e425]
+                - generic "5" [ref=f3e426]:
+                  - generic "5" [ref=f3e427]: 
+                  - generic "5" [ref=f3e428]: 
+                  - generic "5" [ref=f3e429]: 
+                  - generic "5" [ref=f3e430]: 
+                  - generic "5" [ref=f3e431]: 
+                - generic [ref=f3e433]: i
+              - paragraph [ref=f3e435]: Satisfaite
+              - generic [ref=f3e436]:
+                - img [ref=f3e438]
+                - generic [ref=f3e441]:
+                  - generic [ref=f3e442]: Vanessa P.
+                  - generic [ref=f3e444]: Le 26/06/2026 à 18h09
+                - generic [ref=f3e445]:
+                  - img [ref=f3e446]
+                  - generic [ref=f3e448]: Acheteur authentifié
+                  - img [ref=f3e449]
+            - listitem [ref=f3e451] [cursor=pointer]:
+              - generic [ref=f3e452]:
+                - img "Cocarde Société des Avis Garantis" [ref=f3e453]
+                - generic "5" [ref=f3e454]:
+                  - generic "5" [ref=f3e455]: 
+                  - generic "5" [ref=f3e456]: 
+                  - generic "5" [ref=f3e457]: 
+                  - generic "5" [ref=f3e458]: 
+                  - generic "5" [ref=f3e459]: 
+                - generic [ref=f3e461]: i
+              - paragraph [ref=f3e463]: Encantado de CBDOO
+              - generic [ref=f3e464]:
+                - img [ref=f3e466]
+                - generic [ref=f3e469]:
+                  - generic [ref=f3e470]: Francesc O.
+                  - generic [ref=f3e472]: Le 26/06/2026 à 13h27
+                - generic [ref=f3e473]:
+                  - img [ref=f3e474]
+                  - generic [ref=f3e476]: Acheteur authentifié
+                  - img [ref=f3e477]
+            - listitem [ref=f3e479] [cursor=pointer]:
+              - generic [ref=f3e480]:
+                - img "Cocarde Société des Avis Garantis" [ref=f3e481]
+                - generic "5" [ref=f3e482]:
+                  - generic "5" [ref=f3e483]: 
+                  - generic "5" [ref=f3e484]: 
+                  - generic "5" [ref=f3e485]: 
+                  - generic "5" [ref=f3e486]: 
+                  - generic "5" [ref=f3e487]: 
+                - generic [ref=f3e489]: i
+              - paragraph [ref=f3e491]: Très bien
+              - generic [ref=f3e492]:
+                - img [ref=f3e494]
+                - generic [ref=f3e497]:
+                  - generic [ref=f3e498]: Clément S.
+                  - generic [ref=f3e500]: Le 25/06/2026 à 20h16
+                - generic [ref=f3e501]:
+                  - img [ref=f3e502]
+                  - generic [ref=f3e504]: Acheteur authentifié
+                  - img [ref=f3e505]
+            - listitem [ref=f3e507] [cursor=pointer]:
+              - link "Logo Société des Avis Garantis" [ref=f3e508]:
+                - /url: javascript:void(0)
+                - img "Logo Société des Avis Garantis" [ref=f3e509]
+              - generic [ref=f3e510]:
+                - generic [ref=f3e511]: 9.7/10
+                - generic "4.9" [ref=f3e512]:
+                  - generic "4.9" [ref=f3e513]: 
+                  - generic "4.9" [ref=f3e514]: 
+                  - generic "4.9" [ref=f3e515]: 
+                  - generic "4.9" [ref=f3e516]: 
+                  - generic "4.9" [ref=f3e517]: 
+                - link "1860 avis" [ref=f3e518]:
+                  - /url: javascript:void(0)
+                  - text: 1860 avis
+                  - img [ref=f3e519]
+                - paragraph [ref=f3e521]:
+                  - text: Contrôle & qualité
+                  - img [ref=f3e522]
+                  - text: Nos derniers avis positifs
+            - listitem [ref=f3e526] [cursor=pointer]:
+              - generic [ref=f3e527]:
+                - img "Cocarde Société des Avis Garantis" [ref=f3e528]
+                - generic "5" [ref=f3e529]:
+                  - generic "5" [ref=f3e530]: 
+                  - generic "5" [ref=f3e531]: 
+                  - generic "5" [ref=f3e532]: 
+                  - generic "5" [ref=f3e533]: 
+                  - generic "5" [ref=f3e534]: 
+                - generic [ref=f3e536]: i
+              - paragraph [ref=f3e538]: Nickel
+              - generic [ref=f3e539]:
+                - img [ref=f3e541]
+                - generic [ref=f3e544]:
+                  - generic [ref=f3e545]: Emilien L.
+                  - generic [ref=f3e547]: Le 01/07/2026 à 16h15
+                - generic [ref=f3e548]:
+                  - img [ref=f3e549]
+                  - generic [ref=f3e551]: Acheteur authentifié
+                  - img [ref=f3e552]
+    - generic [ref=f2e1144]:
+      - heading "Nos fleurs de CBD" [level=2] [ref=f2e1145]
+      - generic [ref=f2e1146]:
+        - generic [ref=f2e1147]:
+          - img [ref=f2e1149]
+          - paragraph [ref=f2e1150]:
+            - text: Une
+            - strong [ref=f2e1151]: qualité maximale garantie
+            - text: assurée par une manucure manuelle.
+        - generic [ref=f2e1152]:
+          - img [ref=f2e1154]
+          - paragraph [ref=f2e1155]:
+            - text: Nos produits sont
+            - strong [ref=f2e1156]: légaux
+            - text: en France avec un taux de THC inférieur à 0,3%
+        - generic [ref=f2e1157]:
+          - img [ref=f2e1159]
+          - paragraph [ref=f2e1160]:
+            - text: Toutes nos commandes
+            - strong [ref=f2e1161]: arrivent à destination
+            - text: .
+        - generic [ref=f2e1162]:
+          - img [ref=f2e1164]
+          - paragraph [ref=f2e1165]:
+            - text: Commande hermétique discrète.
+            - strong [ref=f2e1166]: Expédiée depuis la France
+            - text: .
+    - generic [ref=f2e1167]:
+      - generic [ref=f2e1168]:
+        - heading "Découvrez ce que c’est qu’une livraison de CBD 100 % satisfait ❤️" [level=2] [ref=f2e1169]
+        - paragraph [ref=f2e1170]:
+          - text: "Vous en avez marre des achats de CBD qui se passent mal ? Chez CBDOO, c’est simple :"
+          - strong [ref=f2e1171]: le client est roi, même pour la livraison.
+        - paragraph [ref=f2e1172]:
+          - text: Vous commandez, nous préparons directement votre colis. Si votre commande est passée
+          - strong [ref=f2e1173]: avant 14h, elle part dans la journée, vous la recevez le lendemain
+          - text: ": simple, efficace."
+        - paragraph [ref=f2e1174]: "Nous travaillons avec les meilleurs services de livraison d’Europe : Chronopost, GLS et Colissimo. Nous sommes les seuls à proposer une livraison Chronopost en 24 h et offerte en point relais à partir de 50 € !"
+        - paragraph [ref=f2e1175]:
+          - text: Pour information,
+          - strong [ref=f2e1176]: 100 % des colis arrivent à destination
+          - text: . Si vous rencontrez le moindre problème lors de l’expédition, nous renvoyons votre colis en express (sans frais supplémentaires). Un retard ? Nous vous offrons un geste commercial avantageux.
+        - paragraph [ref=f2e1177]:
+          - text: "Vous pouvez vous faire livrer chez vous, en point relais ou même au travail. Nos colis sont discrets et inodores (scellés et sans aucune indication liée au cannabis). Cerise sur le gâteau :"
+          - strong [ref=f2e1178]: un cadeau se trouve dans toutes les commandes.
+        - heading "Un Service Après-Vente aux petits soins pour vous 😍" [level=2] [ref=f2e1179]
+        - paragraph [ref=f2e1180]: Chez CBDOO, votre satisfaction ne s’arrête pas à la commande.
+        - paragraph [ref=f2e1181]:
+          - text: Notre
+          - strong [ref=f2e1182]: équipe Service Après-Vente est là pour vous,
+          - text: avec réactivité et bienveillance, du premier clic à la livraison finale.
+        - paragraph [ref=f2e1183]:
+          - text: C’est grâce à cet engagement que nous
+          - strong [ref=f2e1184]: affichons une note de 9,7/10 sur près de 600 avis vérifiés
+          - text: (Société des Avis Garantis).
+        - paragraph [ref=f2e1185]:
+          - text: "Les équipes de préparation du CBD shop sont là du lundi au samedi, notre SAV 24 h/24, 7 j/7. La moindre question, la moindre demande : vous"
+          - strong [ref=f2e1186]: appelez le 06 70 73 89 02
+          - text: et c’est réglé.
+        - paragraph [ref=f2e1187]:
+          - text: Vous voulez en savoir plus sur nos délais, nos transporteurs ou le suivi ? Rendez-vous sur
+          - link "notre page dédiée à la livraison" [ref=f2e1188] [cursor=pointer]:
+            - /url: http://localhost:8080/livraison/
+          - text: ": toutes les infos y sont. Et si vous ne trouvez pas, on est là pour vous guider."
+        - heading "Du CBD de qualité pour tous les goûts et tous les budgets 🏆" [level=2] [ref=f2e1189]
+        - paragraph [ref=f2e1190]:
+          - text: Que vous soyez fan du goût fruité et authentique des fleurs, du côté brut et épicé du hash, de la discrétion des huiles et des gummies, ou encore de la puissance des néocannabinoïdes… Chez CBDOO, nous avons toujours
+          - link "le produit CBD que vous cherchez." [ref=f2e1191] [cursor=pointer]:
+            - /url: http://localhost:8080/produits-CBD/
+        - paragraph [ref=f2e1192]: Nous sommes amateurs de CBD avant d’être vendeurs. C’est pourquoi nous ne proposons que des fleurs et des résines de qualité, dont nous sommes les premiers convaincus.
+        - paragraph [ref=f2e1193]:
+          - text: En moyenne, nous testons une dizaine de produits avant d’en
+          - strong [ref=f2e1194]: trouver un seul qui corresponde à notre niveau d’exigence.
+          - text: Nous vous proposons du CBD de la plus grande qualité, mais
+          - strong [ref=f2e1195]: pas à n’importe quel prix.
+        - paragraph [ref=f2e1196]: "Pour nous, le CBD doit rester accessible à tous. Et pour que vous puissiez acheter votre produit CBD préféré :"
+        - list [ref=f2e1197]:
+          - listitem [ref=f2e1198]: Nos prix n’augmentent pas au fil du temps
+          - listitem [ref=f2e1199]:
+            - text: Nous mettons en place
+            - strong [ref=f2e1200]: des promotions allant jusqu’à -80 % toute l’année
+          - listitem [ref=f2e1201]: Nous avons un programme de parrainage qui vous permet d’obtenir des réductions supplémentaires en partageant vos découvertes sur CBDOO
+        - paragraph [ref=f2e1202]: Vous l’aurez compris, CBDOO c’est toujours la plus grande qualité au meilleur prix.
+      - generic [ref=f2e1204]:
+        - generic [ref=f2e1205]:
+          - heading "Fleurs de CBD" [level=3] [ref=f2e1206] [cursor=pointer]
+          - generic [ref=f2e1207]:
+            - paragraph [ref=f2e1208]:
+              - strong [ref=f2e1209]: La fleur de CBD
+              - text: est le produit star de tout CBD shop qui se respecte.
+            - paragraph [ref=f2e1210]:
+              - text: Chez CBDOO, nous allons chercher les fleurs les plus savoureuses et les plus polleneuses que l’on puisse trouver. Sativa, indica, outdoor, greenhouse, indoor, big buds, small buds, trim… Vous cherchez une fleur en particulier ? Vous avez trouvé
+              - strong [ref=f2e1211]: la meilleure qualité que le CBD
+              - text: puisse vous offrir.
+            - paragraph [ref=f2e1212]: Toutes les incroyables variétés de notre CBD shop sont approuvées par l’Union européenne et sont issues de filières agréées, tant pour leur respect des normes législatives que pour l’exemplarité de leurs exploitations.
+            - paragraph [ref=f2e1213]: Cultivées et récoltées naturellement, toutes les fleurs sont garanties sans ajout de résidus, ni ajout chimique d’aucune sorte. Chaque variété est contrôlée par un laboratoire indépendant, qui atteste de sa pureté et de son taux de THC inférieur à 0,2 %.
+        - generic [ref=f2e1214]:
+          - heading "Résines de CBD" [level=3] [ref=f2e1215] [cursor=pointer]
+          - generic [ref=f2e1216]:
+            - paragraph [ref=f2e1217]:
+              - text: Toutes les résines disponibles sur
+              - strong [ref=f2e1218]: notre CBD shop sont extraites à partir de fleurs de CBD
+              - text: légales et de haute qualité.
+            - paragraph [ref=f2e1219]:
+              - text: Issues de procédés d’extraction précis et maîtrisés, nos hash de CBD
+              - strong [ref=f2e1220]: 100 % naturels
+              - text: ", hautement concentrés, sans ajout de CBD synthétique, vous offrent des textures riches, des arômes puissants et une expérience authentique, au plus proche de celle de la résine de cannabis traditionnelle."
+            - paragraph [ref=f2e1221]: "Que vous soyez amateur de marocain, népalais, afghan, libanais, ou de méthodes modernes comme le static sift ou l’ice-o-lator. Brun, jaune, mousseux, compact ou gras : chez CBDOO, il y en a pour tous les goûts."
+            - paragraph [ref=f2e1222]: Vous recherchez un goût qui se rapproche de l’authentique ? Un hash qui rappelle les résines de cannabis légales, puissantes et aromatiques ? Vous êtes au bon endroit. Commandez jusqu’à 100 g de résine CBD pas chère grâce à nos tarifs dégressifs, et offrez-vous un moment de détente sans compromis sur la qualité.
+        - generic [ref=f2e1223]:
+          - heading "Huiles de CBD" [level=3] [ref=f2e1224] [cursor=pointer]
+          - generic [ref=f2e1225]:
+            - paragraph [ref=f2e1226]:
+              - strong [ref=f2e1227]: Depuis le 15 mai 2026, l’application stricte du règlement européen Novel Food rend les huiles de CBD destinées à l’ingestion (sublinguales, gélules) non commercialisables en France.
+            - paragraph [ref=f2e1228]: Envie de profiter des effets bénéfiques du CBD en toute simplicité ?
+            - paragraph [ref=f2e1229]: Nos huiles de CBD, 100 % naturelles et extraites en France, sont faites pour vous.
+            - paragraph [ref=f2e1230]: Avec leur formulation précise, leurs concentrations ajustées et leurs pipettes doseuses, nos huiles sont spécialement conçues pour vous offrir le meilleur du CBD, en douceur et sans prise de tête.
+            - paragraph [ref=f2e1231]:
+              - text: Huile CBD full spectrum, pour un effet d’entourage complet
+              - text: Huile broad spectrum, sans THC
+              - text: "Formules spéciales : bien-être, détente, sommeil"
+              - text: Huiles pour chiens et chats, parce qu’eux aussi méritent le meilleur
+            - paragraph [ref=f2e1232]: Que vous cherchiez à relâcher la pression, à mieux dormir, ou simplement à retrouver votre calme intérieur, quelques gouttes sous la langue suffisent. Nos huiles deviennent votre allié quotidien pour vous recentrer, respirer et vivre plus léger.
+        - generic [ref=f2e1233]:
+          - heading "Fleurs et résines de CBD pas cher" [level=3] [ref=f2e1234] [cursor=pointer]
+          - generic [ref=f2e1235]:
+            - paragraph [ref=f2e1236]: Bien que la plupart de nos gammes de fleurs et de résines de CBD soient de la plus grande qualité, nous tenons à ce que nos produits restent accessibles au plus grand nombre. C’est pour cela que nous proposons également plusieurs gammes de produits s’adressant à des budgets plus restreints.
+            - paragraph [ref=f2e1237]:
+              - text: Pour ceux qui recherchent du
+              - strong [ref=f2e1238]: CBD pas cher
+              - text: ", nous proposons :"
+            - list [ref=f2e1239]:
+              - listitem [ref=f2e1240]:
+                - text: Un large choix de
+                - strong [ref=f2e1241]: small buds CBD
+                - text: ", aussi bien en sativa qu’en indica, cultivées en greenhouse ou indoor"
+              - listitem [ref=f2e1242]:
+                - text: Plusieurs
+                - strong [ref=f2e1243]: trims de CBD
+                - text: ", dont des mélanges qui ne contiennent que des fleurs fragmentées de qualité"
+              - listitem [ref=f2e1244]:
+                - text: Du
+                - strong [ref=f2e1245]: CBD en déstockage
+                - text: ": des rebuts et des fins de lots vendus en formats économiques de 10, 50 ou 100 grammes, toujours au meilleur prix grâce à des tarifs dégressifs"
+            - paragraph [ref=f2e1246]:
+              - text: Mais ce n’est pas tout. Pour vos achats de
+              - strong [ref=f2e1247]: CBD en ligne pas cher
+              - text: ", vous pouvez également compter sur des promotions pouvant aller jusqu’à –80 % toute l’année, la livraison offerte à partir de 50 € d’achat, ainsi que 10 % de réduction sur votre première commande avec le code promo"
+              - strong [ref=f2e1248]: CBD NOUVEAU
+              - text: .
+        - generic [ref=f2e1249]:
+          - heading "Fleurs de CBD discount" [level=3] [ref=f2e1250] [cursor=pointer]
+          - generic [ref=f2e1251]:
+            - paragraph [ref=f2e1252]: "Les fleurs de CBD discount proviennent de fins de lots ou de lots de fleurs abîmées, trop sèches ou peu odorantes. Elles peuvent être le résultat de divers aléas de production ou de commercialisation, tels que :"
+            - list [ref=f2e1253]:
+              - listitem [ref=f2e1254]: Des lots invendus
+              - listitem [ref=f2e1255]: Des lots abîmés par les intempéries
+              - listitem [ref=f2e1256]: Des fleurs ayant reçu un mauvais curing
+              - listitem [ref=f2e1257]: Des lots de fleurs ayant été détériorés
+            - paragraph [ref=f2e1258]:
+              - text: Bien que de qualité inférieure, ces lots vendus en formats économiques de
+              - strong [ref=f2e1259]: 20, 50 ou 100 grammes pas cher
+              - text: sont garantis totalement légaux et parfaitement propres à la vente.
+            - paragraph [ref=f2e1260]: Par ailleurs, les variétés proposées sont disponibles en quantités limitées. Elles ne seront pas systématiquement remplacées et les éventuels réassorts peuvent concerner des lots différents, avec une qualité, un aspect et un prix susceptibles de varier d’un arrivage à l’autre.
+        - generic [ref=f2e1261]:
+          - heading "Fleurs de CBD déstockage" [level=3] [ref=f2e1262] [cursor=pointer]
+          - generic [ref=f2e1263]:
+            - paragraph [ref=f2e1264]:
+              - text: Ce sont des fleurs parfaites pour ceux qui font passer la quantité avant la qualité. Consommées seules ou en accompagnement d’autres fleurs et résines, ces fleurs vous permettent d’
+              - strong [ref=f2e1265]: acheter du CBD en formats économiques
+              - text: au meilleur prix.
+            - paragraph [ref=f2e1266]: "Vous trouverez des fleurs dont la qualité ne correspond pas à nos standards habituels. Néanmoins, elles restent totalement propres à la consommation et sont garanties :"
+            - list [ref=f2e1267]:
+              - listitem [ref=f2e1268]: Sans fleurs moisies, contaminées ou corrompues
+              - listitem [ref=f2e1269]: Totalement légales
+              - listitem [ref=f2e1270]: Sans produits chimiques ni ajout de CBD en poudre
+            - paragraph [ref=f2e1271]:
+              - text: "Pas de surprise ni de fausses promesses : les fleurs au format grossiste correspondent totalement à leur description et permettent à tous d’acheter du"
+              - strong [ref=f2e1272]: CBD pas cher en ligne
+              - text: .
+      - generic [ref=f2e1273]:
+        - heading "Néo-cannabinoïdes & dérivés ✨🚀" [level=2] [ref=f2e1274]
+        - paragraph [ref=f2e1275]:
+          - text: Les néo-cannabinoïdes et autres
+          - strong [ref=f2e1276]: dérivés du CBD n’ont rien de standard
+          - text: ": chaque molécule est unique, avec sa propre formule, ses effets spécifiques… et chacun y réagit à sa manière."
+        - paragraph [ref=f2e1277]: "Prenez le temps de lire les descriptions pour trouver le produit qui correspond vraiment à vos attentes. Et si jamais il n’a pas les effets que vous attendiez ? Pas de panique : contactez-nous, nous vous trouverons une solution pour vous satisfaire."
+        - paragraph [ref=f2e1278]:
+          - text: Certains
+          - strong [ref=f2e1279]: néo-cannabinoïdes peuvent se montrer très puissants
+          - text: ". Alors pas de précipitation : commencez toujours par une faible dose, testez, attendez, puis ajustez si besoin."
+      - generic [ref=f2e1281]:
+        - generic [ref=f2e1282]:
+          - heading "Fleurs & résines de 10-OH-HHC" [level=3] [ref=f2e1283] [cursor=pointer]
+          - generic [ref=f2e1284]:
+            - paragraph [ref=f2e1285]:
+              - text: Envie de sortir des sentiers battus du CBD classique ?
+              - strong [ref=f2e1286]: Le 10-OH-HHC, c’est LA nouveauté à tester
+              - text: pour les amateurs de sensations plus intenses, plus profondes… et toujours légales.
+            - paragraph [ref=f2e1287]
+            - paragraph [ref=f2e1288]:
+              - text: Ce métabolite naturel du HHC, présent dans des fleurs premium et des résines haut de gamme, procure des
+              - strong [ref=f2e1289]: effets puissants, entre relaxation et euphorie
+              - text: . Le 10-OH-HHC se distingue par son action unique sur le stress, l’anxiété et la détente, le tout dans le respect total de la législation.
+            - paragraph [ref=f2e1290]:
+              - text: Comme tous les articles de
+              - strong [ref=f2e1291]: notre CBD shop, ces fleurs et résines sont conformes à la législation
+              - text: en vigueur (THC 0,2 %) et issues de laboratoires contrôlés, réputés pour leur rigueur et leur exigence qualité.
+            - paragraph [ref=f2e1292]:
+              - text: Le 10-OH-HHC est le produit à privilégier pour
+              - strong [ref=f2e1293]: une alternative légale
+              - text: ", sérieuse, et terriblement efficace pour celles et ceux qui veulent aller plus loin que le CBD… sans franchir la ligne rouge."
+        - generic [ref=f2e1294]:
+          - heading "Fleurs & résines de CBDP" [level=3] [ref=f2e1295] [cursor=pointer]
+          - generic [ref=f2e1296]:
+            - paragraph [ref=f2e1297]:
+              - text: Vous connaissez le THCP ? Eh bien, le CBDP, c’est la même chose… mais pour le CBD. De son p’tit nom
+              - strong [ref=f2e1298]: cannabidiphorol, le CBD-P est un cannabinoïde mineur naturellement présent
+              - text: dans le chanvre.
+            - paragraph [ref=f2e1299]:
+              - text: "Grâce à sa structure moléculaire unique, le CBDP est capable de produire les mêmes effets que le CBD, en version plus puissante et plus rapide, avec un petit high en bonus : Une détente extrême, un"
+              - strong [ref=f2e1300]: apaisement quasi instantané et une relaxation aussi bien physique que mentale
+              - text: ", voilà ce que propose le CBDP."
+            - paragraph [ref=f2e1301]:
+              - text: Totalement
+              - strong [ref=f2e1302]: naturelles et parfaitement légales, les fleurs et résines de CBDP
+              - text: sont idéales pour une soirée décontractée, seul ou à plusieurs, devant la console ou la télé.
+        - generic [ref=f2e1303]:
+          - heading "Fleurs & résines de THV" [level=3] [ref=f2e1304] [cursor=pointer]
+          - generic [ref=f2e1305]:
+            - paragraph [ref=f2e1306]: "Le THV, c’est notre petite star à nous : on n’a même pas le temps de se réapprovisionner que tout est déjà parti."
+            - paragraph [ref=f2e1307]:
+              - text: Ce
+              - strong [ref=f2e1308]: cannabinoïde synthétique est conçu pour imiter les effets du THCV
+              - text: ". Vous voulez un CBD puissant qui ressemble à une bonne indica :"
+              - strong [ref=f2e1309]: effet stimulant et énergisant, détente et euphorie
+              - text: "? Ne cherchez pas plus loin, vous l’avez trouvé."
+              - text: Grâce à un profil de sécurité remarquable, le THV vous fait profiter de ses effets tout en douceur, sans risque de surdosage ni effet indésirable.
+            - paragraph [ref=f2e1310]:
+              - text: Et comme tous nos autres produits,
+              - strong [ref=f2e1311]: les fleurs et résines de THV sont totalement légales et de qualité premium.
+        - generic [ref=f2e1312]:
+          - heading "Fleurs & résines de THCN" [level=3] [ref=f2e1313] [cursor=pointer]
+          - generic [ref=f2e1314]:
+            - paragraph [ref=f2e1315]: Voici la grosse artillerie. Le THCN, c’est en gros du CBD bodybuildé aux prot’ de CBN.
+            - paragraph [ref=f2e1316]: "Vous savez, le CBN, c’est ce que devient le THC quand il vieillit. Avec lui, plus de souci : il procure une décontraction radicale, aussi bien physique que mentale."
+            - paragraph [ref=f2e1317]:
+              - text: "Pas d’effet de high, ni d’euphorie : grâce à sa formule unique, le"
+              - strong [ref=f2e1318]: THCN provoque un calme profond et une agréable sensation de relaxation musculaire.
+              - text: Idéal pour celles et ceux qui ont du mal à trouver le sommeil ou qui veulent déconnecter après une grosse journée.
+            - paragraph [ref=f2e1319]:
+              - text: Dans notre catalogue, c’est la meilleure alternative pour ceux qui cherchent
+              - strong [ref=f2e1320]: des effets très purs, concentrés et totalement légaux.
+        - generic [ref=f2e1321]:
+          - heading "Fleurs & résines de HHCPO" [level=3] [ref=f2e1322] [cursor=pointer]
+          - generic [ref=f2e1323]:
+            - paragraph [ref=f2e1324]: Le HHCPO est interdit depuis 2024, nous ne le commercialisons plus. Le contenu a été conservé à titre d’archive et d’information.
+            - paragraph [ref=f2e1325]:
+              - text: Le
+              - strong [ref=f2e1326]: HHCPO, ou Hexahydrocannabiphorol Acetate, est un cannabinoïde synthétique
+              - text: . Il s’agit de la forme acétylée du HHCP, lui-même dérivé du HHC.
+              - text: Commercialisé après l’interdiction du HHC en 2023, il a rapidement conquis le marché grâce à ses effets aussi puissants que rapides et à ses propriétés psychoactives.
+              - text: Les avis évoquent notamment une sensation d’euphorie et une relaxation intense, encore plus marquées que celles du HHC.
+            - paragraph [ref=f2e1327]:
+              - text: Il n’est plus légal aujourd’hui. Si vous cherchez un produit aux effets similaires, nous
+              - strong [ref=f2e1328]: vous conseillons nos mix à base de 10-OH-HHC
+              - text: ", comme le hash Warzone ou les fleurs Sour Diesel."
+        - generic [ref=f2e1329]:
+          - heading "Fleurs & résines de THCV" [level=3] [ref=f2e1330] [cursor=pointer]
+          - generic [ref=f2e1331]:
+            - paragraph [ref=f2e1332]: Le THCV est interdit depuis 2024, nous ne le commercialisons plus. Le contenu a été conservé à titre d’archive et d’information.
+            - paragraph [ref=f2e1333]:
+              - strong [ref=f2e1334]: Le THCV ou tétrahydrocannivarine est un cannabinoïde mineur naturel aux effets exceptionnels.
+              - text: Connu depuis les années 60, il est essentiellement présent au sein de variétés originaires d’Afrique équatoriale, telles que Malawi, la Red Congolese, la Power Plant ou encore Jack the Ripper.
+            - paragraph [ref=f2e1335]: C’est un cannabinoïde particulièrement intéressant, car ses effets changent en fonction du dosage.
+            - paragraph [ref=f2e1336]: "À faibles doses, il serait capable de produire :"
+            - list [ref=f2e1337]:
+              - listitem [ref=f2e1338]: une sensation de clarté mentale
+              - listitem [ref=f2e1339]: un effet stimulant
+              - listitem [ref=f2e1340]: un effet anxiolytique léger
+            - paragraph [ref=f2e1341]: À dose plus élevée, le THCV peut produire une sensation de high, accompagnée d’un sentiment d’euphorie, rapide et de courte durée.
+            - paragraph [ref=f2e1342]:
+              - text: Le taux de THCV est aujourd’hui limité à 0,3 % en France. Mais si vous
+              - strong [ref=f2e1343]: cherchez un produit similaire, nous conseillons les fleurs et résines de THV.
+        - generic [ref=f2e1344]:
+          - heading "Fleurs & résines de THCP" [level=3] [ref=f2e1345] [cursor=pointer]
+          - generic [ref=f2e1346]:
+            - paragraph [ref=f2e1347]: Le THCP est interdit depuis 2024, nous ne le commercialisons plus. Le contenu a été conservé à titre d’archive et d’information.
+            - paragraph [ref=f2e1348]:
+              - text: Le
+              - strong [ref=f2e1349]: THCP, ou de son nom le tétrahydrocannabiphorol, est souvent appelé Delta-P.
+              - text: Il s’agit d’un cannabinoïde secondaire naturel, très proche du THC.
+            - paragraph [ref=f2e1350]: Comme lui, le THCP est connu pour déclencher les fringales caractéristiques, ainsi qu’un effet de high marqué, doublé d’un sentiment d’euphorie et de bien-être.
+            - paragraph [ref=f2e1351]: Son côté naturel et ses effets similaires au THC, en version plus rapide, ont rapidement conquis une large part des amateurs de CBD psychoactifs.
+            - paragraph [ref=f2e1352]:
+              - text: Le THCP n’est plus disponible à l’achat. Si vous cherchez un produit aux propriétés puissantes,
+              - strong [ref=f2e1353]: nous conseillons les fleurs et résines de 10-OH-HHC.
+        - generic [ref=f2e1354]:
+          - heading "Fleurs & résines de H3CBN" [level=3] [ref=f2e1355] [cursor=pointer]
+          - generic [ref=f2e1356]:
+            - paragraph [ref=f2e1357]: Le H3CBN est interdit depuis 2024, nous ne le commercialisons plus. Le contenu a été conservé à titre d’archive et d’information.
+            - paragraph [ref=f2e1358]:
+              - strong [ref=f2e1359]: Le H3CBN est une version hydrogénée du CBN
+              - text: . Connu sous le nom complet de tri-hydro-cannabinol, il s’agit d’un cannabinoïde synthétique, hydrogéné selon le même procédé que pour le H4CBD.
+            - paragraph [ref=f2e1360]: Le CBN est un cannabinoïde naturel, issu de la dégradation du THC. Il est connu pour ses propriétés sédatives et anxiolytiques, similaires à celles du cannabis vieilli.
+            - paragraph [ref=f2e1361]: En version hydrogénée, le CBN a été apprécié pour ses effets inverses à sa version de base, produisant une sensation d’énergie et une légère psychoactivité, accompagnée d’une impression de concentration et de clarté mentale.
+            - paragraph [ref=f2e1362]:
+              - text: Le H3CBN est désormais interdit. Si vous cherchez un produit à même de le remplacer,
+              - strong [ref=f2e1363]: nous vous conseillons de vous diriger vers les fleurs et résines de THCN.
+        - generic [ref=f2e1364]:
+          - heading "Fleurs & résines de THCJD" [level=3] [ref=f2e1365] [cursor=pointer]
+          - generic [ref=f2e1366]:
+            - paragraph [ref=f2e1367]: Le THCJD est interdit depuis 2024, nous ne le commercialisons plus. Le contenu a été conservé à titre d’archive et d’information.
+            - paragraph [ref=f2e1368]:
+              - strong [ref=f2e1369]: Le THCJD, ou tétrahydrocannabioctyl, est un cannabinoïde naturel assez proche du THCP.
+            - paragraph [ref=f2e1370]: Il est produit naturellement par les fleurs de chanvre et de cannabis, mais en très petite quantité.
+            - paragraph [ref=f2e1371]: Moléculairement, il se différencie du THCP et du THC par une chaîne carbonée plus longue, ce qui le rendrait capable d’une interaction plus forte avec les récepteurs endocannabinoïdes CB1 et CB2.
+            - paragraph [ref=f2e1372]: Cette interaction se traduit par des effets à peu près similaires, mais en version plus puissante, plus rapide et plus courte.
+            - paragraph [ref=f2e1373]:
+              - text: Interdit depuis juin 2024
+              - strong [ref=f2e1374]: ", il a été remplacé par d’autres dérivés comme le 10-OH-HHC et ses mix,"
+              - text: totalement légaux.
+        - generic [ref=f2e1375]:
+          - heading "Fleurs & résines de H4CBD" [level=3] [ref=f2e1376] [cursor=pointer]
+          - generic [ref=f2e1377]:
+            - paragraph [ref=f2e1378]: Le H4CBD est interdit depuis 2024, nous ne le commercialisons plus. Le contenu a été conservé à titre d’archive et d’information.
+            - paragraph [ref=f2e1379]:
+              - text: Le H4CBD est l’un des dérivés à avoir connu la plus grande popularité.
+              - text: Trouvable dans tous les CBD shops, même dans les boutiques physiques, il a fait de nombreux adeptes grâce à ses effets comparables à ceux du CBD… en version bien plus puissante.
+            - paragraph [ref=f2e1380]:
+              - strong [ref=f2e1381]: CBD s
+              - strong [ref=f2e1382]: ynthétique, créé en laboratoire en ajoutant des molécules d’hydrogène
+              - text: à ce cannabinoïde bien connu, il est capable d’exercer une plus grande influence sur les récepteurs endocannabinoïdes, produisant les mêmes effets de détente physique et mentale, ainsi qu’une action anxiolytique et analgésique, sans pour autant provoquer d’effets psychotropes, ni de « high ».
+            - paragraph [ref=f2e1383]:
+              - text: Le H4CBD est aujourd’hui interdit, mais si vous êtes nostalgique de ce CBD bodybuildé,
+              - strong [ref=f2e1384]: nous vous conseillons d’explorer notre catégorie CBDP.
+      - generic [ref=f2e1385]:
+        - heading "QU’EST-CE QUE LE CBD 🌿 ?" [level=2] [ref=f2e1386]
+        - paragraph [ref=f2e1387]:
+          - text: Le
+          - strong [ref=f2e1388]: CBD, ou cannabidiol, est une molécule naturelle
+          - text: présente dans la plante de cannabis Sativa L.
+        - paragraph [ref=f2e1389]:
+          - text: À ses côtés, on retrouve d’autres cannabinoïdes comme le THC (tétrahydrocannabinol) ou le CBG (cannabigérol), mais parmi les plus de 200 composés actifs que le chanvre peut produire,
+          - strong [ref=f2e1390]: le CBD se distingue… par sa douceur.
+          - text: Contrairement au THC, il ne fait pas planer.
+          - strong [ref=f2e1391]: Pas d’euphorie incontrôlée, pas d’accoutumance, pas de brouillard mental.
+          - text: Juste un effet doux, apaisant et potentiellement bénéfique pour votre corps et votre esprit.
+        - heading "COMMENT FONCTIONNE LE CBD ? ⚙️" [level=2] [ref=f2e1392]
+        - paragraph [ref=f2e1393]:
+          - text: C’est simple,
+          - strong [ref=f2e1394]: le CBD ne s’accroche pas directement à notre système endocannabinoïde
+          - text: (celui qui régule humeur, sommeil, douleur, appétit…).
+          - text: "Il a une action bien plus subtile : il influence d’autres récepteurs, qui eux, modulent ensuite notre équilibre interne. Parmi eux, on retrouve notamment :"
+        - list [ref=f2e1395]:
+          - listitem [ref=f2e1396]: "5-HT1A : liés à la sérotonine, donc à l’humeur et à l’anxiété,"
+          - listitem [ref=f2e1397]: "TRPV1 : impliqués dans la douleur et l’inflammation,"
+          - listitem [ref=f2e1398]: GPR55, PPAR-γ… et d’autres encore, tous impliqués dans le domaine du bien-être global.
+        - paragraph [ref=f2e1399]: "Résultat :"
+        - paragraph [ref=f2e1400]:
+          - text: Le CBD est capable de moduler l’équilibre de plusieurs processus biochimiques, ce qui peut produire
+          - strong [ref=f2e1401]: des effets positifs sur l’humeur, la gestion du stress, de l’anxiété et de la douleur, ainsi que sur l’équilibre de la libido, de l’appétit
+          - text: et une foule d’autres effets possibles.
+        - paragraph [ref=f2e1402]: "Mais pas de promesse miracle ici : chaque corps réagit différemment. Et chaque fleur, chaque résine, possède son propre profil en cannabinoïdes et en terpènes et donc sa propre activité."
+        - heading "COMMENT CHOISIR UNE FLEUR OU UNE RÉSINE DE CBD ? 🌱 🤔 🍫" [level=2] [ref=f2e1403]
+        - paragraph [ref=f2e1404]:
+          - text: Il faut savoir que le
+          - strong [ref=f2e1405]: CBD consommé en fleur ou en résine
+          - text: n’agit pas seul. Il interagit avec les autres cannabinoïdes naturellement présents et les autres éléments actifs comme les terpènes et les flavonoïdes.
+        - paragraph [ref=f2e1406]: C’est ce qu’on appelle l’effet d’entourage, et c’est cet effet qui conditionne la qualité, la puissance et la nature des effets ressentis.
+        - paragraph [ref=f2e1407]: "Pour choisir la fleur ou la résine qui vous correspond, faites attention aux critères suivants :"
+        - list [ref=f2e1408]:
+          - listitem [ref=f2e1409]:
+            - strong [ref=f2e1410]: Le taux de CBD
+            - text: ": plus il est élevé, plus les effets sont susceptibles d’être marqués (relaxation, lâcher-prise…)."
+          - listitem [ref=f2e1411]:
+            - strong [ref=f2e1412]: La texture et le goût
+            - text: ": nous proposons des fleurs et des résines aux profils très variés :"
+            - list [ref=f2e1413]:
+              - listitem [ref=f2e1414]: Goût brut, terreux ou épicé, et texture compacte
+              - listitem [ref=f2e1415]: Arômes floraux, fruités, texture plus souple ou mousseuse
+          - listitem [ref=f2e1416]:
+            - strong [ref=f2e1417]: La génétique ou la méthode de confection
+            - text: ": Sativa, indica, outdoor, greenhouse, indoor, ice-o-lator, dry-sift… Chaque mode de culture ou d’extraction influe sur les effets, la concentration et l’arôme final du produit."
+        - paragraph [ref=f2e1418]:
+          - strong [ref=f2e1419]: Le conseil du Chef
+          - text: ": commencez par essayer les produits qui vous attirent le plus, testez-en plusieurs avec des profils différents, explorez les textures et les saveurs pour trouver la fleur ou la résine de CBD qui correspond vraiment à vos préférences et vos ressentis."
+          - text: Et surtout, n’hésitez pas à choisir des cadeaux différents lors de votre commande
+          - strong [ref=f2e1420]: pour découvrir de nouvelles variétés et de nouveaux produits
+          - text: 😉
+        - heading "EST-CE QUE LE CBD EST UNE DROGUE ? 🚫" [level=2] [ref=f2e1421]
+        - paragraph [ref=f2e1422]:
+          - text: "La réponse est claire et simple :"
+          - strong [ref=f2e1423]: non, le CBD n’est pas une drogue.
+        - paragraph [ref=f2e1424]:
+          - text: En France, comme dans la plupart des pays européens, le CBD n’est pas classé comme stupéfiant. Pourquoi ? Parce qu’
+          - strong [ref=f2e1425]: il ne provoque ni addiction, ni effet psychotrope.
+        - paragraph [ref=f2e1426]:
+          - text: Ce qui signifie que vous pouvez en acheter et en consommer librement, à condition qu’il soit issu de variétés de chanvre autorisées et qu’il présente un taux de THC inférieur ou égal à 0,2 %.
+          - text: "Et pour ceux qui veulent du concret : comme le rappellent l’OMS (Organisation mondiale de la santé) et l’ANSM (Agence nationale de sécurité du médicament et des produits de santé) :"
+        - paragraph [ref=f2e1427]:
+          - text: «
+          - strong [ref=f2e1428]: L’absorption de cannabidiol n’est pas dangereuse pour la santé
+          - text: et il est généralement bien toléré. »
+        - paragraph [ref=f2e1429]: "En résumé : avec le CBD, y a pas de mal à se faire du bien."
+        - heading "POURQUOI CHOISIR CBDOO ? 👌" [level=2] [ref=f2e1430]
+        - paragraph [ref=f2e1431]: "Commander sur la boutique de CBD en ligne CBDOO.fr, c’est l’assurance :"
+        - list [ref=f2e1432]:
+          - listitem [ref=f2e1433]: D’un rapport qualité-prix imbattable.
+          - listitem [ref=f2e1434]: D’un SAV disponible et réactif. Nos conseillers experts sont accessibles 7 j/7j par e-mail, tchat et téléphone.
+          - listitem [ref=f2e1435]: D’un service de livraison express, 24-48 h. Livraison à domicile ou point relais dans toute la France.
+      - generic [ref=f2e1437]:
+        - generic [ref=f2e1438]:
+          - heading "Où acheter du CBD 🛒 ?" [level=3] [ref=f2e1439] [cursor=pointer]
+          - generic [ref=f2e1440]:
+            - paragraph [ref=f2e1441]:
+              - text: Vous pouvez acheter des fleurs et des résines de CBD
+              - strong [ref=f2e1442]: en boutique physique
+              - text: ou sur
+              - strong [ref=f2e1443]: des CBD shops en ligne spécialisés.
+            - paragraph [ref=f2e1444]:
+              - text: En boutique, l’avantage, c’est que vous pouvez voir et sentir les produits avant l’achat. Mais l’inconvénient, c’est que les magasins de CBD en physique ont souvent des coûts de fonctionnement élevés (loyers, charges, électricité…), ce qui fait évidemment grimper les prix.
+              - text: En plus, comme l’espace d’une boutique n’est pas illimité, le choix de produits ou de cannabinoïdes est souvent réduit.
+            - paragraph [ref=f2e1445]: "À l’inverse, les CBD shops en ligne comme CBDOO n’ont pas les mêmes contraintes financières, ce qui nous permet de vous offrir :"
+            - list [ref=f2e1446]:
+              - listitem [ref=f2e1447]:
+                - text: Des
+                - strong [ref=f2e1448]: prix généraux jusqu’à 2,5 fois moins chers
+                - text: qu’en boutique physique
+              - listitem [ref=f2e1449]:
+                - text: Un catalogue bien plus vaste (
+                - strong [ref=f2e1450]: près de 300 références
+                - text: de fleurs et résines !)
+              - listitem [ref=f2e1451]:
+                - text: Des tarifs accessibles
+                - strong [ref=f2e1452]: dès 1,50 €/g pour les fleurs de CBD et 1,80 €/g pour les résines de CBD
+            - paragraph [ref=f2e1453]:
+              - text: Et si vous ne pouvez pas toucher le produit avant l’achat, on compense avec u
+              - strong [ref=f2e1454]: n service client ultra-réactif,
+              - text: prêt à résoudre le moindre souci.
+            - paragraph [ref=f2e1455]: Ce n’est pas pour rien qu’on affiche une note de 9,7/10 sur plus de 600 avis sur Société des Avis Garantis !
+        - generic [ref=f2e1456]:
+          - heading "Peut-on acheter du CBD en pharmacie 🏥 ?" [level=3] [ref=f2e1457] [cursor=pointer]
+          - generic [ref=f2e1458]:
+            - paragraph [ref=f2e1459]:
+              - text: Oui, vous pouvez trouver du CBD dans les pharmacies… mais pas sous toutes ses formes.
+              - text: "Si vous cherchez des fleurs ou résines de CBD brutes, ce n’est pas le bon endroit : les pharmacies ne sont pas autorisées à en vendre."
+            - paragraph [ref=f2e1460]:
+              - text: En revanche, vous pourrez y trouver
+              - strong [ref=f2e1461]: du CBD sous d’autres formes
+              - text: ", souvent intégrées à des produits bien-être ou cosmétiques, comme :"
+            - list [ref=f2e1462]:
+              - listitem [ref=f2e1463]:
+                - strong [ref=f2e1464]: Des tisanes infusées au CBD
+                - text: (pour le sommeil, pour maigrir, pour l’apaisement…)
+              - listitem [ref=f2e1465]:
+                - strong [ref=f2e1466]: Des produits topiques
+                - text: (baumes, crèmes, pommades, roll-on)
+              - listitem [ref=f2e1467]:
+                - strong [ref=f2e1468]: Des produits d’hygiène
+                - text: (savons, shampoings, gels douche…)
+              - listitem [ref=f2e1469]:
+                - strong [ref=f2e1470]: Des compléments alimentaires à base de CBD
+                - text: (gélules, huiles enrichies, protéines de chanvre…)
+            - paragraph [ref=f2e1471]:
+              - text: "Bon à savoir : les produits au CBD vendus en pharmacie sont souvent"
+              - strong [ref=f2e1472]: plus conventionnels, moins concentrés, et généralement plus chers
+              - text: que ceux proposés dans les CBD shops spécialisés en ligne.
+        - generic [ref=f2e1473]:
+          - heading "Meilleur CBD Shop en ligne 🏆 ?" [level=3] [ref=f2e1474] [cursor=pointer]
+          - generic [ref=f2e1475]:
+            - paragraph [ref=f2e1476]:
+              - text: Oui,
+              - strong [ref=f2e1477]: CBDOO fait partie des meilleurs CBD shops en ligne
+              - text: ", et ce n’est pas pour nous vanter, nous n’inventons rien, voyez plutôt les avis de nos clients !"
+              - text: Une note moyenne de
+              - strong [ref=f2e1478]: 9,7/10 sur près de 600 avis vérifiés sur Société des Avis Garantis
+              - text: . Vous ne nous croyez pas ? Il suffit de cliquer sur le petit logo en bas à gauche de l’écran !
+            - paragraph [ref=f2e1479]
+            - paragraph [ref=f2e1480]: "On explique notre succès par l’application stricte de nos deux priorités :"
+            - paragraph [ref=f2e1481]
+            - paragraph [ref=f2e1482]:
+              - strong [ref=f2e1483]: "Priorité n°1 : la qualité des produits."
+              - text: Nous nous rendons directement chez les producteurs pour sélectionner nous-mêmes nos fleurs et résines de CBD. Chaque variété est testée, goûtée, vérifiée… et nous ne proposons que ce que nous consommerions nous-mêmes. Aucun compromis.
+            - paragraph [ref=f2e1484]:
+              - strong [ref=f2e1485]: "Priorité n°1 ex æquo : votre satisfaction."
+              - text: Notre équipe met tout en œuvre pour être proche de vos besoins et vous satisfaire.
+              - text: Vous avez besoin d’un conseil ? Une question ? Vous trouvez que quelque chose n’est pas clair ?
+              - text: Tchat, mail ou téléphone, vous avez le choix,
+              - strong [ref=f2e1486]: on vous répond 7 j/7 et 24 h/24.
+              - text: N’hésitez pas à nous contacter, chez CBDOO, on est toujours là pour vous.
+        - generic [ref=f2e1487]:
+          - heading "Code Promo CBD 💰" [level=3] [ref=f2e1488] [cursor=pointer]
+          - generic [ref=f2e1489]:
+            - paragraph [ref=f2e1490]: Pour nous, le CBD doit être accessible à tout le monde.
+            - paragraph [ref=f2e1491]:
+              - text: C’est pourquoi nos prix n’augmentent pas au fil du temps et que chaque mois, nous mettons de nouvelles promotions en place sur une large partie de notre catalogue.
+              - text: "Mais pour aller encore plus loin, vous pouvez également profiter :"
+            - list [ref=f2e1492]:
+              - listitem [ref=f2e1493]:
+                - strong [ref=f2e1494]: De 10 % de réduction sur votre première commande
+                - text: "et des frais de port offerts avec le code promo CBD : NOUVEAU"
+              - listitem [ref=f2e1495]:
+                - strong [ref=f2e1496]: De 10 % de réduction supplémentaires et les frais de port offerts
+                - text: en vous inscrivant à notre newsletter, qui vous permet également de rester informé de nos promotions, de nos nouveaux produits et des arrivages
+              - listitem [ref=f2e1497]:
+                - text: Du programme de parrainage, qui vous permet d’obtenir
+                - strong [ref=f2e1498]: des bons d’achat équivalents à 10 % de chaque commande effectuée par votre filleul, à vie
+                - text: "! Pour en savoir plus, rendez-vous sur"
+                - link "notre page dédiée au parrainage." [ref=f2e1499] [cursor=pointer]:
+                  - /url: http://localhost:8080/parrainage/
+            - paragraph [ref=f2e1500]: "CBDOO : des fleurs et résines de CBD pas chères, et pour tous !"
+        - generic [ref=f2e1501]:
+          - heading "Le CBD légal ou pas ⚖️ ?" [level=3] [ref=f2e1502] [cursor=pointer]
+          - generic [ref=f2e1503]:
+            - paragraph [ref=f2e1504]: "Les produits à base de CBD et les dérivés du chanvre sont encadrés par plusieurs réglementations. Ils sont autorisés par la législation s’ils respectent les articles L. 5132-86 et R.5132-86 II du code de la santé publique (CSP) :"
+            - list [ref=f2e1505]:
+              - listitem [ref=f2e1506]:
+                - text: Les produits ne doivent pas contenir
+                - strong [ref=f2e1507]: plus de 0,2 % de THC
+              - listitem [ref=f2e1508]:
+                - text: Les produits contenant du CBD doivent être
+                - strong [ref=f2e1509]: issus de variétés de plantes répertoriées
+                - text: dans le catalogue partagé des variétés de plantes agricoles ou dans le catalogue officiel des espèces et des variétés cultivées en France.
+              - listitem [ref=f2e1510]:
+                - text: La culture de fleurs et de feuilles de chanvre en France est exclusivement réservée aux agriculteurs qui sont
+                - strong [ref=f2e1511]: en conformité avec la réglementation européenne et française.
+            - paragraph [ref=f2e1512]: Ensuite, différentes réglementations s’appliquent selon l’utilisation des produits, qu’il s’agisse des denrées alimentaires, des produits à inhaler ou encore des produits cosmétiques (3).
+            - paragraph [ref=f2e1513]:
+              - text: Chez CBDOO, nous mettons tout en œuvre pour nous conformer scrupuleusement aux législations en vigueur en France et dans chacun des pays européens dans lesquels nous proposons
+              - strong [ref=f2e1514]: la vente et la livraison de CBD.
+        - generic [ref=f2e1515]:
+          - heading "Comment est produit le CBD 🍃 ?" [level=3] [ref=f2e1516] [cursor=pointer]
+          - generic [ref=f2e1517]:
+            - paragraph [ref=f2e1518]:
+              - text: Le CBD (cannabidiol) est
+              - strong [ref=f2e1519]: un cannabinoïde naturellement synthétisé par les plantes de chanvre
+              - text: (Cannabis Sativa L.), et plus particulièrement au niveau des fleurs, là où se concentrent les trichomes.
+            - paragraph [ref=f2e1520]:
+              - strong [ref=f2e1521]: "Pour les résines :"
+              - text: Le CBD est extrait de manière 100 % naturelle, par tamisage manuel ou mécanique.
+              - text: Cette méthode permet de séparer délicatement les trichomes, qui contiennent les cannabinoïdes, les terpènes et les flavonoïdes, de la matière végétale brute.
+              - text: C’est ce processus au plus proche des techniques traditionnelles qui donne naissance à
+              - strong [ref=f2e1522]: nos hash CBD riches, puissants et authentiques
+              - text: . La texture mousseuse, grasse ou compacte, et la couleur des hash de CBD varient en fonction de la méthode de confection et de pressage.
+            - paragraph [ref=f2e1523]:
+              - strong [ref=f2e1524]: "Pour nos huiles, gummies et concentrés :"
+              - text: Le CBD est extrait à partir de fleurs naturelles via un procédé d’extraction au CO₂ supercritique à froid.
+              - text: "C’est la méthode la plus propre et la plus sûre. Avec elle :"
+              - strong [ref=f2e1525]: Pas de solvants chimiques, Aucune impureté végétale et une conservation maximale des cannabinoïdes
+              - text: avec un taux de THC contrôlé à moins de 0,2%.
+            - paragraph [ref=f2e1526]:
+              - text: On obtient alors
+              - strong [ref=f2e1527]: un isolat de CBD pur à plus de 99 %,
+              - text: présenté sous forme de cristaux. Il peut être utilisé tel quel ou infusé dans des huiles végétales, des produits alimentaires ou des concentrés.
+            - paragraph
+        - generic [ref=f2e1528]:
+          - heading "Quels sont les bienfaits du CBD ✅ ?" [level=3] [ref=f2e1529] [cursor=pointer]
+          - generic [ref=f2e1530]:
+            - paragraph [ref=f2e1531]: Le CBD est loin d’être une molécule comme les autres. Contrairement au THC et à d’autres cannabinoïdes, il n’interagit pas directement avec les récepteurs CB1 et CB2 du système endocannabinoïde (SEC). À la place, il agit en douceur via des récepteurs périphériques (comme 5-HT1A ou TRPV1) qui modulent indirectement l’activité du SEC.
+            - paragraph [ref=f2e1532]:
+              - text: "Résultat :"
+              - strong [ref=f2e1533]: une action légère, apaisante… et potentiellement bénéfique
+              - text: "sur de nombreuses fonctions essentielles de l’organisme :"
+            - list [ref=f2e1534]:
+              - listitem [ref=f2e1535]: L’anxiété et le stress
+              - listitem [ref=f2e1536]: L’endormissement et la qualité de sommeil
+              - listitem [ref=f2e1537]: Les réponses immunitaires du corps
+              - listitem [ref=f2e1538]: L’appétit
+              - listitem [ref=f2e1539]: Le cycle menstruel
+              - listitem [ref=f2e1540]: La récupération musculaire
+              - listitem [ref=f2e1541]: La libido
+              - listitem [ref=f2e1542]: La production de sébum et les problèmes de peau comme l’acné
+              - listitem [ref=f2e1543]: … et bien d’autres encore
+            - paragraph [ref=f2e1544]:
+              - text: "Mais attention : ces effets, bien que soutenus par des observations scientifiques prometteuses,"
+              - strong [ref=f2e1545]: font encore l’objet d’études.
+              - text: Les mécanismes biochimiques restent complexes et partiellement compris.
+            - paragraph [ref=f2e1546]:
+              - text: En clair ?
+              - strong [ref=f2e1547]: Les effets du CBD varient d’un individu à l’autre
+              - text: et d’un produit à l’autre, en fonction du dosage en CBD, de la présence d’autres cannabinoïdes mineurs (CBN, CBG, etc.) et des composés actifs comme les terpènes.
+            - paragraph [ref=f2e1548]: Pour bien choisir, testez, écoutez votre corps… et préférez toujours des produits analysés, sourcés et bien formulés. Et pour en apprendre plus sur le CBD et les avancées scientifiques à son sujet n’hésitez pas à consulter notre blog spécialisé !
+            - paragraph
+        - generic [ref=f2e1549]:
+          - heading "Le CBD fait-il planer 🛩️ ?" [level=3] [ref=f2e1550] [cursor=pointer]
+          - generic [ref=f2e1551]:
+            - paragraph [ref=f2e1552]:
+              - strong [ref=f2e1553]: Non ! Le CBD ne fait pas planer !
+              - text: "Et c’est là tout son avantage : vous profitez des bienfaits de la molécule"
+              - strong [ref=f2e1554]: sans être high.
+            - paragraph [ref=f2e1555]:
+              - text: Avec le CBD, vous profitez d’un moment de détente, des arômes et
+              - strong [ref=f2e1556]: des saveurs authentiques des fleurs de chanvre et des résines, sans risques
+              - text: ": aucune euphorie, aucun trouble de la perception ou de la vision, aucun impact sur votre temps de réaction ou votre faculté à prendre des décisions."
+            - paragraph [ref=f2e1557]: Le CBD, c’est que du kif, sans danger.
+            - paragraph [ref=f2e1558]:
+              - text: Néanmoins, si vous êtes curieux de
+              - strong [ref=f2e1559]: découvrir d’autres cannabinoïdes légaux
+              - text: issus du chanvre, nous vous conseillons d’explorer notre sélection de
+              - link "dérivés de CBD" [ref=f2e1560] [cursor=pointer]:
+                - /url: http://localhost:8080/produits-CBD/derives-cbd/
+              - text: ", aux profils plus marqués et aux effets plus variés."
+        - generic [ref=f2e1561]:
+          - 'heading "La dépendance au CBD : est-ce possible 🚨 ?" [level=3] [ref=f2e1562] [cursor=pointer]'
+          - generic [ref=f2e1563]:
+            - paragraph [ref=f2e1564]:
+              - text: Rassurez-vous,
+              - strong [ref=f2e1565]: la dépendance au CBD n’est pas possible
+              - text: . C’est l’une des raisons majeures pour lesquelles, contrairement au THC, il est totalement légal en France et dans la plupart des pays européens.
+            - paragraph [ref=f2e1566]:
+              - text: "Selon l’OMS (Organisation mondiale de la santé) et l’ANSM (Agence nationale de sécurité du médicament et des produits de santé) : «"
+              - strong [ref=f2e1567]: L’absorption de cannabidiol n’est pas dangereuse pour la santé
+              - text: et il est généralement bien toléré. »
+            - paragraph [ref=f2e1568]: "Le CBD est ainsi reconnu par les principales autorités de santé comme un produit :"
+            - list [ref=f2e1569]:
+              - listitem [ref=f2e1570]: Non dangereux
+              - listitem [ref=f2e1571]: Bien toléré par la majorité des consommateurs
+              - listitem [ref=f2e1572]: Non addictif
+              - listitem [ref=f2e1573]: Non psychoactif
+            - paragraph [ref=f2e1574]:
+              - text: En pratique, ça veut dire que vous pouvez
+              - strong [ref=f2e1575]: consommer du CBD sans crainte de devenir accro
+              - text: ", vous pouvez arrêter à tout moment et en consommer sans subir de troubles cognitifs ou de perte de contrôle. Son usage est compatible avec une routine bien-être, un mode de vie actif ou une recherche de soulagement ciblé (stress, sommeil, récupération…)."
+            - paragraph [ref=f2e1576]:
+              - text: "Petit rappel :"
+              - strong [ref=f2e1577]: le CBD n’est pas un médicament.
+              - text: Si vous suivez un traitement médical ou souffrez d’une pathologie spécifique, demandez toujours conseil à un professionnel de santé avant d’en consommer.
+        - generic [ref=f2e1578]:
+          - heading "Comment consommer du CBD 🍵 ?" [level=3] [ref=f2e1579] [cursor=pointer]
+          - generic [ref=f2e1580]:
+            - paragraph [ref=f2e1581]: Comment consommer du CBD 🍵 ?
+            - paragraph [ref=f2e1582]:
+              - text: Comme vous le savez, la législation à propos du CBD bouge sans cesse. Depuis le 15 mais 2026, il
+              - strong [ref=f2e1583]: n’est plus considéré comme légal de consommer du CBD par ingestion en France
+              - text: .
+            - paragraph [ref=f2e1584]: Aussi, en ce qui concerne la consommation de CBD nous vous conseillons la vaporisation. Il s’agit de la technique que nous privilégions pour une expérience gustative authentique et un ressenti optimal.
+            - paragraph [ref=f2e1585]: Il suffit de vous munir d’un vaporisateur compatible, de régler la température adaptée, puis de placer votre produit dans la chambre prévue à cet effet. Utilisez ensuite votre appareil selon les recommandations du fabricant.
+            - paragraph [ref=f2e1586]:
+              - strong [ref=f2e1587]: Températures conseillées
+              - text: ":"
+            - list [ref=f2e1588]:
+              - listitem [ref=f2e1589]: "Fleurs de CBD : 175 à 190°C"
+              - listitem [ref=f2e1590]: "Résines de CBD : 190 à 200°C"
+              - listitem [ref=f2e1591]: "Concentrés de CBD : 200 à 220°C"
+            - paragraph [ref=f2e1592]: "Astuce : commencez toujours par une température basse, puis augmentez progressivement pour trouver l’intensité et le rendu aromatique qui vous conviennent."
+        - generic [ref=f2e1593]:
+          - heading "Quand utiliser du CBD 🕐 ?" [level=3] [ref=f2e1594] [cursor=pointer]
+          - generic [ref=f2e1595]:
+            - paragraph [ref=f2e1596]:
+              - text: Le moment idéal pour utiliser du CBD dépend principalement du
+              - strong [ref=f2e1597]: type de produit choisi
+              - text: et de vos
+              - strong [ref=f2e1598]: préférences personnelles
+              - text: .
+            - paragraph [ref=f2e1599]:
+              - text: Chez CBDOO, nous recommandons principalement la
+              - strong [ref=f2e1600]: vaporisation
+              - text: ", une méthode appréciée pour sa rapidité d’utilisation et sa restitution fidèle des arômes naturels des fleurs, résines et concentrés de CBD."
+            - paragraph [ref=f2e1601]:
+              - text: Le bon moment dépend ensuite de
+              - strong [ref=f2e1602]: votre routine, de vos habitudes et du type de produit choisi
+              - text: .
+            - list [ref=f2e1603]:
+              - listitem [ref=f2e1604]:
+                - strong [ref=f2e1605]: En journée
+                - text: ": privilégiez les"
+                - strong [ref=f2e1606]: fleurs de type sativa
+                - text: ", ainsi que les"
+                - strong [ref=f2e1607]: résines et concentrés aux concentrations modérées en CBD
+                - text: . Vous pouvez également opter pour des produits contenant du
+                - strong [ref=f2e1608]: CBG
+                - text: ", souvent appréciés pour une utilisation en journée."
+              - listitem [ref=f2e1609]:
+                - strong [ref=f2e1610]: En soirée
+                - text: ": pour un moment de détente après la journée, privilégiez plutôt les"
+                - strong [ref=f2e1611]: variétés indica
+                - text: ", généralement appréciées pour leurs profils aromatiques plus enveloppants, tandis que les"
+                - strong [ref=f2e1612]: sativa
+                - text: conviendront davantage à une soirée plus dynamique.
+              - listitem [ref=f2e1613]:
+                - strong [ref=f2e1614]: Avant le coucher
+                - text: ": certaines personnes préfèrent des produits aux"
+                - strong [ref=f2e1615]: concentrations plus élevées en CBD
+                - text: ", associés à des"
+                - strong [ref=f2e1616]: profils indica
+                - text: ou à des formulations contenant du
+                - strong [ref=f2e1617]: CBN
+                - text: ", souvent choisies pour une utilisation en fin de journée."
+            - paragraph [ref=f2e1618]:
+              - text: Chaque personne ayant ses propres habitudes et préférences, nous vous conseillons de
+              - strong [ref=f2e1619]: commencer progressivement
+              - text: afin de trouver le rythme et les produits qui vous conviennent le mieux.
+            - paragraph
+        - generic [ref=f2e1620]:
+          - heading "Comment doser le CBD 🎚️" [level=3] [ref=f2e1621] [cursor=pointer]
+          - generic [ref=f2e1622]:
+            - paragraph [ref=f2e1623]:
+              - text: Comme pour l’heure idéale de prise, l
+              - strong [ref=f2e1624]: a dose idéale de CBD dépend de plusieurs facteurs
+              - text: ". Les plus déterminants sont :"
+            - list [ref=f2e1625]:
+              - listitem [ref=f2e1626]:
+                - strong [ref=f2e1627]: La masse corporelle
+                - text: ": comme tout produit actif, la dose varie en fonction du poids de chaque individu."
+              - listitem [ref=f2e1628]:
+                - strong [ref=f2e1629]: La tolérance individuelle
+                - text: ": certaines personnes sont plus sensibles que d’autres aux cannabinoïdes."
+              - listitem [ref=f2e1630]:
+                - strong [ref=f2e1631]: L’intensité des effets recherchés
+              - listitem [ref=f2e1632]:
+                - strong [ref=f2e1633]: La voie d’administration
+                - text: ": comme on l’a vu pour l’heure idéale de prise, les différentes manières de consommer du CBD influent sur la puissance des effets et leur durée."
+            - paragraph [ref=f2e1634]: Pour vous donner un ordre d’idée, voici un petit tableau récapitulatif. Pour un dosage plus précis, n’hésitez pas à consulter nos articles détaillant les effets des produits et des modes de prise.
+            - table [ref=f2e1635]:
+              - rowgroup [ref=f2e1636]:
+                - row "Masse corporelle (kg) Dose basse (effet léger) Dose haute (effet fort) Effets recherchés" [ref=f2e1637]:
+                  - cell "Masse corporelle (kg)" [ref=f2e1638]:
+                    - strong [ref=f2e1639]: Masse corporelle (kg)
+                  - cell "Dose basse (effet léger)" [ref=f2e1640]:
+                    - strong [ref=f2e1641]: Dose basse (effet léger)
+                  - cell "Dose haute (effet fort)" [ref=f2e1642]:
+                    - strong [ref=f2e1643]: Dose haute (effet fort)
+                  - cell "Effets recherchés" [ref=f2e1644]:
+                    - strong [ref=f2e1645]: Effets recherchés
+                - row "Moins de 60 kg 5 – 10 mg 20 – 30 mg Relaxation, amélioration du sommeil" [ref=f2e1646]:
+                  - cell "Moins de 60 kg" [ref=f2e1647]
+                  - cell "5 – 10 mg" [ref=f2e1648]
+                  - cell "20 – 30 mg" [ref=f2e1649]
+                  - cell "Relaxation, amélioration du sommeil" [ref=f2e1650]
+                - row "60 – 90 kg 10 – 20 mg 30 – 50 mg Réduction du stress, anxiété modérée" [ref=f2e1651]:
+                  - cell "60 – 90 kg" [ref=f2e1652]
+                  - cell "10 – 20 mg" [ref=f2e1653]
+                  - cell "30 – 50 mg" [ref=f2e1654]
+                  - cell "Réduction du stress, anxiété modérée" [ref=f2e1655]
+                - row "Plus de 90 kg 20 – 30 mg 50 – 70 mg Douleurs chroniques, anxiété sévère" [ref=f2e1656]:
+                  - cell "Plus de 90 kg" [ref=f2e1657]
+                  - cell "20 – 30 mg" [ref=f2e1658]
+                  - cell "50 – 70 mg" [ref=f2e1659]
+                  - cell "Douleurs chroniques, anxiété sévère" [ref=f2e1660]
+            - paragraph [ref=f2e1661]
+            - paragraph [ref=f2e1662]:
+              - text: Ces dosages sont donnés à titre indicatif. On considère en général qu’il s’agit de
+              - strong [ref=f2e1663]: la dose optimale pour obtenir les meilleurs résultats
+              - text: . En respectant ces doses, vous maximisez les bienfaits du CBD, vous évitez le gaspillage et vous ajustez au mieux les effets à vos besoins réels.
+            - paragraph [ref=f2e1664]:
+              - text: "Mais vous pouvez vous rassurer :"
+              - strong [ref=f2e1665]: avec le CBD, aucun risque de surdosage
+              - text: . Le corps absorbe ce dont il a besoin, puis sature naturellement. Même en cas de prise excessive, le CBD n’entraîne pas d’effets graves ni de dépendance. Il peut simplement devenir moins efficace si vous en consommez trop d’un coup, donc ce n’est pas une raison pour en abuser !
+        - generic [ref=f2e1666]:
+          - 'heading "Fleurs de CBD : est-il possible de les fumer 🚭 ?" [level=3] [ref=f2e1667] [cursor=pointer]'
+          - generic [ref=f2e1668]:
+            - paragraph [ref=f2e1669]:
+              - strong [ref=f2e1670]: Le flou juridique autour du CBD
+              - text: "et la commercialisation de produits comme les cigarettes ou « joints » préroulés peuvent prêter à confusion. Pourtant, l’arrêté du 30 décembre 2021, confirmé en 2023, est clair :"
+              - strong [ref=f2e1671]: le CBD vendu ne doit pas être fumé, ni être présenté ou promu à cette fin
+              - text: .
+            - paragraph [ref=f2e1672]:
+              - text: La raison ? Ce n’est pas le CBD en lui-même qui pose problème, mais l
+              - strong [ref=f2e1673]: a combustion du chanvre, qui génère des substances toxique
+              - text: "s : goudrons, monoxyde de carbone, particules fines… qui peuvent nuire gravement aux poumons."
+            - paragraph [ref=f2e1674]: En pratique, si vous êtes tenté de fumer du CBD comme du cannabis, sachez que c’est interdit.
+            - paragraph [ref=f2e1675]: Et bien que cela ne constitue pas un délit pénal, vous vous exposez à des problèmes lors d’un contrôle, notamment si les forces de l’ordre interprètent cela comme un usage de stupéfiants.
+        - generic [ref=f2e1676]:
+          - 'heading "Légalité des molécules dérivées : THM, CBDP, 10 OH HHC, HHC, HHCPO, THCP, THCV, THCPO... ❓" [level=3] [ref=f2e1677] [cursor=pointer]'
+          - generic [ref=f2e1678]:
+            - paragraph [ref=f2e1679]:
+              - text: Le
+              - strong [ref=f2e1680]: marché du CBD en France évolue rapidement
+              - text: ". De nouvelles molécules issues du chanvre apparaissent régulièrement : THM, CBDP, 10-OH-HHC, HHC, HHCPO, H4CBD, THCP, THCV, THCJD, H3CBN, THCPO…"
+            - paragraph [ref=f2e1681]:
+              - text: En France,
+              - strong [ref=f2e1682]: le CBD est classé dans les compléments alimentaires
+              - text: . Dans ce domaine une molécule ne peut pas être interdite d’office si elle n’est pas issue d’une molécule déjà classée stupéfiant. Elle peut donc être commercialisée légalement, jusqu’à ce que l’ANSM (Agence nationale de sécurité du médicament) rende un avis.
+              - strong [ref=f2e1683]: Si un risque est prouvé, la molécule est interdite
+              - text: ". C’est ce qui est arrivé pour : le HHC, le HHCPO, le H4CBD, le THCP, le THCV, le THCJD, le H3CBN, le THCPO et tous les dérivés interdits en juin 2024."
+            - paragraph [ref=f2e1684]: Mais tous les produits que nous proposons actuellement, en 2025, sur CBDOO sont 100 % légaux. Nous suivons de près les décisions de l’ANSM et retirons sans délai toute molécule qui deviendrait non conforme.
+            - paragraph [ref=f2e1685]:
+              - text: "Vous pouvez donc acheter du 10-OH-HHC, du THV, du THCN, du MCPN, du CBDP ou du THM via notre CBD shop et en consommer librement :"
+              - strong [ref=f2e1686]: ces néocannabinoïdes sont autorisés et totalement légaux.
+        - generic [ref=f2e1687]:
+          - 'heading "Conduite automobile : peut-on conduire sous CBD 🚓 ?" [level=3] [ref=f2e1688] [cursor=pointer]'
+          - generic [ref=f2e1689]:
+            - paragraph [ref=f2e1690]:
+              - text: "C’est une question qui revient souvent de la part des personnes qui consomment ou souhaitent consommer du CBD :"
+              - strong [ref=f2e1691]: peut-on conduire sous CBD ?
+            - paragraph [ref=f2e1692]:
+              - strong [ref=f2e1693]: La réponse est qu’il vaut très clairement mieux éviter.
+              - text: Car si la question est légitime, et que sur le papier le CBD et sa consommation sont légaux, puisqu’il n’altère ni vos réflexes, ni votre vigilance, il y a une différence entre la théorie et la pratique.
+            - paragraph [ref=f2e1694]:
+              - text: Même si les produits au CBD respectent la limite légale et contiennent moins de 0,2 % de THC,
+              - strong [ref=f2e1695]: ce mini-taux peut suffire à faire ressortir un test salivaire positif.
+            - paragraph [ref=f2e1696]: "Et en France, les tests routiers ne mesurent pas la quantité : ils détectent simplement la présence ou l’absence de THC. Un contrôle peut donc vous exposer à des complications, même si vous êtes parfaitement dans la légalité. Vous pouvez tout de même vous rassurer : de nombreux cas se soldent par un non-lieu."
+            - paragraph [ref=f2e1697]:
+              - text: Néanmoins, nous considérons
+              - strong [ref=f2e1698]: qu’il vaut certainement mieux éviter de conduire après avoir consommé du CBD.
+        - generic [ref=f2e1699]:
+          - heading "Quelle est la différence entre le CBD et le THC 🌱 ?" [level=3] [ref=f2e1700] [cursor=pointer]
+          - generic [ref=f2e1701]:
+            - paragraph [ref=f2e1702]:
+              - strong [ref=f2e1703]: Le CBD (cannabidiol) et le THC (tétrahydrocannabinol) sont les deux cannabinoïdes
+              - text: les plus présents dans les plants de cannabis.
+            - paragraph [ref=f2e1704]: Ils sont souvent comparés parce qu’il sont les deux cannabinoïdes principaux… mais ils ne partagent pas du tout les mêmes effets !
+            - paragraph [ref=f2e1705]:
+              - text: En réalité,
+              - strong [ref=f2e1706]: leurs structures chimiques et mécanismes d’action sont très différents
+              - text: ", ce qui se ressent dans leurs effets sur le corps et l’esprit."
+            - paragraph [ref=f2e1707]:
+              - text: Pour vous y retrouver facilement, voici un tableau récapitulatif clair
+              - strong [ref=f2e1708]: "des différences principales entre le CBD et le THC :"
+            - paragraph [ref=f2e1709]
+            - table [ref=f2e1710]:
+              - rowgroup [ref=f2e1711]:
+                - row "Critère CBD (Cannabidiol) THC (Tétrahydrocannabinol)" [ref=f2e1712]:
+                  - cell "Critère" [ref=f2e1713]:
+                    - strong [ref=f2e1714]:
+                      - emphasis [ref=f2e1715]: Critère
+                  - cell "CBD (Cannabidiol)" [ref=f2e1716]:
+                    - strong [ref=f2e1717]: CBD (Cannabidiol)
+                  - cell "THC (Tétrahydrocannabinol)" [ref=f2e1718]:
+                    - strong [ref=f2e1719]: THC (Tétrahydrocannabinol)
+                - row "Effets psychoactifs Aucun effet psychoactif, ni psychotrope, ni addictif Oui, provoque euphorie, altération de la perception, mémoire, coordination…" [ref=f2e1720]:
+                  - cell "Effets psychoactifs" [ref=f2e1721]:
+                    - strong [ref=f2e1722]: Effets psychoactifs
+                  - cell "Aucun effet psychoactif, ni psychotrope, ni addictif" [ref=f2e1723]
+                  - cell "Oui, provoque euphorie, altération de la perception, mémoire, coordination…" [ref=f2e1724]
+                - row "Légalité (France/UE) 100 % légal si taux de THC ≤ 0,2 % Illégal en France ; strictement réglementé dans de nombreux pays" [ref=f2e1725]:
+                  - cell "Légalité (France/UE)" [ref=f2e1726]:
+                    - strong [ref=f2e1727]:
+                      - emphasis [ref=f2e1728]: Légalité (France/UE)
+                  - cell "100 % légal si taux de THC ≤ 0,2 %" [ref=f2e1729]
+                  - cell "Illégal en France ; strictement réglementé dans de nombreux pays" [ref=f2e1730]
+                - row "Tolérance / Sécurité Très bien toléré, peu d’effets secondaires (sauf à très très haute dose) Peut provoquer anxiété, paranoïa, bouche sèche, yeux rouges, somnolence, etc." [ref=f2e1731]:
+                  - cell "Tolérance / Sécurité" [ref=f2e1732]:
+                    - strong [ref=f2e1733]:
+                      - emphasis [ref=f2e1734]: Tolérance / Sécurité
+                  - cell "Très bien toléré, peu d’effets secondaires (sauf à très très haute dose)" [ref=f2e1735]
+                  - cell "Peut provoquer anxiété, paranoïa, bouche sèche, yeux rouges, somnolence, etc." [ref=f2e1736]
+                - row "Origine Présent dans le chanvre et le cannabis Principalement issu du cannabis" [ref=f2e1737]:
+                  - cell "Origine" [ref=f2e1738]:
+                    - strong [ref=f2e1739]:
+                      - emphasis [ref=f2e1740]: Origine
+                  - cell "Présent dans le chanvre et le cannabis" [ref=f2e1741]
+                  - cell "Principalement issu du cannabis" [ref=f2e1742]
+                - row "Usage Utilisé pour soulager stress, anxiété, douleurs, troubles du sommeil, inflammation… Usage médical dans certains pays, mais illégal en France" [ref=f2e1743]:
+                  - cell "Usage" [ref=f2e1744]:
+                    - strong [ref=f2e1745]:
+                      - emphasis [ref=f2e1746]: Usage
+                  - cell "Utilisé pour soulager stress, anxiété, douleurs, troubles du sommeil, inflammation…" [ref=f2e1747]
+                  - cell "Usage médical dans certains pays, mais illégal en France" [ref=f2e1748]
+        - generic [ref=f2e1749]:
+          - 'heading "Interaction CBD et médicaments : est-ce possible 💊 ?" [level=3] [ref=f2e1750] [cursor=pointer]'
+          - generic [ref=f2e1751]:
+            - paragraph [ref=f2e1752]:
+              - strong [ref=f2e1753]: Le CBD est une substance active, elle peut donc interagir
+              - text: avec certains médicaments, ce qui peut avoir des conséquences sur leur efficacité ou provoquer des effets secondaires indésirables. Ces interactions sont notamment liées à l’action du CBD sur certaines enzymes du foie, comme les cytochromes P450), responsables de la métabolisation de nombreux médicaments et aussi de la création du 10-OH-HHC.
+            - paragraph [ref=f2e1754]:
+              - text: Parmi
+              - strong [ref=f2e1755]: les traitements avec lesquels il est généralement déconseillé de consommer du CBD
+              - text: ", on trouve :"
+            - list [ref=f2e1756]:
+              - listitem [ref=f2e1757]: Les traitements contre l’insuffisance hépatique ou les maladies du foie, comme Heptral, Delursan ou Ribavirine
+              - listitem [ref=f2e1758]: Les traitements contre l’épilepsie, comme Urbanyl ou Dépakine
+              - listitem [ref=f2e1759]: Les traitements immunosuppresseurs, par exemple Neoral, Sandimmun ou Cellcept
+              - listitem [ref=f2e1760]: Les traitements anticoagulants, comme Coumadine ou Eliquis
+            - paragraph [ref=f2e1761]:
+              - text: Il faut également savoir que les formes concentrées, comme les huiles à 40 %, les concentrés de CBD ou les moonrocks, qui contiennent un taux élevé de CBD,
+              - strong [ref=f2e1762]: sont plus susceptibles de provoquer des interactions médicamenteuses,
+              - text: notamment en cas de forte dose ou d’utilisation régulière.
+            - paragraph [ref=f2e1763]:
+              - text: Si vous suivez l’un des traitements mentionnés ci-dessus, ou tout autre traitement médical important,
+              - strong [ref=f2e1764]: demandez toujours conseil à votre médecin
+              - text: ou à votre pharmacien pour vous assurer qu’il n’existe aucune contre-indication.
+        - generic [ref=f2e1765]:
+          - heading "Le CBD a-t-il des effets secondaires 😴 ?" [level=3] [ref=f2e1766] [cursor=pointer]
+          - generic [ref=f2e1767]:
+            - paragraph [ref=f2e1768]:
+              - strong [ref=f2e1769]: Le CBD est globalement très bien toléré.
+              - text: C’est d’ailleurs l’une des raisons pour lesquelles il est si populaire. Il ne provoque ni dépendance, ni effet psychoactif. Mais comme toute substance active, il peut provoquer quelques effets secondaires, surtout à haute dose ou chez certaines personnes plus sensibles.
+            - paragraph [ref=f2e1770]: "Les effets secondaires les plus courants peuvent inclure :"
+            - list [ref=f2e1771]:
+              - listitem [ref=f2e1772]:
+                - strong [ref=f2e1773]: La somnolence,
+                - text: notamment en cas de surdosage ou de dosage inadapté
+              - listitem [ref=f2e1774]:
+                - strong [ref=f2e1775]: "Des changements d’appétit :"
+                - text: certaines personnes ont signalé une augmentation de l’appétit après avoir pris du CBD, tandis que d’autres ont à l’inverse signalé une diminution de l’appétit. Toutefois, ces effets peuvent aussi être bénéfiques dans un contexte de troubles alimentaires.
+              - listitem [ref=f2e1776]:
+                - strong [ref=f2e1777]: "Des troubles digestifs :"
+                - text: des cas rares de diarrhée, de crampes d’estomac et de nausées ont été observés chez des personnes prenant du CBD.
+              - listitem [ref=f2e1778]:
+                - strong [ref=f2e1779]: "Une sécheresse buccale :"
+                - text: sans gravité, mais parfois gênante, la sécheresse buccale est dans tous les cas moins marquée que celle causée par le cannabis classique.
+            - paragraph [ref=f2e1780]:
+              - text: Néanmoins vous pouvez vous rassurer,
+              - strong [ref=f2e1781]: les effets secondaires du CBD sont généralement légers et temporaires
+              - text: ". De plus, le CBD ne peut en aucun cas atteindre une dose létale. Mais Cela ne veut pas dire que vous devez en abuser : si vous observez un ou plusieurs de ces symptômes après avoir consommé du CBD, n’hésitez pas à diminuer la dose et à en informer votre médecin ou pharmacien."
+        - generic [ref=f2e1782]:
+          - heading "Comment choisir un produit au CBD 🤔 ?" [level=3] [ref=f2e1783] [cursor=pointer]
+          - generic [ref=f2e1784]:
+            - paragraph [ref=f2e1785]:
+              - text: Notre premier conseil pour bien choisir le produit qui vous convient est
+              - strong [ref=f2e1786]: d’identifier vos besoins
+              - text: ": vous avez besoin de soulager des douleurs ? De vous relaxer ? De mieux dormir la nuit ? D’avoir plus de vitalité et de concentration la journée ? Selon la réponse à ces questions, vous pouvez orienter votre choix vers une catégorie de produits adaptée."
+            - paragraph [ref=f2e1787]:
+              - text: Chaque type de produit a ses particularités. Le choix dépend de votre préférence personnelle et de la manière dont vous souhaitez prendre le CBD, mais la bonne nouvelle, c’est que chaque méthode a ses avantages, donc
+              - strong [ref=f2e1788]: n’hésitez pas à en essayer plusieurs !
+            - paragraph [ref=f2e1789]
+        - generic [ref=f2e1790]:
+          - heading "Pourquoi choisir le CBD shop CBDOO.fr pour vos achats 🛍️ ?" [level=3] [ref=f2e1791] [cursor=pointer]
+          - generic [ref=f2e1792]:
+            - paragraph [ref=f2e1793]:
+              - text: Depuis 2018,
+              - strong [ref=f2e1794]: CBDOO.fr est un expert dans le domaine du CBD
+              - text: "en France. Alors même que tous nos concurrents fermaient boutique ou se faisant racheter les uns après les autres, nous on est resté là auprès de vous, avec une promesse simple :"
+            - list [ref=f2e1795]:
+              - listitem [ref=f2e1796]:
+                - text: Des
+                - strong [ref=f2e1797]: produits 100 % légaux
+              - listitem [ref=f2e1798]:
+                - text: Une
+                - strong [ref=f2e1799]: qualité incomparable
+              - listitem [ref=f2e1800]:
+                - text: Un
+                - strong [ref=f2e1801]: SAV au petit soin pour vous.
+            - paragraph [ref=f2e1802]:
+              - text: Fleurs, résines, huiles, dérivés… Tous les produits de notre CBD shop sont rigoureusement testés et sélectionnés pour leurs effets, leurs arômes, leur goût et leur esthétique.
+              - text: Cultivés, récoltés et extraits de manière naturelle, ils sont garantis sans produits chimiques et conformes à la législation.
+            - paragraph [ref=f2e1803]:
+              - text: Un doute ? Un souci de livraison ? Un produit ne correspond pas à vos attentes ? Contactez-nous. Chez CBDOO,
+              - strong [ref=f2e1804]: le client est roi, nous trouvons toujours une solution pour vous satisfaire.
+        - generic [ref=f2e1805]:
+          - heading "Comment sont expédiées les commandes CBDOO 🚀🚚 ?" [level=3] [ref=f2e1806] [cursor=pointer]
+          - generic [ref=f2e1807]:
+            - paragraph [ref=f2e1808]:
+              - strong [ref=f2e1809]: Nos livraisons sont préparées en France, à Bordeaux, 6j/7,
+              - text: du lundi au samedi, et réalisée en 1 à 3 jours ouvrés selon le transporteur.
+            - paragraph [ref=f2e1810]:
+              - text: Si votre commande est validée avant 14h00 (et avant 10h00 le samedi), nous l’expédions le jour même pour qu’
+              - strong [ref=f2e1811]: elle arrive chez vous dans les 24 H.
+            - paragraph [ref=f2e1812]: "Toutes les commandes, de la plus petite à la plus grosse, sont livrées dans des contenants adaptés, inodores et sans signes distinctifs. Que vous commandiez 1 ou 100 g, vous pouvez vous faire livrer où vous le souhaitez : chez vous, au travail, en point relais. Les commandes sont emballées dans une enveloppe blanche scellée : elles ressemblent à n’importe quelle commande."
+            - paragraph [ref=f2e1813]:
+              - text: Si vous avez la moindre question,
+              - strong [ref=f2e1814]: notre service client est à votre disposition
+              - text: pour vous conseiller dans vos achats.
+            - paragraph [ref=f2e1815]:
+              - text: Si le prix de la commande est inférieur à 50 €, alors la livraison est facturée 5 € pour GLS et 6 € pour Colissimo.
+              - strong [ref=f2e1816]: Au-delà de 50 €, elle est offerte en point relais. Profitez-en !
+        - generic [ref=f2e1817]:
+          - heading "Quels sont les modes de paiement sur CBDOO 💳 ?" [level=3] [ref=f2e1818] [cursor=pointer]
+          - generic [ref=f2e1819]:
+            - paragraph [ref=f2e1820]:
+              - text: Chez CBDOO, on vous facilite la vie pour acheter vos produits préférés !
+              - text: "Vous pouvez régler votre commande en toute sécurité avec :"
+            - list [ref=f2e1821]:
+              - listitem [ref=f2e1822]:
+                - strong [ref=f2e1823]: Carte bancaire
+                - text: (Visa, Visa Electron, MasterCard, MasterCard Electronic, Maestro)
+                - strong [ref=f2e1824]: via la plateforme sécurisée PayU
+              - listitem [ref=f2e1825]:
+                - strong [ref=f2e1826]: Virement bancaire, simple et sans frais
+            - paragraph [ref=f2e1827]: "Quel que soit le moyen choisi, pas de panique : on vous guide étape par étape tout au long du processus de paiement, pour un achat 100 % serein."
+        - generic [ref=f2e1828]:
+          - heading "Est-ce sûr d’acheter sur CBDOO ✅ ?" [level=3] [ref=f2e1829] [cursor=pointer]
+          - generic [ref=f2e1830]:
+            - paragraph [ref=f2e1831]:
+              - text: Vous
+              - strong [ref=f2e1832]: pouvez acheter des produits au CBD
+              - text: sur notre site CBDOO.fr en toute confiance.
+              - strong [ref=f2e1833]: La sécurité et la satisfaction de nos clients sont nos priorités
+              - text: .
+            - paragraph [ref=f2e1834]:
+              - text: Nous utilisons le
+              - strong [ref=f2e1835]: système de paiement sécurisé par carte bancaire, PayU,
+              - text: "l’un des services les plus sûrs et les plus utilisés du marché :"
+            - list [ref=f2e1836]:
+              - listitem [ref=f2e1837]: Conforme aux standards PCI-DSS, ce qui garantit une protection renforcée des données bancaires.
+              - listitem [ref=f2e1838]: Détection automatique de fraude (analyse de comportement, géolocalisation, empreinte digitale, etc.) pour sécuriser chaque transaction.
+              - listitem [ref=f2e1839]: Les transactions sont chiffrées et sécurisées en temps réel, avec authentification forte (3D Secure 2.0), garantissant que seul le titulaire peut valider le paiement.
+            - paragraph [ref=f2e1840]:
+              - text: Ensuite, les livraisons sont prises en charge par
+              - strong [ref=f2e1841]: GLS ou La Poste (Chronopost ou Colissimo), soit les transporteurs les plus efficaces
+              - text: et les plus sûrs en activité, en France.
+            - paragraph [ref=f2e1842]:
+              - text: Au niveau de nos produits, nous ne vendons que
+              - strong [ref=f2e1843]: des produits de la plus grande qualité
+              - text: ", qui ont passé les tests rigoureux de notre équipe et se soumettent à toutes les législations en vigueur. Nous offrons la plus grande transparence en ce qui concerne l’origine et la composition de tous nos produits."
+            - paragraph [ref=f2e1844]:
+              - text: Donc oui, nous pouvons vous affirmer que
+              - strong [ref=f2e1845]: commander sur CBDOO est totalement sûr et sans danger
+              - text: . Et si même après tout ça, vous n’êtes pas tout à fait convaincu, il ne vous reste plus qu’à vous rendre sur les sites de notation pour constater
+              - strong [ref=f2e1846]: à quel point nos clients sont ravis de nos services !
+        - generic [ref=f2e1847]:
+          - heading "Sources et documentation 📚" [level=3] [ref=f2e1848] [cursor=pointer]
+          - generic [ref=f2e1849]:
+            - list [ref=f2e1850]:
+              - listitem [ref=f2e1851]:
+                - link "PubMed 153 – 79" [ref=f2e1852] [cursor=pointer]:
+                  - /url: https://pubmed.ncbi.nlm.nih.gov/19675519/
+                - text: – Endocannabinoid system et
+                - link "PubMed 6161644" [ref=f2e1853] [cursor=pointer]:
+                  - /url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6161644/
+                - text: – Translational Investigation of the Therapeutic Potential of Cannabidiol
+              - listitem [ref=f2e1854]:
+                - link "Pubmed 2019" [ref=f2e1855] [cursor=pointer]:
+                  - /url: https://pubmed.ncbi.nlm.nih.gov/31109198/
+                - text: – Cannabidiol for the Reduction of Cue-Induced Craving and Anxiety in Drug
+              - listitem [ref=f2e1856]:
+                - link "Drogue.gouv.fr" [ref=f2e1857] [cursor=pointer]:
+                  - /url: https://www.drogues.gouv.fr/le-cbd
+                - text: – Droit applicable au CBD
+              - listitem [ref=f2e1858]:
+                - link "Ameli.fr" [ref=f2e1859] [cursor=pointer]:
+                  - /url: https://www.ameli.fr/assure/sante/medicaments/cannabidiol-cbd-non-medical-definition-et-precautions-d-utilisation#:~:text=Qu%27est%2Dce%20que%20le,les%20parties%20de%20la%20plante.
+                - text: – Cannabidiol (CBD) non médical
+            - paragraph
+    - generic [ref=f2e1862]:
+      - generic [ref=f2e1863]:
+        - img [ref=f2e1865]
+        - heading "PAIEMENT SÉCURISÉ" [level=3] [ref=f2e1866]:
+          - text: PAIEMENT
+          - text: SÉCURISÉ
+        - paragraph [ref=f2e1867]: Commandez en toute sécurité
+      - generic [ref=f2e1868]:
+        - img [ref=f2e1870]
+        - heading "LIVRAISON EXPRESS AVEC SUIVI" [level=3] [ref=f2e1871]:
+          - text: LIVRAISON EXPRESS
+          - text: AVEC SUIVI
+        - paragraph [ref=f2e1872]: Vos produits chez vous en 24 à 48h
+      - generic [ref=f2e1873]:
+        - img [ref=f2e1875]
+        - heading "SERVICE CLIENT" [level=3] [ref=f2e1876]:
+          - text: SERVICE
+          - text: CLIENT
+        - paragraph [ref=f2e1877]: A vos côtés 7j / 7 !
+      - generic [ref=f2e1878]:
+        - img [ref=f2e1880]
+        - heading "100% SATISFAIT" [level=3] [ref=f2e1881]:
+          - text: 100%
+          - text: SATISFAIT
+        - paragraph [ref=f2e1882]: Notre priorité !
+    - generic [ref=f2e1885]:
+      - heading "ABONNEZ-VOUS À NOTRE NEWSLETTER" [level=2] [ref=f2e1886]
+      - paragraph [ref=f2e1887]: Recevez un code promo de 10% et les meilleures offres CBD du marché !
+      - img "Fleur de CBD" [ref=f2e1888]
+      - generic [ref=f2e1889]:
+        - textbox "Votre adresse email" [ref=f2e1891]
+        - generic [ref=f2e1892]:
+          - checkbox "J'accepte de recevoir cette newsletter et je sais que je peux me désinscrire à tout moment." [ref=f2e1893]
+          - generic [ref=f2e1894] [cursor=pointer]: J'accepte de recevoir cette newsletter et je sais que je peux me désinscrire à tout moment.
+        - button "Abonnez-vous" [ref=f2e1895] [cursor=pointer]
+    - generic [ref=f2e1897]:
+      - heading "NOS DERNIERS ARTICLES" [level=2] [ref=f2e1898]
+      - generic [ref=f2e1900]:
+        - article [ref=f2e1902]:
+          - 'link "Gummies, cookies, huiles, gélules CBD : la fin des édibles programmée en mai ?" [ref=f2e1904] [cursor=pointer]':
+            - /url: http://localhost:8080/interdiction-edible-france/
+            - img "huiles, gummies, tisanes interdites en france" [ref=f2e1905]
+          - generic [ref=f2e1906]:
+            - 'link "Gummies, cookies, huiles, gélules CBD : la fin des édibles programmée en mai ?" [ref=f2e1908] [cursor=pointer]':
+              - /url: http://localhost:8080/interdiction-edible-france/
+              - 'heading "Gummies, cookies, huiles, gélules CBD : la fin des édibles programmée en mai ?" [level=3] [ref=f2e1909]'
+            - paragraph [ref=f2e1911]: Dans le viseur de la DGAL, les édibles à base de cannabinoïdes (CBD et THC) seront interdits à partir de la mi-mai 2026. Et pourtant, il ne s’agit pas d’une nouvelle loi ni d’un nouveau décret. En effet, aucune annonce formelle n’a été publiée, car derrière cette décision, il s’agit en fait du durcissement de […]
+        - article [ref=f2e1913]:
+          - generic:
+            - 'link "WeNeed x CBDOO : les fleurs CBD les plus primées d''Europe bientôt disponibles chez nous"':
+              - /url: http://localhost:8080/weneed-x-cbdoo/
+              - img "weeneed-bannière best cbd"
+          - generic [ref=f2e1914]:
+            - 'link "WeNeed x CBDOO : les fleurs CBD les plus primées d''Europe bientôt disponibles chez nous" [ref=f2e1916] [cursor=pointer]':
+              - /url: http://localhost:8080/weneed-x-cbdoo/
+              - 'heading "WeNeed x CBDOO : les fleurs CBD les plus primées d''Europe bientôt disponibles chez nous" [level=3] [ref=f2e1917]'
+            - paragraph [ref=f2e1919]: "Si vous êtes un acteur du monde du CBD ou un consommateur particulièrement assidu, vous connaissez sans doute WeNeed CBD : l’un des producteurs les plus récompensés d’Europe dans la catégorie fleurs de CBD. Découvrir nos fleurs de CBD Son secret ? Une fabrication artisanale et des fleurs aux génétiques maison. Pourquoi on vous en […]"
+        - article [ref=f2e1921]:
+          - generic:
+            - 'link "Cosmétique CBD : effets prouvés, bienfaits sur la peau, comment bien choisir"':
+              - /url: http://localhost:8080/cosmetique-cbd/
+              - img "gamme de produit cosmétique CBD"
+          - generic [ref=f2e1922]:
+            - 'link "Cosmétique CBD : effets prouvés, bienfaits sur la peau, comment bien choisir" [ref=f2e1924] [cursor=pointer]':
+              - /url: http://localhost:8080/cosmetique-cbd/
+              - 'heading "Cosmétique CBD : effets prouvés, bienfaits sur la peau, comment bien choisir" [level=3] [ref=f2e1925]'
+            - paragraph [ref=f2e1927]: Le cannabidiol s’est déjà invité dans une longue liste de produits, mais saviez-vous qu’il est aussi disponible dans les produits pour la peau ? Crèmes, baumes, sérums, huiles visage, les produits cosmétiques au CBD cartonnent, et ce n’est pas un hasard. Avec l’interdiction des édibles CBD prévue en mai 2026, de plus en plus de […]
+        - article [ref=f2e1929]:
+          - 'link "Gummies, cookies, huiles, gélules CBD : la fin des édibles programmée en mai ?" [ref=f2e1931] [cursor=pointer]':
+            - /url: http://localhost:8080/interdiction-edible-france/
+            - img "huiles, gummies, tisanes interdites en france" [ref=f2e1932]
+          - generic [ref=f2e1933]:
+            - 'link "Gummies, cookies, huiles, gélules CBD : la fin des édibles programmée en mai ?" [ref=f2e1935] [cursor=pointer]':
+              - /url: http://localhost:8080/interdiction-edible-france/
+              - 'heading "Gummies, cookies, huiles, gélules CBD : la fin des édibles programmée en mai ?" [level=3] [ref=f2e1936]'
+            - paragraph [ref=f2e1938]: Dans le viseur de la DGAL, les édibles à base de cannabinoïdes (CBD et THC) seront interdits à partir de la mi-mai 2026. Et pourtant, il ne s’agit pas d’une nouvelle loi ni d’un nouveau décret. En effet, aucune annonce formelle n’a été publiée, car derrière cette décision, il s’agit en fait du durcissement de […]
+        - article [ref=f2e1940]:
+          - generic:
+            - 'link "WeNeed x CBDOO : les fleurs CBD les plus primées d''Europe bientôt disponibles chez nous"':
+              - /url: http://localhost:8080/weneed-x-cbdoo/
+              - img "weeneed-bannière best cbd"
+          - generic [ref=f2e1941]:
+            - 'link "WeNeed x CBDOO : les fleurs CBD les plus primées d''Europe bientôt disponibles chez nous" [ref=f2e1943] [cursor=pointer]':
+              - /url: http://localhost:8080/weneed-x-cbdoo/
+              - 'heading "WeNeed x CBDOO : les fleurs CBD les plus primées d''Europe bientôt disponibles chez nous" [level=3] [ref=f2e1944]'
+            - paragraph [ref=f2e1946]: "Si vous êtes un acteur du monde du CBD ou un consommateur particulièrement assidu, vous connaissez sans doute WeNeed CBD : l’un des producteurs les plus récompensés d’Europe dans la catégorie fleurs de CBD. Découvrir nos fleurs de CBD Son secret ? Une fabrication artisanale et des fleurs aux génétiques maison. Pourquoi on vous en […]"
+      - link "Accéder à notre blog" [ref=f2e1948] [cursor=pointer]:
+        - /url: http://localhost:8080/blog-actualite-cbd/
+  - contentinfo [ref=f2e1949]:
+    - generic [ref=f2e1950]:
+      - generic [ref=f2e1951]:
+        - heading "CONTACT" [level=5] [ref=f2e1952]
+        - list [ref=f2e1953]:
+          - listitem [ref=f2e1954]:
+            - link "06 70 73 89 02" [ref=f2e1955] [cursor=pointer]:
+              - /url: tel:0670738902
+              - img [ref=f2e1956]
+              - text: 06 70 73 89 02
+          - listitem [ref=f2e1958]:
+            - link "cbdoo@cbdoo.shop" [ref=f2e1959] [cursor=pointer]:
+              - /url: http://localhost:8080/
+              - img [ref=f2e1960]
+              - text: cbdoo@cbdoo.shop
+      - generic [ref=f2e1962]:
+        - heading "CBDOO" [level=5] [ref=f2e1963]
+        - list [ref=f2e1964]:
+          - listitem [ref=f2e1965]:
+            - generic [ref=f2e1966] [cursor=pointer]: Qui sommes-nous
+          - listitem [ref=f2e1967]:
+            - generic [ref=f2e1968] [cursor=pointer]: Livraison
+          - listitem [ref=f2e1969]:
+            - generic [ref=f2e1970] [cursor=pointer]: Nos avis
+          - listitem [ref=f2e1971]:
+            - generic [ref=f2e1972] [cursor=pointer]: Parrainage
+          - listitem [ref=f2e1973]:
+            - generic [ref=f2e1974] [cursor=pointer]: FAQ
+      - generic [ref=f2e1975]:
+        - heading "INFORMATIONS LÉGALES" [level=5] [ref=f2e1976]
+        - list [ref=f2e1977]:
+          - listitem [ref=f2e1978]:
+            - generic [ref=f2e1979] [cursor=pointer]: Conditions Générales de Vente
+          - listitem [ref=f2e1980]:
+            - generic [ref=f2e1981] [cursor=pointer]: Mentions légales
+          - listitem [ref=f2e1982]:
+            - generic [ref=f2e1983] [cursor=pointer]: Plan du site
+      - generic [ref=f2e1984]:
+        - generic [ref=f2e1985]:
+          - link "Facebook" [ref=f2e1986] [cursor=pointer]:
+            - /url: https://www.facebook.com/localhost:8080/
+            - link "Facebook" [ref=f2e1987]
+          - link "Instagram" [ref=f2e1990] [cursor=pointer]:
+            - /url: https://www.instagram.com/Cbdoofr/
+            - link "Instagram" [ref=f2e1991]
+        - generic [ref=f2e1998]:
+          - link "Youtube" [ref=f2e1999] [cursor=pointer]:
+            - /url: https://www.youtube.com/channel/UC9onUqp-f2cIIvlT0k7RyzA/videos
+            - link "Youtube" [ref=f2e2000]
+          - link "X" [ref=f2e2004] [cursor=pointer]:
+            - /url: https://twitter.com/cbdoo1
+            - link "X" [ref=f2e2005]
+        - link "Telegram" [ref=f2e2010] [cursor=pointer]:
+          - /url: https://t.me/CBDOO_FR
+          - link "Telegram" [ref=f2e2011]
+      - img [ref=f2e2016]
+    - paragraph [ref=f2e2025]:
+      - text: Nos produits ne sont pas des médicaments.
+      - text: 🔞 Vente interdite aux moins de 18 ans
+    - paragraph [ref=f2e2026]: © Copyright 2019-2026 GoElephant sp. z o.o. - Tous droits réservés
+  - generic [ref=f2e2028]:
+    - generic [ref=f2e2029]:
+      - generic [ref=f2e2030]: ✨ -10% ET LIVRAISON OFFERTE AVEC LE CODE NOUVEAU
+      - generic [ref=f2e2031]: ❤️ EXPERTS PASSIONNÉS DU CBD DEPUIS 2019
+      - generic [ref=f2e2032]: 🎁 DES CADEAUX OFFERTS DANS TOUTES VOS COMMANDES
+      - generic [ref=f2e2033]: ✅ SAV DISPONIBLE 7/7
+    - generic [ref=f2e2034]:
+      - generic [ref=f2e2035]: ✨ -10% ET LIVRAISON OFFERTE AVEC LE CODE NOUVEAU
+      - generic [ref=f2e2036]: ❤️ EXPERTS PASSIONNÉS DU CBD DEPUIS 2019
+      - generic [ref=f2e2037]: 🎁 DES CADEAUX OFFERTS DANS TOUTES VOS COMMANDES
+      - generic [ref=f2e2038]: ✅ SAV DISPONIBLE 7/7
+  - img [ref=f2e2041] [cursor=pointer]

@@ -1,0 +1,429 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - paragraph [ref=e4]:
+      - strong [ref=e5]: 🔥🔥🔥 -20% with code SUMMER20 🔥🔥🔥
+      - text: (excluding accessories)
+    - 'complementary "Language selected: English" [ref=e6]'
+  - generic [ref=e11]:
+    - link "Icon search" [ref=e12] [cursor=pointer]
+    - textbox "Search" [ref=e13]
+    - link "Icon close" [ref=e14] [cursor=pointer]
+  - banner [ref=e15]:
+    - generic [ref=e17]:
+      - link "CBDOO - Online CBD Store" [ref=e19] [cursor=pointer]:
+        - /url: https://cbdoo.fr/en/
+        - img "CBDOO - Online CBD Store" [ref=e20]
+      - navigation [ref=e22]:
+        - list [ref=e23]:
+          - listitem [ref=e24]:
+            - link "CBD flowers" [ref=e25] [cursor=pointer]:
+              - /url: https://cbdoo.fr/en/produits-CBD/fleurs-de-cbd/
+          - listitem [ref=e26]:
+            - link "CBD RESINS" [ref=e27] [cursor=pointer]:
+              - /url: https://cbdoo.fr/en/produits-CBD/resines-cbd/
+          - listitem [ref=e28]:
+            - link "AAAA+" [ref=e29] [cursor=pointer]:
+              - /url: https://cbdoo.fr/en/produits-CBD/aaaa/
+          - listitem [ref=e30]:
+            - link "CBD HYDROPONICS" [ref=e31] [cursor=pointer]:
+              - /url: https://cbdoo.fr/en/produits-CBD/cbd-hydroponique/
+          - listitem [ref=e32]:
+            - link "TRIM CBD" [ref=e33] [cursor=pointer]:
+              - /url: https://cbdoo.fr/en/produits-CBD/trim-cbd/
+          - listitem [ref=e34]:
+            - link "CBD OILS" [ref=e35] [cursor=pointer]:
+              - /url: https://cbdoo.fr/en/produits-CBD/huiles-de-cbd/
+          - listitem [ref=e36]:
+            - link "CBD DERIVATIVES" [ref=e37] [cursor=pointer]:
+              - /url: https://cbdoo.fr/en/produits-CBD/derives-cbd/
+            - list:
+              - listitem:
+                - link "10-OH-HHC":
+                  - /url: https://cbdoo.fr/en/produits-CBD/derives-cbd/10-oh-hhc/
+              - listitem:
+                - link "CBDP":
+                  - /url: https://cbdoo.fr/en/produits-CBD/derives-cbd/cbdp/
+              - listitem:
+                - link "THM":
+                  - /url: https://cbdoo.fr/en/produits-CBD/derives-cbd/thm/
+              - listitem:
+                - link "THCN":
+                  - /url: https://cbdoo.fr/en/produits-CBD/derives-cbd/thcn/
+              - listitem:
+                - link "MCPN":
+                  - /url: https://cbdoo.fr/en/produits-CBD/derives-cbd/mcpn/
+              - listitem:
+                - link "THV":
+                  - /url: https://cbdoo.fr/en/produits-CBD/derives-cbd/thv/
+          - listitem [ref=e38]:
+            - link "CBD CONCENTRATES" [ref=e39] [cursor=pointer]:
+              - /url: https://cbdoo.fr/en/produits-CBD/concentres-cbd/
+          - listitem [ref=e40]:
+            - link "BOX CBD" [ref=e41] [cursor=pointer]:
+              - /url: https://cbdoo.fr/en/produits-CBD/box-decouverte/
+          - listitem [ref=e42]:
+            - link "CBD CLEARANCE SALE" [ref=e43] [cursor=pointer]:
+              - /url: https://cbdoo.fr/en/produits-CBD/cbd-destockage/
+          - listitem [ref=e44]:
+            - link "ACCESSORIES" [ref=e45] [cursor=pointer]:
+              - /url: https://cbdoo.fr/en/produits-CBD/accessoires/
+          - listitem [ref=e46]:
+            - link "CBD WELLNESS" [ref=e47] [cursor=pointer]:
+              - /url: https://cbdoo.fr/en/produits-CBD/bien-etre-cbd/
+            - list:
+              - listitem:
+                - link "CBD COSMETICS":
+                  - /url: https://cbdoo.fr/en/produits-CBD/bien-etre-cbd/cosmetiques-cbd/
+              - listitem:
+                - link "CBD CAPSULES":
+                  - /url: https://cbdoo.fr/en/produits-CBD/bien-etre-cbd/gelules-cbd/
+              - listitem:
+                - link "CBD NUTRITION":
+                  - /url: https://cbdoo.fr/en/produits-CBD/bien-etre-cbd/nutrition-cbd/
+          - listitem [ref=e48]:
+            - link "Blog" [ref=e49] [cursor=pointer]:
+              - /url: https://cbdoo.fr/en/blog-actualite-cbd/
+      - list [ref=e51]:
+        - listitem [ref=e52]:
+          - link [ref=e53] [cursor=pointer]
+        - listitem [ref=e56]:
+          - link [ref=e57] [cursor=pointer]
+          - list:
+            - listitem:
+              - link "Login":
+                - /url: https://cbdoo.fr/en/mon-compte/
+        - listitem [ref=e61]:
+          - generic [ref=e62]: "0"
+          - link [ref=e63] [cursor=pointer]
+          - list:
+            - listitem:
+              - generic:
+                - generic:
+                  - generic: 0 items
+                  - link "view cart":
+                    - /url: https://cbdoo.fr/en/cart/
+                - paragraph: Your basket is empty.
+  - generic [ref=e70]:
+    - generic [ref=e71]:
+      - link "Home 🌿" [ref=e72] [cursor=pointer]:
+        - /url: https://cbdoo.fr/en/
+      - text: ">"
+      - link "BUY CBD FLOWERS" [ref=e73] [cursor=pointer]:
+        - /url: https://cbdoo.fr/en/produits-CBD/fleurs-de-cbd/
+      - text: "> G13 HAZE"
+    - generic [ref=e74]:
+      - generic [ref=e76]:
+        - generic [ref=e79]: 🔥 NEW LOT -40% 🔥
+        - img "G13 HAZE CBD G13 HAZE" [ref=e83]
+      - generic [ref=e84]:
+        - generic [ref=e85]:
+          - heading "G13 HAZE" [level=1] [ref=e86]
+          - link "Verified Reviews 52 reviews" [ref=e87] [cursor=pointer]:
+            - /url: "#fd-reviews"
+            - img "Verified Reviews" [ref=e88]
+            - generic [ref=e89]:
+              - img [ref=e91]
+              - img [ref=e99]
+            - generic [ref=e106]: 52 reviews
+          - paragraph [ref=e108]:
+            - text: Our
+            - strong [ref=e109]: G13 Haze
+            - text: boasts beautiful, crisp, light green pollen-laden buds! Be captivated by its fruity aroma with gentle woody notes, offering a relaxing and soothing experience, as well as a feeling of calm and well-being. It's an exceptional strain and a true favorite of the team!
+        - generic [ref=e110]:
+          - generic [ref=e111]:
+            - img [ref=e113]
+            - generic [ref=e116]: CBD
+            - emphasis [ref=e117]: < 20 %
+          - generic [ref=e118]:
+            - img [ref=e120]
+            - generic [ref=e123]: THC
+            - emphasis [ref=e124]: < 0,2 %
+          - generic [ref=e125]:
+            - img [ref=e127]
+            - generic [ref=e130]: Culture
+            - emphasis [ref=e131]: Indoor
+          - generic [ref=e132]:
+            - img [ref=e134]
+            - generic [ref=e138]: Genetic
+            - emphasis [ref=e139]: Sativa
+          - generic [ref=e140]:
+            - img [ref=e142]
+            - generic [ref=e144]: Taste
+            - emphasis [ref=e145]: Spicy, floral
+        - generic [ref=e146]:
+          - generic [ref=e147]:
+            - generic [ref=e148]: Choose your format
+            - generic [ref=e151]:
+              - generic [ref=e152] [cursor=pointer]:
+                - radio "-40% 1G €4.51/g 7,51 € 4,51 €" [checked]
+                - generic [ref=e153]: "-40%"
+                - generic [ref=e154]:
+                  - generic [ref=e155]: 1G
+                  - generic [ref=e156]: €4.51/g
+                - generic [ref=e157]:
+                  - generic [ref=e158]: 7,51 €
+                  - generic [ref=e159]: 4,51 €
+              - generic [ref=e160] [cursor=pointer]:
+                - radio "-44% 4G €4.18/g 30,04 € 16,73 €"
+                - generic [ref=e161]: "-44%"
+                - generic [ref=e162]:
+                  - generic [ref=e163]: 4G
+                  - generic [ref=e164]: €4.18/g
+                - generic [ref=e165]:
+                  - generic [ref=e166]: 30,04 €
+                  - generic [ref=e167]: 16,73 €
+              - generic [ref=e168] [cursor=pointer]:
+                - radio "-51% 10G €3.68/g 75,10 € 36,82 €"
+                - generic [ref=e169]: "-51%"
+                - generic [ref=e170]:
+                  - generic [ref=e171]: 10G
+                  - generic [ref=e172]: €3.68/g
+                - generic [ref=e173]:
+                  - generic [ref=e174]: 75,10 €
+                  - generic [ref=e175]: 36,82 €
+              - generic [ref=e176] [cursor=pointer]:
+                - radio "-60% 20G €3.03/g 150,20 € 60,68 €"
+                - generic [ref=e177]: "-60%"
+                - generic [ref=e178]:
+                  - generic [ref=e179]: 20G
+                  - generic [ref=e180]: €3.03/g
+                - generic [ref=e181]:
+                  - generic [ref=e182]: 150,20 €
+                  - generic [ref=e183]: 60,68 €
+              - generic [ref=e184] [cursor=pointer]:
+                - radio "-64% 50G €2.67/g 375,50 € 133,56 €"
+                - generic [ref=e185]: "-64%"
+                - generic [ref=e186]:
+                  - generic [ref=e187]: 50G
+                  - generic [ref=e188]: €2.67/g
+                - generic [ref=e189]:
+                  - generic [ref=e190]: 375,50 €
+                  - generic [ref=e191]: 133,56 €
+              - generic [ref=e192] [cursor=pointer]:
+                - radio "-68% 100G €2.43/g 751,00 € 243,36 €"
+                - generic [ref=e193]: "-68%"
+                - generic [ref=e194]:
+                  - generic [ref=e195]: 100G
+                  - generic [ref=e196]: €2.43/g
+                - generic [ref=e197]:
+                  - generic [ref=e198]: 751,00 €
+                  - generic [ref=e199]: 243,36 €
+          - generic [ref=e200]:
+            - generic [ref=e201]:
+              - generic [ref=e202]: ⏳
+              - strong [ref=e204]: FREE delivery on orders over €50.00
+            - generic [ref=e205]:
+              - generic [ref=e206]: ⚡
+              - generic [ref=e207]:
+                - text: Order now for delivery from
+                - strong [ref=e208]: Tuesday, July 7th
+                - text: .
+          - button "Add to basket" [ref=e210] [cursor=pointer]:
+            - img [ref=e211]
+            - text: Add to basket
+        - generic [ref=e218]:
+          - generic [ref=e219]:
+            - img [ref=e220]
+            - generic [ref=e223]: Secure payment
+          - generic [ref=e224]:
+            - img [ref=e225]
+            - generic [ref=e229]: A gift is included in every package.
+        - generic [ref=e230]:
+          - generic [ref=e231]:
+            - img [ref=e232]
+            - generic [ref=e234]:
+              - generic [ref=e235]: Samples offered
+              - generic [ref=e236]: In each order
+          - generic [ref=e237]:
+            - img [ref=e238]
+            - generic [ref=e243]:
+              - generic [ref=e244]: Delivery in 1 to 2 business days
+              - generic [ref=e245]: Shipped the same day if ordered before 2 PM
+        - generic [ref=e246]:
+          - img "Chronopost" [ref=e248]
+          - img "Colissimo" [ref=e250]
+          - img "GLS" [ref=e252]
+    - generic [ref=e253]:
+      - generic [ref=e254]:
+        - generic [ref=e255]:
+          - generic [ref=e256] [cursor=pointer]: Features
+          - generic [ref=e257] [cursor=pointer]: Description
+          - generic [ref=e258] [cursor=pointer]: Legality
+        - generic [ref=e260]:
+          - generic [ref=e261]:
+            - generic [ref=e262]:
+              - generic [ref=e263]: 🚫
+              - text: THC
+            - generic [ref=e264]: < 0,2 %
+          - generic [ref=e265]:
+            - generic [ref=e266]:
+              - generic [ref=e267]: 💚
+              - text: CBD
+            - generic [ref=e268]: < 20 %
+          - generic [ref=e269]:
+            - generic [ref=e271]: 👅
+            - generic [ref=e272]: Spicy, floral
+            - text: flavor
+          - generic [ref=e273]:
+            - generic [ref=e275]: 💨
+            - generic [ref=e276]: Strong
+            - text: Aromatic Potency
+          - generic [ref=e277]:
+            - generic [ref=e279]: 🏠
+            - generic [ref=e280]: Indoor
+            - text: Culture
+          - generic [ref=e281]:
+            - text: 🧬
+            - generic [ref=e282]: Sativa
+            - generic [ref=e284]: Genetics
+          - generic [ref=e285]:
+            - generic [ref=e287]: 🌿
+            - generic [ref=e288]: Sativa
+            - text: Parents
+          - generic [ref=e289]:
+            - generic [ref=e291]: ✂️
+            - generic [ref=e292]: Neat
+            - text: Manicure
+          - generic [ref=e293]:
+            - generic [ref=e294]:
+              - generic [ref=e295]: ⏳
+              - text: "Drying time:"
+            - generic [ref=e296]: 2 weeks
+          - generic [ref=e297]:
+            - generic [ref=e298]:
+              - generic [ref=e299]: 🫙
+              - text: Curing
+            - generic [ref=e300]: for 3 months
+          - generic [ref=e301]:
+            - text: 🥦
+            - generic [ref=e302]: Medium
+            - generic [ref=e303]:
+              - generic [ref=e304]: head
+              - text: size
+          - generic [ref=e305]:
+            - generic [ref=e307]: 🤚
+            - generic [ref=e308]: Crunchy
+            - text: Texture
+          - generic [ref=e309]:
+            - generic [ref=e311]: 😌
+            - generic [ref=e312]: Powerful, energizing and relaxing
+            - text: effects
+      - generic [ref=e314]: Customer reviews
+      - generic [ref=e315]:
+        - generic [ref=e316]: Similar products
+        - generic [ref=e317]:
+          - link "HARLEQUIN CBD FLOWER HARLEQUIN from € 1.26/g (29)" [ref=e318] [cursor=pointer]:
+            - /url: https://cbdoo.fr/en/produit/harlequin/
+            - img "HARLEQUIN CBD FLOWER" [ref=e320]
+            - generic [ref=e321]: HARLEQUIN
+            - generic [ref=e322]: from € 1.26/g
+            - generic [ref=e323]:
+              - generic [ref=e324]:
+                - img [ref=e325]
+                - img [ref=e327]
+                - img [ref=e329]
+                - img [ref=e331]
+                - img [ref=e333]
+              - generic [ref=e335]: (29)
+          - link "WHITE RHINO CBD WHITE RHINO WHITE RHINO from € 1.28/g (13)" [ref=e336] [cursor=pointer]:
+            - /url: https://cbdoo.fr/en/produit/white-rhino/
+            - img "WHITE RHINO CBD WHITE RHINO" [ref=e338]
+            - generic [ref=e339]: WHITE RHINO
+            - generic [ref=e340]: from € 1.28/g
+            - generic [ref=e341]:
+              - generic [ref=e342]:
+                - img [ref=e343]
+                - img [ref=e345]
+                - img [ref=e347]
+                - img [ref=e349]
+                - img [ref=e351]
+              - generic [ref=e353]: (13)
+          - link "TANGERINE DREAM CBD FLOWER TANGERINE DREAM from € 1.38/g (39)" [ref=e354] [cursor=pointer]:
+            - /url: https://cbdoo.fr/en/produit/tangerine-dream/
+            - img "TANGERINE DREAM CBD FLOWER" [ref=e356]
+            - generic [ref=e357]: TANGERINE DREAM
+            - generic [ref=e358]: from € 1.38/g
+            - generic [ref=e359]:
+              - generic [ref=e360]:
+                - img [ref=e361]
+                - img [ref=e363]
+                - img [ref=e365]
+                - img [ref=e367]
+                - img [ref=e369]
+              - generic [ref=e371]: (39)
+          - link "SMALL BUD EXTRA CBD SMALL BUD EXTRA SMALL BUD EXTRA from € 1.31/g (37)" [ref=e372] [cursor=pointer]:
+            - /url: https://cbdoo.fr/en/produit/small-bud-extra/
+            - img "SMALL BUD EXTRA CBD SMALL BUD EXTRA" [ref=e374]
+            - generic [ref=e375]: SMALL BUD EXTRA
+            - generic [ref=e376]: from € 1.31/g
+            - generic [ref=e377]:
+              - generic [ref=e378]:
+                - img [ref=e379]
+                - img [ref=e381]
+                - img [ref=e383]
+                - img [ref=e385]
+                - img [ref=e387]
+              - generic [ref=e389]: (37)
+  - contentinfo [ref=e390]:
+    - generic [ref=e391]:
+      - generic [ref=e392]:
+        - heading "CONTACT" [level=5] [ref=e393]
+        - list [ref=e394]:
+          - listitem [ref=e395]:
+            - link "06 70 73 89 02" [ref=e396] [cursor=pointer]:
+              - /url: tel:0670738902
+              - img [ref=e397]
+              - text: 06 70 73 89 02
+          - listitem [ref=e399]:
+            - link "cbdoo@cbdoo.shop" [ref=e400] [cursor=pointer]:
+              - /url: https://cbdoo.fr/en/produit/g13-haze/
+              - img [ref=e401]
+              - text: cbdoo@cbdoo.shop
+      - generic [ref=e403]:
+        - heading "CBDOO" [level=5] [ref=e404]
+        - list [ref=e405]:
+          - listitem [ref=e406]:
+            - generic [ref=e407] [cursor=pointer]: Who we are
+          - listitem [ref=e408]:
+            - generic [ref=e409] [cursor=pointer]: Delivery
+          - listitem [ref=e410]:
+            - generic [ref=e411] [cursor=pointer]: Our reviews
+          - listitem [ref=e412]:
+            - generic [ref=e413] [cursor=pointer]: Sponsorship
+          - listitem [ref=e414]:
+            - generic [ref=e415] [cursor=pointer]: FAQ
+      - generic [ref=e416]:
+        - heading "LEGAL INFORMATION" [level=5] [ref=e417]
+        - list [ref=e418]:
+          - listitem [ref=e419]:
+            - generic [ref=e420] [cursor=pointer]: Terms & Conditions
+          - listitem [ref=e421]:
+            - generic [ref=e422] [cursor=pointer]: Terms of use
+          - listitem [ref=e423]:
+            - generic [ref=e424] [cursor=pointer]: Site map
+      - generic [ref=e425]:
+        - generic [ref=e426]:
+          - link "Facebook" [ref=e427] [cursor=pointer]:
+            - /url: https://www.facebook.com/cbdoo.fr/
+            - link "Facebook" [ref=e428]
+          - link "Instagram" [ref=e431] [cursor=pointer]:
+            - /url: https://www.instagram.com/Cbdoofr/
+            - link "Instagram" [ref=e432]
+        - generic [ref=e439]:
+          - link "Youtube" [ref=e440] [cursor=pointer]:
+            - /url: https://www.youtube.com/channel/UC9onUqp-f2cIIvlT0k7RyzA/videos
+            - link "Youtube" [ref=e441]
+          - link "X" [ref=e445] [cursor=pointer]:
+            - /url: https://twitter.com/cbdoo1
+            - link "X" [ref=e446]
+        - link "Telegram" [ref=e451] [cursor=pointer]:
+          - /url: https://t.me/CBDOO_FR
+          - link "Telegram" [ref=e452]
+      - img [ref=e457]
+    - paragraph [ref=e466]:
+      - text: Our products are not medicines.
+      - text: 🔞 Sale forbidden to under 18s.
+    - paragraph [ref=e467]: © Copyright 2019-2026 GoElephant sp. z o.o. - All rights reserved
+  - generic [ref=e469] [cursor=pointer]:
+    - generic [ref=e470]: CBDOO at your service
+    - img [ref=e471]

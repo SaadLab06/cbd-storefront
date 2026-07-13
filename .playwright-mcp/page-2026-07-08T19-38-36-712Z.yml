@@ -1,0 +1,348 @@
+- generic [active] [ref=f4e1]:
+  - generic [ref=f4e3]:
+    - paragraph [ref=f4e4]:
+      - strong [ref=f4e5]: 🔥 -30% with code SUMMER30 🔥
+    - 'complementary "Language selected: English" [ref=f4e6]'
+  - generic [ref=f4e11]:
+    - link "Icon search" [ref=f4e12] [cursor=pointer]
+    - textbox "Search" [ref=f4e13]
+    - link "Icon close" [ref=f4e14] [cursor=pointer]
+  - banner [ref=f4e15]:
+    - generic [ref=f4e16]:
+      - button "Menu" [ref=f4e17] [cursor=pointer]
+      - link "CBDOO - Online CBD Store" [ref=f4e22] [cursor=pointer]:
+        - /url: https://cbdoo.fr/en/
+        - img "CBDOO - Online CBD Store" [ref=f4e23]
+      - generic [ref=f4e24]:
+        - link [ref=f4e25] [cursor=pointer]
+        - button "Mon compte" [ref=f4e28] [cursor=pointer]:
+          - link [ref=f4e29]
+        - generic "Panier" [ref=f4e33] [cursor=pointer]:
+          - link [ref=f4e34]
+          - generic [ref=f4e41]: "0"
+    - generic [ref=f4e43]:
+      - generic [ref=f4e44]:
+        - generic [ref=f4e45]: 0 items
+        - link "view cart" [ref=f4e46] [cursor=pointer]:
+          - /url: https://cbdoo.fr/en/cart/
+      - paragraph [ref=f4e47]: Your basket is empty.
+  - generic [ref=f4e48]:
+    - generic [ref=f4e49]:
+      - link "Home 🌿" [ref=f4e50] [cursor=pointer]:
+        - /url: https://cbdoo.fr/en/
+      - text: ">"
+      - link "BUY CBD FLOWERS" [ref=f4e51] [cursor=pointer]:
+        - /url: https://cbdoo.fr/en/produits-CBD/fleurs-de-cbd/
+      - text: "> G13 HAZE"
+    - generic [ref=f4e52]:
+      - generic [ref=f4e54]:
+        - generic [ref=f4e57]: 🔥 NEW LOT -40% 🔥
+        - img "G13 HAZE CBD G13 HAZE" [ref=f4e61]
+      - generic [ref=f4e62]:
+        - generic [ref=f4e63]:
+          - heading "G13 HAZE" [level=1] [ref=f4e64]
+          - link "Verified Reviews 52 reviews" [ref=f4e65] [cursor=pointer]:
+            - /url: "#fd-reviews"
+            - img "Verified Reviews" [ref=f4e66]
+            - generic [ref=f4e67]:
+              - img [ref=f4e69]
+              - img [ref=f4e77]
+            - generic [ref=f4e84]: 52 reviews
+          - paragraph [ref=f4e86]:
+            - text: Our
+            - strong [ref=f4e87]: G13 Haze
+            - text: boasts beautiful, crisp, light green pollen-laden buds! Be captivated by its fruity aroma with gentle woody notes, offering a relaxing and soothing experience, as well as a feeling of calm and well-being. It's an exceptional strain and a true favorite of the team!
+        - generic [ref=f4e88]:
+          - generic [ref=f4e89]:
+            - img [ref=f4e91]
+            - generic [ref=f4e94]: CBD
+            - emphasis [ref=f4e95]: < 20 %
+          - generic [ref=f4e96]:
+            - img [ref=f4e98]
+            - generic [ref=f4e101]: THC
+            - emphasis [ref=f4e102]: < 0,2 %
+          - generic [ref=f4e103]:
+            - img [ref=f4e105]
+            - generic [ref=f4e108]: Culture
+            - emphasis [ref=f4e109]: Indoor
+          - generic [ref=f4e110]:
+            - img [ref=f4e112]
+            - generic [ref=f4e116]: Genetic
+            - emphasis [ref=f4e117]: Sativa
+          - generic [ref=f4e118]:
+            - img [ref=f4e120]
+            - generic [ref=f4e122]: Taste
+            - emphasis [ref=f4e123]: Spicy, floral
+        - generic [ref=f4e124]:
+          - generic [ref=f4e125]:
+            - generic [ref=f4e126]: Choose your format
+            - generic [ref=f4e129]:
+              - generic [ref=f4e130] [cursor=pointer]:
+                - radio "-40% 1G €4.51/g 7,51 € 4,51 €" [checked]
+                - generic [ref=f4e131]: "-40%"
+                - generic [ref=f4e132]:
+                  - generic [ref=f4e133]: 1G
+                  - generic [ref=f4e134]: €4.51/g
+                - generic [ref=f4e135]:
+                  - generic [ref=f4e136]: 7,51 €
+                  - generic [ref=f4e137]: 4,51 €
+              - generic [ref=f4e138] [cursor=pointer]:
+                - radio "-40% 4G €4.18/g 27,88 € 16,73 €"
+                - generic [ref=f4e139]: "-40%"
+                - generic [ref=f4e140]:
+                  - generic [ref=f4e141]: 4G
+                  - generic [ref=f4e142]: €4.18/g
+                - generic [ref=f4e143]:
+                  - generic [ref=f4e144]: 27,88 €
+                  - generic [ref=f4e145]: 16,73 €
+              - generic [ref=f4e146] [cursor=pointer]:
+                - radio "-40% 10G €3.68/g 61,36 € 36,82 €"
+                - generic [ref=f4e147]: "-40%"
+                - generic [ref=f4e148]:
+                  - generic [ref=f4e149]: 10G
+                  - generic [ref=f4e150]: €3.68/g
+                - generic [ref=f4e151]:
+                  - generic [ref=f4e152]: 61,36 €
+                  - generic [ref=f4e153]: 36,82 €
+              - generic [ref=f4e154] [cursor=pointer]:
+                - radio "-40% 20G €3.03/g 101,14 € 60,68 €"
+                - generic [ref=f4e155]: "-40%"
+                - generic [ref=f4e156]:
+                  - generic [ref=f4e157]: 20G
+                  - generic [ref=f4e158]: €3.03/g
+                - generic [ref=f4e159]:
+                  - generic [ref=f4e160]: 101,14 €
+                  - generic [ref=f4e161]: 60,68 €
+              - generic [ref=f4e162] [cursor=pointer]:
+                - radio "-40% 50G €2.67/g 222,60 € 133,56 €"
+                - generic [ref=f4e163]: "-40%"
+                - generic [ref=f4e164]:
+                  - generic [ref=f4e165]: 50G
+                  - generic [ref=f4e166]: €2.67/g
+                - generic [ref=f4e167]:
+                  - generic [ref=f4e168]: 222,60 €
+                  - generic [ref=f4e169]: 133,56 €
+              - generic [ref=f4e170] [cursor=pointer]:
+                - radio "-40% 100G €2.43/g 405,60 € 243,36 €"
+                - generic [ref=f4e171]: "-40%"
+                - generic [ref=f4e172]:
+                  - generic [ref=f4e173]: 100G
+                  - generic [ref=f4e174]: €2.43/g
+                - generic [ref=f4e175]:
+                  - generic [ref=f4e176]: 405,60 €
+                  - generic [ref=f4e177]: 243,36 €
+          - button "Add to basket" [ref=f4e179] [cursor=pointer]:
+            - img [ref=f4e180]
+            - text: Add to basket
+          - generic [ref=f4e186]:
+            - generic [ref=f4e187]:
+              - generic [ref=f4e188]: ⏳
+              - strong [ref=f4e190]: FREE delivery on orders over €50.00
+            - generic [ref=f4e191]:
+              - generic [ref=f4e192]: ⚡
+              - generic [ref=f4e193]:
+                - text: Order now for delivery from
+                - strong [ref=f4e194]: Friday, July 10th
+                - text: .
+        - generic [ref=f4e196]:
+          - generic [ref=f4e197]:
+            - img [ref=f4e198]
+            - generic [ref=f4e201]: Secure payment
+          - generic [ref=f4e202]:
+            - img [ref=f4e203]
+            - generic [ref=f4e207]: A gift is included in every package.
+        - generic [ref=f4e208]:
+          - generic [ref=f4e209]:
+            - img [ref=f4e210]
+            - generic [ref=f4e212]:
+              - generic [ref=f4e213]: Samples offered
+              - generic [ref=f4e214]: In each order
+          - generic [ref=f4e215]:
+            - img [ref=f4e216]
+            - generic [ref=f4e221]:
+              - generic [ref=f4e222]: Delivery in 1 to 2 business days
+              - generic [ref=f4e223]: Shipped the same day if ordered before 2 PM
+            - generic [ref=f4e224]:
+              - img "Chronopost" [ref=f4e226]
+              - img "Colissimo" [ref=f4e228]
+              - img "GLS" [ref=f4e230]
+    - generic [ref=f4e231]:
+      - generic [ref=f4e232]:
+        - generic [ref=f4e233]:
+          - generic [ref=f4e234] [cursor=pointer]: Features
+          - generic [ref=f4e235] [cursor=pointer]: Description
+          - generic [ref=f4e236] [cursor=pointer]: Legality
+        - generic [ref=f4e238]:
+          - generic [ref=f4e239]:
+            - generic [ref=f4e240]:
+              - generic [ref=f4e241]: 🚫
+              - text: THC
+            - generic [ref=f4e242]: < 0,2 %
+          - generic [ref=f4e243]:
+            - generic [ref=f4e244]:
+              - generic [ref=f4e245]: 💚
+              - text: CBD
+            - generic [ref=f4e246]: < 20 %
+          - generic [ref=f4e247]:
+            - generic [ref=f4e249]: 👅
+            - generic [ref=f4e250]: Spicy, floral
+            - text: flavor
+          - generic [ref=f4e251]:
+            - generic [ref=f4e253]: 💨
+            - generic [ref=f4e254]: Strong
+            - text: Aromatic Potency
+          - generic [ref=f4e255]:
+            - generic [ref=f4e257]: 🏠
+            - generic [ref=f4e258]: Indoor
+            - text: Culture
+          - generic [ref=f4e259]:
+            - text: 🧬
+            - generic [ref=f4e260]: Sativa
+            - generic [ref=f4e262]: Genetics
+          - generic [ref=f4e263]:
+            - generic [ref=f4e265]: 🌿
+            - generic [ref=f4e266]: Sativa
+            - text: Parents
+          - generic [ref=f4e267]:
+            - generic [ref=f4e269]: ✂️
+            - generic [ref=f4e270]: Neat
+            - text: Manicure
+          - generic [ref=f4e271]:
+            - generic [ref=f4e272]:
+              - generic [ref=f4e273]: ⏳
+              - text: "Drying time:"
+            - generic [ref=f4e274]: 2 weeks
+          - generic [ref=f4e275]:
+            - generic [ref=f4e276]:
+              - generic [ref=f4e277]: 🫙
+              - text: Curing
+            - generic [ref=f4e278]: for 3 months
+          - generic [ref=f4e279]:
+            - text: 🥦
+            - generic [ref=f4e280]: Medium
+            - generic [ref=f4e281]:
+              - generic [ref=f4e282]: head
+              - text: size
+          - generic [ref=f4e283]:
+            - generic [ref=f4e285]: 🤚
+            - generic [ref=f4e286]: Crunchy
+            - text: Texture
+          - generic [ref=f4e287]:
+            - generic [ref=f4e289]: 😌
+            - generic [ref=f4e290]: Powerful, energizing and relaxing
+            - text: effects
+      - generic [ref=f4e292]: Customer reviews
+      - generic [ref=f4e293]:
+        - generic [ref=f4e294]: Similar products
+        - generic [ref=f4e295]:
+          - link "ICEROCK CBG ICEROCK CBG from € 4.68/g" [ref=f4e296] [cursor=pointer]:
+            - /url: https://cbdoo.fr/en/produit/icerock-cbg/
+            - img "ICEROCK CBG" [ref=f4e298]
+            - generic [ref=f4e299]: ICEROCK CBG
+            - generic [ref=f4e300]: from € 4.68/g
+            - generic [ref=f4e302]:
+              - img [ref=f4e303]
+              - img [ref=f4e305]
+              - img [ref=f4e307]
+              - img [ref=f4e309]
+              - img [ref=f4e311]
+          - link "Blue Sherbet BLUE SHERBET from € 3.52/g (15)" [ref=f4e313] [cursor=pointer]:
+            - /url: https://cbdoo.fr/en/produit/blue-sherbet/
+            - img "Blue Sherbet" [ref=f4e315]
+            - generic [ref=f4e316]: BLUE SHERBET
+            - generic [ref=f4e317]: from € 3.52/g
+            - generic [ref=f4e318]:
+              - generic [ref=f4e319]:
+                - img [ref=f4e320]
+                - img [ref=f4e322]
+                - img [ref=f4e324]
+                - img [ref=f4e326]
+                - img [ref=f4e328]
+              - generic [ref=f4e330]: (15)
+          - link "BIG BUDDHA CHEESE CBD CHEESE BIG BUDDHA CHEESE from € 2.16/g (3)" [ref=f4e331] [cursor=pointer]:
+            - /url: https://cbdoo.fr/en/produit/big-buddha-cheese/
+            - img "BIG BUDDHA CHEESE CBD CHEESE" [ref=f4e333]
+            - generic [ref=f4e334]: BIG BUDDHA CHEESE
+            - generic [ref=f4e335]: from € 2.16/g
+            - generic [ref=f4e336]:
+              - generic [ref=f4e337]:
+                - img [ref=f4e338]
+                - img [ref=f4e340]
+                - img [ref=f4e342]
+                - img [ref=f4e344]
+                - img [ref=f4e346]
+              - generic [ref=f4e348]: (3)
+    - generic [ref=f4e351]:
+      - generic [ref=f4e352]:
+        - combobox "Choisir le format" [ref=f4e353] [cursor=pointer]:
+          - option "1G" [selected]
+          - option "4G"
+          - option "10G"
+          - option "20G"
+          - option "50G"
+          - option "100G"
+        - generic [ref=f4e354]: 4,51 €/g
+      - generic [ref=f4e356]: 4,51 €
+      - button "Ajouter au panier" [ref=f4e357] [cursor=pointer]:
+        - img [ref=f4e358]
+  - contentinfo [ref=f4e364]:
+    - generic [ref=f4e365]:
+      - generic [ref=f4e366]:
+        - heading "CONTACT" [level=5] [ref=f4e367]
+        - list [ref=f4e368]:
+          - listitem [ref=f4e369]:
+            - link "06 70 73 89 02" [ref=f4e370] [cursor=pointer]:
+              - /url: tel:0670738902
+              - img [ref=f4e371]
+              - text: 06 70 73 89 02
+          - listitem [ref=f4e373]:
+            - link "cbdoo@cbdoo.shop" [ref=f4e374] [cursor=pointer]:
+              - /url: https://cbdoo.fr/en/produit/g13-haze/
+              - img [ref=f4e375]
+              - text: cbdoo@cbdoo.shop
+      - generic [ref=f4e377]:
+        - heading "CBDOO" [level=5] [ref=f4e378]
+        - list [ref=f4e379]:
+          - listitem [ref=f4e380]:
+            - generic [ref=f4e381] [cursor=pointer]: Who we are
+          - listitem [ref=f4e382]:
+            - generic [ref=f4e383] [cursor=pointer]: Delivery
+          - listitem [ref=f4e384]:
+            - generic [ref=f4e385] [cursor=pointer]: Our reviews
+          - listitem [ref=f4e386]:
+            - generic [ref=f4e387] [cursor=pointer]: Sponsorship
+          - listitem [ref=f4e388]:
+            - generic [ref=f4e389] [cursor=pointer]: FAQ
+      - generic [ref=f4e390]:
+        - heading "LEGAL INFORMATION" [level=5] [ref=f4e391]
+        - list [ref=f4e392]:
+          - listitem [ref=f4e393]:
+            - generic [ref=f4e394] [cursor=pointer]: Terms & Conditions
+          - listitem [ref=f4e395]:
+            - generic [ref=f4e396] [cursor=pointer]: Terms of use
+          - listitem [ref=f4e397]:
+            - generic [ref=f4e398] [cursor=pointer]: Site map
+      - generic [ref=f4e399]:
+        - generic [ref=f4e400]:
+          - link "Facebook" [ref=f4e401] [cursor=pointer]:
+            - /url: https://www.facebook.com/cbdoo.fr/
+            - link "Facebook" [ref=f4e402]
+          - link "Instagram" [ref=f4e405] [cursor=pointer]:
+            - /url: https://www.instagram.com/Cbdoofr/
+            - link "Instagram" [ref=f4e406]
+        - generic [ref=f4e413]:
+          - link "Youtube" [ref=f4e414] [cursor=pointer]:
+            - /url: https://www.youtube.com/channel/UC9onUqp-f2cIIvlT0k7RyzA/videos
+            - link "Youtube" [ref=f4e415]
+          - link "X" [ref=f4e419] [cursor=pointer]:
+            - /url: https://twitter.com/cbdoo1
+            - link "X" [ref=f4e420]
+        - link "Telegram" [ref=f4e425] [cursor=pointer]:
+          - /url: https://t.me/CBDOO_FR
+          - link "Telegram" [ref=f4e426]
+      - img [ref=f4e431]
+    - paragraph [ref=f4e440]:
+      - text: Our products are not medicines.
+      - text: 🔞 Sale forbidden to under 18s.
+    - paragraph [ref=f4e441]: © Copyright 2019-2026 GoElephant sp. z o.o. - All rights reserved
+  - img [ref=f4e444] [cursor=pointer]

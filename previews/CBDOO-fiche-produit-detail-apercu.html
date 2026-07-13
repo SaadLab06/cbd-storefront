@@ -1,0 +1,560 @@
+<!doctype html><html lang=fr><head><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Preview — Fiche détail</title></head><body style='margin:0;background:#e6e7e2'>
+<style>
+/* ===== FICHE PRODUIT DÉTAIL ===== */
+#fd-page * { box-sizing: border-box; }
+#fd-page {
+	background: #fff;
+	color: #2b2b2b;
+	font-family: 'Open Sans', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+	-webkit-font-smoothing: antialiased;
+	line-height: 1.6;
+	padding-bottom: 90px; /* place pour la barre sticky mobile */
+}
+#fd-page img { max-width: 100%; height: auto; }
+.fd-shell { max-width: 480px; margin: 0 auto; }
+.fd-below { max-width: 480px; margin: 0 auto; }
+[data-fd-noscroll] { scrollbar-width: none; -ms-overflow-style: none; }
+[data-fd-noscroll]::-webkit-scrollbar { display: none; }
+
+/* Onglets */
+.fd-tabpane { display: none; }
+.fd-tabpane.is-active { display: block; }
+
+/* ===== DESKTOP (s'adapte au PC, dispo 2 colonnes) ===== */
+@media (min-width: 992px) {
+	#fd-page { padding-bottom: 0; }
+	.fd-topbar { display: none !important; }
+	.fd-shell {
+		max-width: 1140px;
+		display: grid;
+		grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+		gap: 48px;
+		align-items: start;
+		padding: 24px 20px 0;
+	}
+	.fd-media { position: sticky; top: 24px; }
+	.fd-summary { padding-top: 4px; }
+	.fd-below { max-width: 1140px; padding: 0 20px; }
+	.fd-buy-wrap { padding-top: 18px !important; }
+	.fd-sticky { display: none !important; }
+	.fd-similar-track { scroll-snap-type: none; }
+	.fd-sim-card { flex-basis: calc(25% - 9px) !important; }
+}
+@media (min-width: 992px) {
+	.fd-desktop-breadcrumb { display: block; max-width: 1140px; margin: 0 auto; padding: 16px 20px 0; font-size: 12px; color: #9aa09a; }
+}
+.fd-desktop-breadcrumb { display: none; }
+</style>
+
+<div id="fd-page">
+
+	<!-- Fil d'ariane desktop -->
+	<div class="fd-desktop-breadcrumb">
+		Accueil &nbsp;/&nbsp; Achat fleurs de CBD &nbsp;/&nbsp; Tangerine Dream	</div>
+
+	<!-- ===== TOP STICKY BAR (mobile) ===== -->
+	<div class="fd-topbar" style="position:sticky;top:0;z-index:25;background:rgba(255,255,255,0.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid #ecebE5;padding:12px 14px;display:flex;align-items:center;gap:10px">
+		<a href="https://cbdoo.fr/cat" style="width:34px;height:34px;border-radius:50%;background:#f3f4f1;display:flex;align-items:center;justify-content:center;flex-shrink:0">
+			<svg width="9" height="16" viewBox="0 0 9 16" fill="none"><path d="M7.5 1L1.5 8l6 7" stroke="#2b2b2b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+		</a>
+		<div style="flex:1;min-width:0">
+							<div style="font-size:10px;letter-spacing:.08em;color:#9aa09a;text-transform:uppercase">Achat fleurs de CBD</div>
+						<div style="font-size:14px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">Tangerine Dream</div>
+		</div>
+		<a href="https://cbdoo.fr/panier" style="position:relative;width:34px;height:34px;border-radius:50%;background:#f3f4f1;display:flex;align-items:center;justify-content:center;flex-shrink:0">
+			<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2b2b2b" stroke-width="1.7"><path d="M6 8h12l-1 11a2 2 0 01-2 2H9a2 2 0 01-2-2L6 8z"></path><path d="M9 8V6a3 3 0 016 0v2"></path></svg>
+		</a>
+	</div>
+
+	<div class="fd-shell">
+
+		<!-- ===== GALERIE ===== -->
+		<div class="fd-media">
+			<div style="position:relative;margin:14px 0 12px;border-radius:18px;overflow:hidden;background:#f3f4f1">
+				<div data-fd-hero data-fd-noscroll style="display:flex;overflow-x:auto;scroll-snap-type:x mandatory">
+																		<div style="flex:0 0 100%;scroll-snap-align:center">
+								<div style='width:100%;height:auto;display:block;aspect-ratio:1/1;object-fit:cover;width:100%;height:100%;min-height:80px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;background:linear-gradient(135deg,#e3ece5,#cfe0d2);color:#0b4d3c;font-family:Open Sans,sans-serif'><svg width='40' height='40' viewBox='0 0 24 24' fill='none' stroke='#0b4d3c' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round' style='opacity:.55'><path d='M12 22V12'></path><path d='M12 13c-1.2-4.2-4.3-5.4-7.4-5.4-.2 4.2 3 5.6 7.4 5.4z'></path><path d='M12 11.4c1.1-3.7 4.1-4.8 7.1-4.8.2 3.9-2.9 5.2-7.1 4.8z'></path></svg><span style='font-size:11px;font-weight:700;letter-spacing:.03em;opacity:.8'>Tangerine Dream</span></div>							</div>
+													<div style="flex:0 0 100%;scroll-snap-align:center">
+								<div style='width:100%;height:auto;display:block;aspect-ratio:1/1;object-fit:cover;width:100%;height:100%;min-height:80px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;background:linear-gradient(135deg,#e3ece5,#cfe0d2);color:#0b4d3c;font-family:Open Sans,sans-serif'><svg width='40' height='40' viewBox='0 0 24 24' fill='none' stroke='#0b4d3c' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round' style='opacity:.55'><path d='M12 22V12'></path><path d='M12 13c-1.2-4.2-4.3-5.4-7.4-5.4-.2 4.2 3 5.6 7.4 5.4z'></path><path d='M12 11.4c1.1-3.7 4.1-4.8 7.1-4.8.2 3.9-2.9 5.2-7.1 4.8z'></path></svg><span style='font-size:11px;font-weight:700;letter-spacing:.03em;opacity:.8'>Tangerine Dream</span></div>							</div>
+													<div style="flex:0 0 100%;scroll-snap-align:center">
+								<div style='width:100%;height:auto;display:block;aspect-ratio:1/1;object-fit:cover;width:100%;height:100%;min-height:80px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;background:linear-gradient(135deg,#e3ece5,#cfe0d2);color:#0b4d3c;font-family:Open Sans,sans-serif'><svg width='40' height='40' viewBox='0 0 24 24' fill='none' stroke='#0b4d3c' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round' style='opacity:.55'><path d='M12 22V12'></path><path d='M12 13c-1.2-4.2-4.3-5.4-7.4-5.4-.2 4.2 3 5.6 7.4 5.4z'></path><path d='M12 11.4c1.1-3.7 4.1-4.8 7.1-4.8.2 3.9-2.9 5.2-7.1 4.8z'></path></svg><span style='font-size:11px;font-weight:700;letter-spacing:.03em;opacity:.8'>Tangerine Dream</span></div>							</div>
+													<div style="flex:0 0 100%;scroll-snap-align:center">
+								<div style='width:100%;height:auto;display:block;aspect-ratio:1/1;object-fit:cover;width:100%;height:100%;min-height:80px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;background:linear-gradient(135deg,#e3ece5,#cfe0d2);color:#0b4d3c;font-family:Open Sans,sans-serif'><svg width='40' height='40' viewBox='0 0 24 24' fill='none' stroke='#0b4d3c' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round' style='opacity:.55'><path d='M12 22V12'></path><path d='M12 13c-1.2-4.2-4.3-5.4-7.4-5.4-.2 4.2 3 5.6 7.4 5.4z'></path><path d='M12 11.4c1.1-3.7 4.1-4.8 7.1-4.8.2 3.9-2.9 5.2-7.1 4.8z'></path></svg><span style='font-size:11px;font-weight:700;letter-spacing:.03em;opacity:.8'>Tangerine Dream</span></div>							</div>
+															</div>
+									<button type="button" data-fd-prev style="position:absolute;left:8px;top:50%;transform:translateY(-50%);width:34px;height:34px;border:none;border-radius:50%;background:rgba(255,255,255,0.88);box-shadow:0 2px 6px rgba(0,0,0,0.12);display:flex;align-items:center;justify-content:center;cursor:pointer">
+						<svg width="8" height="14" viewBox="0 0 9 16" fill="none"><path d="M7.5 1L1.5 8l6 7" stroke="#0b4d3c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+					</button>
+					<button type="button" data-fd-next style="position:absolute;right:8px;top:50%;transform:translateY(-50%);width:34px;height:34px;border:none;border-radius:50%;background:rgba(255,255,255,0.88);box-shadow:0 2px 6px rgba(0,0,0,0.12);display:flex;align-items:center;justify-content:center;cursor:pointer">
+						<svg width="8" height="14" viewBox="0 0 9 16" fill="none"><path d="M1.5 1l6 7-6 7" stroke="#0b4d3c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+					</button>
+					<div data-fd-dots style="position:absolute;bottom:12px;left:0;right:0;display:flex;gap:5px;justify-content:center">
+													<div data-fd-dot="0" style="width:20px;height:7px;border-radius:9px;background:#0b4d3c;box-shadow:0 1px 2px rgba(0,0,0,0.25);transition:all .2s;cursor:pointer"></div>
+													<div data-fd-dot="1" style="width:7px;height:7px;border-radius:9px;background:rgba(255,255,255,0.85);box-shadow:0 1px 2px rgba(0,0,0,0.25);transition:all .2s;cursor:pointer"></div>
+													<div data-fd-dot="2" style="width:7px;height:7px;border-radius:9px;background:rgba(255,255,255,0.85);box-shadow:0 1px 2px rgba(0,0,0,0.25);transition:all .2s;cursor:pointer"></div>
+													<div data-fd-dot="3" style="width:7px;height:7px;border-radius:9px;background:rgba(255,255,255,0.85);box-shadow:0 1px 2px rgba(0,0,0,0.25);transition:all .2s;cursor:pointer"></div>
+											</div>
+							</div>
+		</div>
+
+		<!-- ===== RÉSUMÉ (titre, note, desc, stats, formats, achat...) ===== -->
+		<div class="fd-summary">
+
+			<!-- Titre + note -->
+			<div style="padding:0 2px">
+				<h1 style="margin:0;font-size:25px;font-weight:800;letter-spacing:.01em;color:#0b4d3c;text-transform:uppercase">Tangerine Dream</h1>
+				<div style="display:flex;align-items:center;gap:8px;margin-top:7px">
+					<div style="display:flex;gap:1px">
+						<svg width="15" height="15" viewBox="0 0 24 24" fill="#f2a93b"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17.3 5.9 20.4l1.5-6.8L2.2 9l6.9-.7z"></path></svg><svg width="15" height="15" viewBox="0 0 24 24" fill="#f2a93b"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17.3 5.9 20.4l1.5-6.8L2.2 9l6.9-.7z"></path></svg><svg width="15" height="15" viewBox="0 0 24 24" fill="#f2a93b"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17.3 5.9 20.4l1.5-6.8L2.2 9l6.9-.7z"></path></svg><svg width="15" height="15" viewBox="0 0 24 24" fill="#f2a93b"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17.3 5.9 20.4l1.5-6.8L2.2 9l6.9-.7z"></path></svg><svg width="15" height="15" viewBox="0 0 24 24" fill="#f2a93b"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17.3 5.9 20.4l1.5-6.8L2.2 9l6.9-.7z"></path></svg>					</div>
+											<span style="font-size:12px;color:#8a8f8a">46 avis</span>
+									</div>
+									<div style="margin:14px 0 0;font-size:13.5px;line-height:1.6;color:#444">Notre fleur de CBD <strong>Tangerine Dream</strong> a un goût très intense rappelant le bonbon sucré, et de légères effluves florales. Calibre moyen, compactes, couleur verte et marron.</div>
+							</div>
+
+			<!-- Bandeau stats -->
+								<div data-fd-noscroll style="display:flex;margin:16px 0 0;border:1px solid #ecebE5;border-radius:16px;overflow-x:auto;background:#fbfbf9">
+													<div style="flex:1;min-width:64px;padding:11px 6px;text-align:center;border-right:1px solid #f0efe9;display:flex;flex-direction:column;align-items:center;gap:3px">
+								<div style="font-size:15px;font-weight:800;color:#0b4d3c">&lt; 0,2%</div>
+								<div style="font-size:9.5px;letter-spacing:.06em;color:#9aa09a;text-transform:uppercase">THC</div>
+							</div>
+													<div style="flex:1;min-width:64px;padding:11px 6px;text-align:center;border-right:1px solid #f0efe9;display:flex;flex-direction:column;align-items:center;gap:3px">
+								<div style="font-size:15px;font-weight:800;color:#0b4d3c">&lt; 20%</div>
+								<div style="font-size:9.5px;letter-spacing:.06em;color:#9aa09a;text-transform:uppercase">CBD</div>
+							</div>
+													<div style="flex:1;min-width:64px;padding:11px 6px;text-align:center;border-right:1px solid #f0efe9;display:flex;flex-direction:column;align-items:center;gap:3px">
+								<div style="font-size:15px;font-weight:800;color:#0b4d3c">Herbacé, Agrume</div>
+								<div style="font-size:9.5px;letter-spacing:.06em;color:#9aa09a;text-transform:uppercase">Goût</div>
+							</div>
+													<div style="flex:1;min-width:64px;padding:11px 6px;text-align:center;border-right:1px solid #f0efe9;display:flex;flex-direction:column;align-items:center;gap:3px">
+								<div style="font-size:15px;font-weight:800;color:#0b4d3c">Greenhouse</div>
+								<div style="font-size:9.5px;letter-spacing:.06em;color:#9aa09a;text-transform:uppercase">Culture</div>
+							</div>
+													<div style="flex:1;min-width:64px;padding:11px 6px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:3px">
+								<div style="font-size:15px;font-weight:800;color:#0b4d3c">Sativa</div>
+								<div style="font-size:9.5px;letter-spacing:.06em;color:#9aa09a;text-transform:uppercase">Génétique</div>
+							</div>
+											</div>
+				
+							<!-- ===== FORMAT + ACHAT (formulaire variations WooCommerce) ===== -->
+				<form class="variations_form cart" action="https://cbdoo.fr/produit/101" method="post" enctype="multipart/form-data"
+					data-product_id="101"
+					data-product_variations="[{&quot;variation_id&quot;:1,&quot;attributes&quot;:{&quot;attribute_pa_quantite&quot;:&quot;1g&quot;},&quot;display_price&quot;:3.9,&quot;is_in_stock&quot;:true,&quot;is_purchasable&quot;:true,&quot;price_html&quot;:&quot;3,90 \u20ac&quot;},{&quot;variation_id&quot;:2,&quot;attributes&quot;:{&quot;attribute_pa_quantite&quot;:&quot;2g&quot;},&quot;display_price&quot;:7.41,&quot;is_in_stock&quot;:true,&quot;is_purchasable&quot;:true,&quot;price_html&quot;:&quot;7,41 \u20ac&quot;},{&quot;variation_id&quot;:3,&quot;attributes&quot;:{&quot;attribute_pa_quantite&quot;:&quot;5g&quot;},&quot;display_price&quot;:17.55,&quot;is_in_stock&quot;:true,&quot;is_purchasable&quot;:true,&quot;price_html&quot;:&quot;17,55 \u20ac&quot;},{&quot;variation_id&quot;:4,&quot;attributes&quot;:{&quot;attribute_pa_quantite&quot;:&quot;10g&quot;},&quot;display_price&quot;:33.15,&quot;is_in_stock&quot;:true,&quot;is_purchasable&quot;:true,&quot;price_html&quot;:&quot;33,15 \u20ac&quot;},{&quot;variation_id&quot;:5,&quot;attributes&quot;:{&quot;attribute_pa_quantite&quot;:&quot;25g&quot;},&quot;display_price&quot;:78,&quot;is_in_stock&quot;:true,&quot;is_purchasable&quot;:true,&quot;price_html&quot;:&quot;78,00 \u20ac&quot;},{&quot;variation_id&quot;:6,&quot;attributes&quot;:{&quot;attribute_pa_quantite&quot;:&quot;50g&quot;},&quot;display_price&quot;:117,&quot;is_in_stock&quot;:true,&quot;is_purchasable&quot;:true,&quot;price_html&quot;:&quot;117,00 \u20ac&quot;},{&quot;variation_id&quot;:7,&quot;attributes&quot;:{&quot;attribute_pa_quantite&quot;:&quot;100g&quot;},&quot;display_price&quot;:195,&quot;is_in_stock&quot;:true,&quot;is_purchasable&quot;:true,&quot;price_html&quot;:&quot;195,00 \u20ac&quot;}]">
+
+					<div style="padding:22px 0 0">
+						<div style="font-size:11px;font-weight:700;letter-spacing:.1em;color:#9aa09a;text-transform:uppercase;margin-bottom:12px">Choisissez votre format</div>
+						<div class="variations">
+							<div class="variation-group">
+								<div class="variation-options" style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
+																			<label data-fd-card="1g" style="cursor:pointer;position:relative;border-radius:14px;overflow:visible;background:#fff;display:block;border:2px solid #c2924f;box-shadow:0 5px 14px rgba(194,146,79,0.22);transition:all .15s">
+											<input type="radio" class="variation-radio" name="attribute_pa_quantite" value="1g" checked="checked" style="position:absolute;opacity:0;pointer-events:none">
+																						<div data-fd-card-top style="background:#cfe0d2;padding:11px 10px 10px;text-align:center;border-radius:12px 12px 0 0">
+												<div style="font-size:12px;font-weight:800;letter-spacing:.02em;color:#2b2b2b">1 GRAMMES</div>
+												<div style="font-size:11px;color:#5e6b60;margin-top:2px">3,90 €/gr</div>
+											</div>
+											<div style="background:#fff;padding:9px 8px 12px;text-align:center;border-radius:0 0 12px 12px">
+																								<div style="font-size:18px;font-weight:800;line-height:1;color:#0b4d3c">3,90 €</div>
+											</div>
+										</label>
+																			<label data-fd-card="2g" style="cursor:pointer;position:relative;border-radius:14px;overflow:visible;background:#fff;display:block;border:1px solid #e7e6e2;box-shadow:0 1px 3px rgba(0,0,0,0.05);transition:all .15s">
+											<input type="radio" class="variation-radio" name="attribute_pa_quantite" value="2g"  style="position:absolute;opacity:0;pointer-events:none">
+																							<div style="position:absolute;top:-7px;right:-5px;z-index:2;background:#0d3f37;color:#fff;font-size:10px;font-weight:800;padding:3px 7px;border-radius:8px;box-shadow:0 2px 5px rgba(13,63,55,0.3)">-5%</div>
+																						<div data-fd-card-top style="background:#e3ece5;padding:11px 10px 10px;text-align:center;border-radius:12px 12px 0 0">
+												<div style="font-size:12px;font-weight:800;letter-spacing:.02em;color:#2b2b2b">2 GRAMMES</div>
+												<div style="font-size:11px;color:#5e6b60;margin-top:2px">3,71 €/gr</div>
+											</div>
+											<div style="background:#fff;padding:9px 8px 12px;text-align:center;border-radius:0 0 12px 12px">
+																									<div style="font-size:11px;color:#bcbcb4;text-decoration:line-through;line-height:1;margin-bottom:5px">7,80 €</div>
+																								<div style="font-size:18px;font-weight:800;line-height:1;color:#0b4d3c">7,41 €</div>
+											</div>
+										</label>
+																			<label data-fd-card="5g" style="cursor:pointer;position:relative;border-radius:14px;overflow:visible;background:#fff;display:block;border:1px solid #e7e6e2;box-shadow:0 1px 3px rgba(0,0,0,0.05);transition:all .15s">
+											<input type="radio" class="variation-radio" name="attribute_pa_quantite" value="5g"  style="position:absolute;opacity:0;pointer-events:none">
+																							<div style="position:absolute;top:-7px;right:-5px;z-index:2;background:#0d3f37;color:#fff;font-size:10px;font-weight:800;padding:3px 7px;border-radius:8px;box-shadow:0 2px 5px rgba(13,63,55,0.3)">-10%</div>
+																						<div data-fd-card-top style="background:#e3ece5;padding:11px 10px 10px;text-align:center;border-radius:12px 12px 0 0">
+												<div style="font-size:12px;font-weight:800;letter-spacing:.02em;color:#2b2b2b">5 GRAMMES</div>
+												<div style="font-size:11px;color:#5e6b60;margin-top:2px">3,51 €/gr</div>
+											</div>
+											<div style="background:#fff;padding:9px 8px 12px;text-align:center;border-radius:0 0 12px 12px">
+																									<div style="font-size:11px;color:#bcbcb4;text-decoration:line-through;line-height:1;margin-bottom:5px">19,50 €</div>
+																								<div style="font-size:18px;font-weight:800;line-height:1;color:#0b4d3c">17,55 €</div>
+											</div>
+										</label>
+																			<label data-fd-card="10g" style="cursor:pointer;position:relative;border-radius:14px;overflow:visible;background:#fff;display:block;border:1px solid #e7e6e2;box-shadow:0 1px 3px rgba(0,0,0,0.05);transition:all .15s">
+											<input type="radio" class="variation-radio" name="attribute_pa_quantite" value="10g"  style="position:absolute;opacity:0;pointer-events:none">
+																							<div style="position:absolute;top:-7px;right:-5px;z-index:2;background:#0d3f37;color:#fff;font-size:10px;font-weight:800;padding:3px 7px;border-radius:8px;box-shadow:0 2px 5px rgba(13,63,55,0.3)">-15%</div>
+																						<div data-fd-card-top style="background:#e3ece5;padding:11px 10px 10px;text-align:center;border-radius:12px 12px 0 0">
+												<div style="font-size:12px;font-weight:800;letter-spacing:.02em;color:#2b2b2b">10 GRAMMES</div>
+												<div style="font-size:11px;color:#5e6b60;margin-top:2px">3,32 €/gr</div>
+											</div>
+											<div style="background:#fff;padding:9px 8px 12px;text-align:center;border-radius:0 0 12px 12px">
+																									<div style="font-size:11px;color:#bcbcb4;text-decoration:line-through;line-height:1;margin-bottom:5px">39,00 €</div>
+																								<div style="font-size:18px;font-weight:800;line-height:1;color:#0b4d3c">33,15 €</div>
+											</div>
+										</label>
+																			<label data-fd-card="25g" style="cursor:pointer;position:relative;border-radius:14px;overflow:visible;background:#fff;display:block;border:1px solid #e7e6e2;box-shadow:0 1px 3px rgba(0,0,0,0.05);transition:all .15s">
+											<input type="radio" class="variation-radio" name="attribute_pa_quantite" value="25g"  style="position:absolute;opacity:0;pointer-events:none">
+																							<div style="position:absolute;top:-7px;right:-5px;z-index:2;background:#0d3f37;color:#fff;font-size:10px;font-weight:800;padding:3px 7px;border-radius:8px;box-shadow:0 2px 5px rgba(13,63,55,0.3)">-20%</div>
+																						<div data-fd-card-top style="background:#e3ece5;padding:11px 10px 10px;text-align:center;border-radius:12px 12px 0 0">
+												<div style="font-size:12px;font-weight:800;letter-spacing:.02em;color:#2b2b2b">25 GRAMMES</div>
+												<div style="font-size:11px;color:#5e6b60;margin-top:2px">3,12 €/gr</div>
+											</div>
+											<div style="background:#fff;padding:9px 8px 12px;text-align:center;border-radius:0 0 12px 12px">
+																									<div style="font-size:11px;color:#bcbcb4;text-decoration:line-through;line-height:1;margin-bottom:5px">97,50 €</div>
+																								<div style="font-size:18px;font-weight:800;line-height:1;color:#0b4d3c">78,00 €</div>
+											</div>
+										</label>
+																			<label data-fd-card="50g" style="cursor:pointer;position:relative;border-radius:14px;overflow:visible;background:#fff;display:block;border:1px solid #e7e6e2;box-shadow:0 1px 3px rgba(0,0,0,0.05);transition:all .15s">
+											<input type="radio" class="variation-radio" name="attribute_pa_quantite" value="50g"  style="position:absolute;opacity:0;pointer-events:none">
+																							<div style="position:absolute;top:-7px;right:-5px;z-index:2;background:#0d3f37;color:#fff;font-size:10px;font-weight:800;padding:3px 7px;border-radius:8px;box-shadow:0 2px 5px rgba(13,63,55,0.3)">-40%</div>
+																						<div data-fd-card-top style="background:#e3ece5;padding:11px 10px 10px;text-align:center;border-radius:12px 12px 0 0">
+												<div style="font-size:12px;font-weight:800;letter-spacing:.02em;color:#2b2b2b">50 GRAMMES</div>
+												<div style="font-size:11px;color:#5e6b60;margin-top:2px">2,34 €/gr</div>
+											</div>
+											<div style="background:#fff;padding:9px 8px 12px;text-align:center;border-radius:0 0 12px 12px">
+																									<div style="font-size:11px;color:#bcbcb4;text-decoration:line-through;line-height:1;margin-bottom:5px">195,00 €</div>
+																								<div style="font-size:18px;font-weight:800;line-height:1;color:#0b4d3c">117,00 €</div>
+											</div>
+										</label>
+																			<label data-fd-card="100g" style="cursor:pointer;position:relative;border-radius:14px;overflow:visible;background:#fff;display:block;border:1px solid #e7e6e2;box-shadow:0 1px 3px rgba(0,0,0,0.05);transition:all .15s">
+											<input type="radio" class="variation-radio" name="attribute_pa_quantite" value="100g"  style="position:absolute;opacity:0;pointer-events:none">
+																							<div style="position:absolute;top:-7px;right:-5px;z-index:2;background:#0d3f37;color:#fff;font-size:10px;font-weight:800;padding:3px 7px;border-radius:8px;box-shadow:0 2px 5px rgba(13,63,55,0.3)">-50%</div>
+																						<div data-fd-card-top style="background:#e3ece5;padding:11px 10px 10px;text-align:center;border-radius:12px 12px 0 0">
+												<div style="font-size:12px;font-weight:800;letter-spacing:.02em;color:#2b2b2b">100 GRAMMES</div>
+												<div style="font-size:11px;color:#5e6b60;margin-top:2px">1,95 €/gr</div>
+											</div>
+											<div style="background:#fff;padding:9px 8px 12px;text-align:center;border-radius:0 0 12px 12px">
+																									<div style="font-size:11px;color:#bcbcb4;text-decoration:line-through;line-height:1;margin-bottom:5px">390,00 €</div>
+																								<div style="font-size:18px;font-weight:800;line-height:1;color:#0b4d3c">195,00 €</div>
+											</div>
+										</label>
+																	</div>
+							</div>
+						</div>
+					</div>
+
+					<div class="single_variation" style="display:none"></div>
+
+					<!-- Bouton d'achat principal -->
+					<div class="fd-buy-wrap" style="padding:34px 0 0">
+						<button type="submit" name="add-to-cart" value="101" class="single_add_to_cart_button" style="width:100%;border:none;border-radius:14px;background:#0b4d3c;color:#fff;padding:17px;font-size:15px;font-weight:800;letter-spacing:.02em;display:flex;align-items:center;justify-content:center;gap:10px;cursor:pointer;box-shadow:0 6px 18px rgba(11,77,60,0.28)">
+							<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><path d="M6 8h12l-1 11a2 2 0 01-2 2H9a2 2 0 01-2-2L6 8z"></path><path d="M9 8V6a3 3 0 016 0v2"></path></svg>
+							Ajouter au panier
+						</button>
+					</div>
+				</form>
+			
+			<div data-fd-buy-sentinel style="height:1px"></div>
+
+			<!-- ===== LIVRAISON ===== -->
+			<div style="margin:16px 0 0;background:#f4f6f2;border-radius:14px;padding:13px 15px">
+				<div style="display:flex;align-items:center;gap:9px;font-size:12.5px;color:#2b2b2b"><span style="font-size:14px">⏳</span><span><strong>Livraison GRATUITE dès 50,00 €</strong></span></div>
+				<div style="display:flex;align-items:center;gap:9px;font-size:12px;color:#6b726d;margin-top:6px"><span style="font-size:14px">⚡</span><span>Commandez maintenant pour une livraison à partir du <strong>Wednesday 1 July</strong>.</span></div>
+			</div>
+
+			<!-- ===== RÉASSURANCE ===== -->
+			<div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:18px 0 0">
+				<div style="display:flex;align-items:center;gap:10px">
+					<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0b4d3c" stroke-width="1.5"><rect x="1" y="6" width="13" height="10" rx="1.5"></rect><path d="M14 9h4l3 3v4h-7z"></path><circle cx="6" cy="18" r="1.8"></circle><circle cx="17.5" cy="18" r="1.8"></circle></svg>
+					<span style="font-size:11.5px;color:#444;line-height:1.3">Offerte<br>dès 50€</span>
+				</div>
+				<div style="display:flex;align-items:center;gap:10px">
+					<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0b4d3c" stroke-width="1.5"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2" stroke-linecap="round"></path></svg>
+					<span style="font-size:11.5px;color:#444;line-height:1.3">Expédié<br>en 24h</span>
+				</div>
+				<div style="display:flex;align-items:center;gap:10px">
+					<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0b4d3c" stroke-width="1.5"><rect x="5" y="10" width="14" height="10" rx="2"></rect><path d="M8 10V7a4 4 0 018 0v3"></path></svg>
+					<span style="font-size:11.5px;color:#444;line-height:1.3">Paiement<br>sécurisé</span>
+				</div>
+				<div style="display:flex;align-items:center;gap:10px">
+					<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0b4d3c" stroke-width="1.5"><rect x="4" y="9" width="16" height="11" rx="1.5"></rect><path d="M2 9h20v3H2zM12 9v11" stroke-linecap="round"></path><path d="M12 9C9 9 8.5 4 12 6c3.5-2 3 3 0 3z"></path></svg>
+					<span style="font-size:11.5px;color:#444;line-height:1.3">Cadeau dans<br>chaque colis</span>
+				</div>
+			</div>
+
+							<!-- ===== VENTES CROISÉES ===== -->
+				<div style="margin:24px 0 0;border:1px solid #ecebE5;border-radius:18px;padding:16px">
+					<div style="font-size:15px;font-weight:800;margin-bottom:12px">Complétez votre commande</div>
+											<div style="display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid #f2f1ec;">
+							<a href="https://cbdoo.fr/produit/301" style="flex-shrink:0;width:46px;height:46px;border-radius:10px;overflow:hidden;display:block"><div style='object-fit:cover;width:100%;height:100%;min-height:80px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;background:linear-gradient(135deg,#e3ece5,#cfe0d2);color:#0b4d3c;font-family:Open Sans,sans-serif'><svg width='40' height='40' viewBox='0 0 24 24' fill='none' stroke='#0b4d3c' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round' style='opacity:.55'><path d='M12 22V12'></path><path d='M12 13c-1.2-4.2-4.3-5.4-7.4-5.4-.2 4.2 3 5.6 7.4 5.4z'></path><path d='M12 11.4c1.1-3.7 4.1-4.8 7.1-4.8.2 3.9-2.9 5.2-7.1 4.8z'></path></svg><span style='font-size:11px;font-weight:700;letter-spacing:.03em;opacity:.8'>Kleaner Stay Clean</span></div></a>
+							<div style="flex:1;min-width:0">
+								<a href="https://cbdoo.fr/produit/301" style="font-size:13px;font-weight:700;color:#2b2b2b;text-decoration:none;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">Kleaner Stay Clean</a>
+								<div style="font-size:13px;font-weight:800;color:#0b4d3c;margin-top:2px">14,30 €</div>
+							</div>
+							<a href="?add-to-cart=301" style="border:none;border-radius:10px;font-size:12px;font-weight:800;letter-spacing:.03em;padding:9px 16px;background:#0b4d3c;color:#fff;text-decoration:none;flex-shrink:0">AJOUTER</a>
+						</div>
+											<div style="display:flex;align-items:center;gap:12px;padding:10px 0;">
+							<a href="https://cbdoo.fr/produit/302" style="flex-shrink:0;width:46px;height:46px;border-radius:10px;overflow:hidden;display:block"><div style='object-fit:cover;width:100%;height:100%;min-height:80px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;background:linear-gradient(135deg,#e3ece5,#cfe0d2);color:#0b4d3c;font-family:Open Sans,sans-serif'><svg width='40' height='40' viewBox='0 0 24 24' fill='none' stroke='#0b4d3c' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round' style='opacity:.55'><path d='M12 22V12'></path><path d='M12 13c-1.2-4.2-4.3-5.4-7.4-5.4-.2 4.2 3 5.6 7.4 5.4z'></path><path d='M12 11.4c1.1-3.7 4.1-4.8 7.1-4.8.2 3.9-2.9 5.2-7.1 4.8z'></path></svg><span style='font-size:11px;font-weight:700;letter-spacing:.03em;opacity:.8'>Pack Découverte Royal</span></div></a>
+							<div style="flex:1;min-width:0">
+								<a href="https://cbdoo.fr/produit/302" style="font-size:13px;font-weight:700;color:#2b2b2b;text-decoration:none;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">Pack Découverte Royal</a>
+								<div style="font-size:13px;font-weight:800;color:#0b4d3c;margin-top:2px">39,90 €</div>
+							</div>
+							<a href="?add-to-cart=302" style="border:none;border-radius:10px;font-size:12px;font-weight:800;letter-spacing:.03em;padding:9px 16px;background:#0b4d3c;color:#fff;text-decoration:none;flex-shrink:0">AJOUTER</a>
+						</div>
+									</div>
+			
+		</div><!-- /.fd-summary -->
+	</div><!-- /.fd-shell -->
+
+	<div class="fd-below">
+
+		<!-- ===== ONGLETS ===== -->
+		<div style="margin:24px 0 0">
+			<div style="display:flex;border-bottom:1px solid #ecebE5">
+									<div data-fd-tab="carac" style="flex:1;text-align:center;padding:11px 0;font-size:12.5px;font-weight:700;cursor:pointer;color:#0b4d3c;border-bottom:2px solid #0b4d3c;margin-bottom:-1px">Caractéristiques</div>
+									<div data-fd-tab="desc" style="flex:1;text-align:center;padding:11px 0;font-size:12.5px;font-weight:700;cursor:pointer;color:#9aa09a;border-bottom:2px solid transparent;margin-bottom:-1px">Description</div>
+									<div data-fd-tab="legal" style="flex:1;text-align:center;padding:11px 0;font-size:12.5px;font-weight:700;cursor:pointer;color:#9aa09a;border-bottom:2px solid transparent;margin-bottom:-1px">Légalité</div>
+							</div>
+			<div style="padding:6px 2px 0">
+
+				<div class="fd-tabpane is-active" data-fd-pane="carac">
+																		<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;padding:11px 2px;border-bottom:1px solid #f2f1ec">
+								<span style="font-size:13px;color:#6b726d;display:flex;align-items:center;gap:9px"><span style="font-size:15px;line-height:1">🚫</span>THC</span>
+								<span style="font-size:13px;font-weight:600;text-align:right">&lt; 0,2%</span>
+							</div>
+													<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;padding:11px 2px;border-bottom:1px solid #f2f1ec">
+								<span style="font-size:13px;color:#6b726d;display:flex;align-items:center;gap:9px"><span style="font-size:15px;line-height:1">💚</span>CBD</span>
+								<span style="font-size:13px;font-weight:600;text-align:right">&lt; 20%</span>
+							</div>
+													<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;padding:11px 2px;border-bottom:1px solid #f2f1ec">
+								<span style="font-size:13px;color:#6b726d;display:flex;align-items:center;gap:9px"><span style="font-size:15px;line-height:1">👅</span>Goût</span>
+								<span style="font-size:13px;font-weight:600;text-align:right">Herbacé, Agrume</span>
+							</div>
+													<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;padding:11px 2px;border-bottom:1px solid #f2f1ec">
+								<span style="font-size:13px;color:#6b726d;display:flex;align-items:center;gap:9px"><span style="font-size:15px;line-height:1">🛡️</span>Puissance aromatique</span>
+								<span style="font-size:13px;font-weight:600;text-align:right">Forte</span>
+							</div>
+													<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;padding:11px 2px;border-bottom:1px solid #f2f1ec">
+								<span style="font-size:13px;color:#6b726d;display:flex;align-items:center;gap:9px"><span style="font-size:15px;line-height:1">🏠</span>Culture</span>
+								<span style="font-size:13px;font-weight:600;text-align:right">Greenhouse</span>
+							</div>
+													<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;padding:11px 2px;border-bottom:1px solid #f2f1ec">
+								<span style="font-size:13px;color:#6b726d;display:flex;align-items:center;gap:9px"><span style="font-size:15px;line-height:1">🧬</span>Génétique</span>
+								<span style="font-size:13px;font-weight:600;text-align:right">Sativa</span>
+							</div>
+													<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;padding:11px 2px;border-bottom:1px solid #f2f1ec">
+								<span style="font-size:13px;color:#6b726d;display:flex;align-items:center;gap:9px"><span style="font-size:15px;line-height:1">🌿</span>Parents</span>
+								<span style="font-size:13px;font-weight:600;text-align:right">—</span>
+							</div>
+													<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;padding:11px 2px;border-bottom:1px solid #f2f1ec">
+								<span style="font-size:13px;color:#6b726d;display:flex;align-items:center;gap:9px"><span style="font-size:15px;line-height:1">✂️</span>Manucure</span>
+								<span style="font-size:13px;font-weight:600;text-align:right">Manuelle</span>
+							</div>
+													<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;padding:11px 2px;border-bottom:1px solid #f2f1ec">
+								<span style="font-size:13px;color:#6b726d;display:flex;align-items:center;gap:9px"><span style="font-size:15px;line-height:1">⏳</span>Temps de séchage</span>
+								<span style="font-size:13px;font-weight:600;text-align:right">2 semaines</span>
+							</div>
+													<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;padding:11px 2px;border-bottom:1px solid #f2f1ec">
+								<span style="font-size:13px;color:#6b726d;display:flex;align-items:center;gap:9px"><span style="font-size:15px;line-height:1">🫙</span>Curing</span>
+								<span style="font-size:13px;font-weight:600;text-align:right">3 mois</span>
+							</div>
+													<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;padding:11px 2px;border-bottom:1px solid #f2f1ec">
+								<span style="font-size:13px;color:#6b726d;display:flex;align-items:center;gap:9px"><span style="font-size:15px;line-height:1">🥦</span>Taille des têtes</span>
+								<span style="font-size:13px;font-weight:600;text-align:right">Petite</span>
+							</div>
+													<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;padding:11px 2px;border-bottom:1px solid #f2f1ec">
+								<span style="font-size:13px;color:#6b726d;display:flex;align-items:center;gap:9px"><span style="font-size:15px;line-height:1">🤚</span>Texture</span>
+								<span style="font-size:13px;font-weight:600;text-align:right">Compacte</span>
+							</div>
+													<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;padding:11px 2px;border-bottom:1px solid #f2f1ec">
+								<span style="font-size:13px;color:#6b726d;display:flex;align-items:center;gap:9px"><span style="font-size:15px;line-height:1">😌</span>Effets</span>
+								<span style="font-size:13px;font-weight:600;text-align:right">Puissant, apaisant et détend</span>
+							</div>
+															</div>
+
+				<div class="fd-tabpane" data-fd-pane="desc">
+					<div style="padding:14px 0 2px;font-size:13.5px;line-height:1.65;color:#444">
+						<p>Cultivée en greenhouse, la Tangerine Dream est une variété à dominante Sativa reconnue pour son profil d'agrumes et son effet équilibré.</p><p>Manucurée à la main puis affinée pendant un curing de 3 mois.</p>					</div>
+				</div>
+
+				<div class="fd-tabpane" data-fd-pane="legal">
+					<div style="padding:14px 0 2px;font-size:12.5px;line-height:1.7;color:#6b726d">
+						Nos fleurs contiennent moins de 0,3 % de THC, conformément à la réglementation européenne en vigueur. Produit non destiné à un usage médical. Tenir hors de portée des enfants. Déconseillé aux femmes enceintes et allaitantes. Ne pas conduire après consommation.
+					</div>
+				</div>
+
+			</div>
+		</div>
+
+		<!-- ===== AVIS (widget existant, inchangé) ===== -->
+		
+		<!-- ===== PRODUITS SIMILAIRES (défilement auto) ===== -->
+					<div style="margin:26px 0 0">
+				<div style="font-size:15px;font-weight:800;padding:0 2px 12px">Produits similaires</div>
+				<div data-fd-sim data-fd-noscroll class="fd-similar-track" style="display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 0 4px">
+											<a class="fd-sim-card" href="https://cbdoo.fr/produit/201" style="flex:0 0 calc(50% - 6px);scroll-snap-align:start;border:1px solid #ecebE5;border-radius:14px;padding:9px;background:#fff;display:flex;flex-direction:column;gap:7px;text-decoration:none;color:#2b2b2b">
+							<div style="width:100%;height:100px;border-radius:10px;overflow:hidden;background:#f3f4f1"><div style='object-fit:cover;width:100%;height:100%;min-height:80px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;background:linear-gradient(135deg,#e3ece5,#cfe0d2);color:#0b4d3c;font-family:Open Sans,sans-serif'><svg width='40' height='40' viewBox='0 0 24 24' fill='none' stroke='#0b4d3c' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round' style='opacity:.55'><path d='M12 22V12'></path><path d='M12 13c-1.2-4.2-4.3-5.4-7.4-5.4-.2 4.2 3 5.6 7.4 5.4z'></path><path d='M12 11.4c1.1-3.7 4.1-4.8 7.1-4.8.2 3.9-2.9 5.2-7.1 4.8z'></path></svg><span style='font-size:11px;font-weight:700;letter-spacing:.03em;opacity:.8'>Amnesia Haze</span></div></div>
+							<div style="font-size:12px;font-weight:800;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">AMNESIA HAZE</div>
+															<div style="font-size:10.5px;color:#9aa09a">à partir de 4,5&nbsp;€/g</div>
+														<div style="display:flex;align-items:center;gap:4px;margin-top:auto">
+								<div style="display:flex;gap:1px"><svg width="11" height="11" viewBox="0 0 24 24" fill="#f2a93b"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17.3 5.9 20.4l1.5-6.8L2.2 9l6.9-.7z"></path></svg><svg width="11" height="11" viewBox="0 0 24 24" fill="#f2a93b"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17.3 5.9 20.4l1.5-6.8L2.2 9l6.9-.7z"></path></svg><svg width="11" height="11" viewBox="0 0 24 24" fill="#f2a93b"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17.3 5.9 20.4l1.5-6.8L2.2 9l6.9-.7z"></path></svg><svg width="11" height="11" viewBox="0 0 24 24" fill="#f2a93b"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17.3 5.9 20.4l1.5-6.8L2.2 9l6.9-.7z"></path></svg><svg width="11" height="11" viewBox="0 0 24 24" fill="#f2a93b"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17.3 5.9 20.4l1.5-6.8L2.2 9l6.9-.7z"></path></svg></div>
+								<span style="font-size:10px;color:#9aa09a">(12)</span>							</div>
+						</a>
+											<a class="fd-sim-card" href="https://cbdoo.fr/produit/202" style="flex:0 0 calc(50% - 6px);scroll-snap-align:start;border:1px solid #ecebE5;border-radius:14px;padding:9px;background:#fff;display:flex;flex-direction:column;gap:7px;text-decoration:none;color:#2b2b2b">
+							<div style="width:100%;height:100px;border-radius:10px;overflow:hidden;background:#f3f4f1"><div style='object-fit:cover;width:100%;height:100%;min-height:80px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;background:linear-gradient(135deg,#e3ece5,#cfe0d2);color:#0b4d3c;font-family:Open Sans,sans-serif'><svg width='40' height='40' viewBox='0 0 24 24' fill='none' stroke='#0b4d3c' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round' style='opacity:.55'><path d='M12 22V12'></path><path d='M12 13c-1.2-4.2-4.3-5.4-7.4-5.4-.2 4.2 3 5.6 7.4 5.4z'></path><path d='M12 11.4c1.1-3.7 4.1-4.8 7.1-4.8.2 3.9-2.9 5.2-7.1 4.8z'></path></svg><span style='font-size:11px;font-weight:700;letter-spacing:.03em;opacity:.8'>OG Kush</span></div></div>
+							<div style="font-size:12px;font-weight:800;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">OG KUSH</div>
+															<div style="font-size:10.5px;color:#9aa09a">à partir de 4,5&nbsp;€/g</div>
+														<div style="display:flex;align-items:center;gap:4px;margin-top:auto">
+								<div style="display:flex;gap:1px"><svg width="11" height="11" viewBox="0 0 24 24" fill="#f2a93b"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17.3 5.9 20.4l1.5-6.8L2.2 9l6.9-.7z"></path></svg><svg width="11" height="11" viewBox="0 0 24 24" fill="#f2a93b"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17.3 5.9 20.4l1.5-6.8L2.2 9l6.9-.7z"></path></svg><svg width="11" height="11" viewBox="0 0 24 24" fill="#f2a93b"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17.3 5.9 20.4l1.5-6.8L2.2 9l6.9-.7z"></path></svg><svg width="11" height="11" viewBox="0 0 24 24" fill="#f2a93b"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17.3 5.9 20.4l1.5-6.8L2.2 9l6.9-.7z"></path></svg><svg width="11" height="11" viewBox="0 0 24 24" fill="#e3e3dc"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17.3 5.9 20.4l1.5-6.8L2.2 9l6.9-.7z"></path></svg></div>
+								<span style="font-size:10px;color:#9aa09a">(18)</span>							</div>
+						</a>
+											<a class="fd-sim-card" href="https://cbdoo.fr/produit/203" style="flex:0 0 calc(50% - 6px);scroll-snap-align:start;border:1px solid #ecebE5;border-radius:14px;padding:9px;background:#fff;display:flex;flex-direction:column;gap:7px;text-decoration:none;color:#2b2b2b">
+							<div style="width:100%;height:100px;border-radius:10px;overflow:hidden;background:#f3f4f1"><div style='object-fit:cover;width:100%;height:100%;min-height:80px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;background:linear-gradient(135deg,#e3ece5,#cfe0d2);color:#0b4d3c;font-family:Open Sans,sans-serif'><svg width='40' height='40' viewBox='0 0 24 24' fill='none' stroke='#0b4d3c' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round' style='opacity:.55'><path d='M12 22V12'></path><path d='M12 13c-1.2-4.2-4.3-5.4-7.4-5.4-.2 4.2 3 5.6 7.4 5.4z'></path><path d='M12 11.4c1.1-3.7 4.1-4.8 7.1-4.8.2 3.9-2.9 5.2-7.1 4.8z'></path></svg><span style='font-size:11px;font-weight:700;letter-spacing:.03em;opacity:.8'>Critical+</span></div></div>
+							<div style="font-size:12px;font-weight:800;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">CRITICAL+</div>
+															<div style="font-size:10.5px;color:#9aa09a">à partir de 4,5&nbsp;€/g</div>
+														<div style="display:flex;align-items:center;gap:4px;margin-top:auto">
+								<div style="display:flex;gap:1px"><svg width="11" height="11" viewBox="0 0 24 24" fill="#f2a93b"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17.3 5.9 20.4l1.5-6.8L2.2 9l6.9-.7z"></path></svg><svg width="11" height="11" viewBox="0 0 24 24" fill="#f2a93b"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17.3 5.9 20.4l1.5-6.8L2.2 9l6.9-.7z"></path></svg><svg width="11" height="11" viewBox="0 0 24 24" fill="#f2a93b"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17.3 5.9 20.4l1.5-6.8L2.2 9l6.9-.7z"></path></svg><svg width="11" height="11" viewBox="0 0 24 24" fill="#f2a93b"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17.3 5.9 20.4l1.5-6.8L2.2 9l6.9-.7z"></path></svg><svg width="11" height="11" viewBox="0 0 24 24" fill="#f2a93b"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17.3 5.9 20.4l1.5-6.8L2.2 9l6.9-.7z"></path></svg></div>
+								<span style="font-size:10px;color:#9aa09a">(9)</span>							</div>
+						</a>
+											<a class="fd-sim-card" href="https://cbdoo.fr/produit/204" style="flex:0 0 calc(50% - 6px);scroll-snap-align:start;border:1px solid #ecebE5;border-radius:14px;padding:9px;background:#fff;display:flex;flex-direction:column;gap:7px;text-decoration:none;color:#2b2b2b">
+							<div style="width:100%;height:100px;border-radius:10px;overflow:hidden;background:#f3f4f1"><div style='object-fit:cover;width:100%;height:100%;min-height:80px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;background:linear-gradient(135deg,#e3ece5,#cfe0d2);color:#0b4d3c;font-family:Open Sans,sans-serif'><svg width='40' height='40' viewBox='0 0 24 24' fill='none' stroke='#0b4d3c' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round' style='opacity:.55'><path d='M12 22V12'></path><path d='M12 13c-1.2-4.2-4.3-5.4-7.4-5.4-.2 4.2 3 5.6 7.4 5.4z'></path><path d='M12 11.4c1.1-3.7 4.1-4.8 7.1-4.8.2 3.9-2.9 5.2-7.1 4.8z'></path></svg><span style='font-size:11px;font-weight:700;letter-spacing:.03em;opacity:.8'>Lemon Haze</span></div></div>
+							<div style="font-size:12px;font-weight:800;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">LEMON HAZE</div>
+															<div style="font-size:10.5px;color:#9aa09a">à partir de 4,5&nbsp;€/g</div>
+														<div style="display:flex;align-items:center;gap:4px;margin-top:auto">
+								<div style="display:flex;gap:1px"><svg width="11" height="11" viewBox="0 0 24 24" fill="#f2a93b"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17.3 5.9 20.4l1.5-6.8L2.2 9l6.9-.7z"></path></svg><svg width="11" height="11" viewBox="0 0 24 24" fill="#f2a93b"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17.3 5.9 20.4l1.5-6.8L2.2 9l6.9-.7z"></path></svg><svg width="11" height="11" viewBox="0 0 24 24" fill="#f2a93b"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17.3 5.9 20.4l1.5-6.8L2.2 9l6.9-.7z"></path></svg><svg width="11" height="11" viewBox="0 0 24 24" fill="#f2a93b"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17.3 5.9 20.4l1.5-6.8L2.2 9l6.9-.7z"></path></svg><svg width="11" height="11" viewBox="0 0 24 24" fill="#f2a93b"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17.3 5.9 20.4l1.5-6.8L2.2 9l6.9-.7z"></path></svg></div>
+								<span style="font-size:10px;color:#9aa09a">(14)</span>							</div>
+						</a>
+									</div>
+			</div>
+		
+	</div><!-- /.fd-below -->
+
+	<!-- ===== BARRE STICKY ACHAT RAPIDE (mobile) ===== -->
+			<div class="fd-sticky" data-fd-sticky style="position:fixed;bottom:0;left:0;right:0;z-index:30;transform:translateY(150%);transition:transform .38s cubic-bezier(.2,.85,.25,1)">
+			<div style="background:#fff;border-top:1px solid #ecebE5;box-shadow:0 -8px 28px rgba(0,0,0,0.12);padding:11px 14px calc(11px + env(safe-area-inset-bottom));display:flex;align-items:center;gap:10px;max-width:480px;margin:0 auto">
+									<div style="width:38px;height:38px;border-radius:8px;overflow:hidden;flex-shrink:0"><div style='width:100%;height:100%;object-fit:cover;width:100%;height:100%;min-height:80px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;background:linear-gradient(135deg,#e3ece5,#cfe0d2);color:#0b4d3c;font-family:Open Sans,sans-serif'><svg width='40' height='40' viewBox='0 0 24 24' fill='none' stroke='#0b4d3c' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round' style='opacity:.55'><path d='M12 22V12'></path><path d='M12 13c-1.2-4.2-4.3-5.4-7.4-5.4-.2 4.2 3 5.6 7.4 5.4z'></path><path d='M12 11.4c1.1-3.7 4.1-4.8 7.1-4.8.2 3.9-2.9 5.2-7.1 4.8z'></path></svg><span style='font-size:11px;font-weight:700;letter-spacing:.03em;opacity:.8'>Tangerine Dream</span></div></div>
+								<div style="display:flex;flex-direction:column;line-height:1.2">
+					<span data-fd-sticky-grams style="font-size:13px;font-weight:800">1 g</span>
+					<span data-fd-sticky-perg style="font-size:10px;color:#9aa09a">3,90 €/g</span>
+				</div>
+				<div data-fd-sticky-price style="margin-left:auto;font-size:18px;font-weight:800;margin-right:8px">3,90 €</div>
+				<button type="button" data-fd-sticky-buy style="background:#0b4d3c;color:#fff;border:none;border-radius:12px;padding:11px 16px;font-size:14px;font-weight:800;display:flex;align-items:center;gap:7px;cursor:pointer;flex-shrink:0">
+					Ajouter
+					<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9"><path d="M6 8h12l-1 11a2 2 0 01-2 2H9a2 2 0 01-2-2L6 8z"></path><path d="M9 8V6a3 3 0 016 0v2"></path></svg>
+				</button>
+			</div>
+		</div>
+	
+</div><!-- /#fd-page -->
+
+<script>
+( function () {
+	var page = document.getElementById( 'fd-page' );
+	if ( ! page ) { return; }
+
+	/* ---- Galerie : dots + flèches ---- */
+	var hero = page.querySelector( '[data-fd-hero]' );
+	if ( hero ) {
+		var dots = page.querySelectorAll( '[data-fd-dot]' );
+		function setDot( i ) {
+			dots.forEach( function ( d, k ) {
+				var on = k === i;
+				d.style.width = on ? '20px' : '7px';
+				d.style.background = on ? '#0b4d3c' : 'rgba(255,255,255,0.85)';
+			} );
+		}
+		hero.addEventListener( 'scroll', function () {
+			if ( ! hero.clientWidth ) { return; }
+			setDot( Math.round( hero.scrollLeft / hero.clientWidth ) );
+		}, { passive: true } );
+		dots.forEach( function ( d ) {
+			d.addEventListener( 'click', function () {
+				var i = parseInt( d.getAttribute( 'data-fd-dot' ), 10 );
+				hero.scrollTo( { left: i * hero.clientWidth, behavior: 'smooth' } );
+			} );
+		} );
+		var prev = page.querySelector( '[data-fd-prev]' );
+		var next = page.querySelector( '[data-fd-next]' );
+		if ( prev ) { prev.addEventListener( 'click', function () { hero.scrollBy( { left: -hero.clientWidth, behavior: 'smooth' } ); } ); }
+		if ( next ) { next.addEventListener( 'click', function () { hero.scrollBy( { left: hero.clientWidth, behavior: 'smooth' } ); } ); }
+	}
+
+	/* ---- Onglets ---- */
+	page.querySelectorAll( '[data-fd-tab]' ).forEach( function ( tab ) {
+		tab.addEventListener( 'click', function () {
+			var key = tab.getAttribute( 'data-fd-tab' );
+			page.querySelectorAll( '[data-fd-tab]' ).forEach( function ( t ) {
+				var on = t === tab;
+				t.style.color = on ? '#0b4d3c' : '#9aa09a';
+				t.style.borderBottom = '2px solid ' + ( on ? '#0b4d3c' : 'transparent' );
+			} );
+			page.querySelectorAll( '[data-fd-pane]' ).forEach( function ( p ) {
+				p.classList.toggle( 'is-active', p.getAttribute( 'data-fd-pane' ) === key );
+			} );
+		} );
+	} );
+
+	/* ---- Sélection format : surbrillance carte + maj barre sticky ---- */
+	var form = page.querySelector( '.variations_form' );
+	function highlight( slug ) {
+		page.querySelectorAll( '[data-fd-card]' ).forEach( function ( card ) {
+			var on = card.getAttribute( 'data-fd-card' ) === slug;
+			card.style.border = on ? '2px solid #c2924f' : '1px solid #e7e6e2';
+			card.style.boxShadow = on ? '0 5px 14px rgba(194,146,79,0.22)' : '0 1px 3px rgba(0,0,0,0.05)';
+			var top = card.querySelector( '[data-fd-card-top]' );
+			if ( top ) { top.style.background = on ? '#cfe0d2' : '#e3ece5'; }
+		} );
+	}
+	function fmtEur( n ) {
+		return n.toLocaleString( 'fr-FR', { minimumFractionDigits: 2, maximumFractionDigits: 2 } ) + ' €';
+	}
+	if ( form ) {
+		// L'événement est émis par SingleProduct.js du thème.
+		form.addEventListener( 'variation_selected', function ( e ) {
+			var v = e.detail && e.detail.variation;
+			if ( ! v ) { return; }
+			var slug = v.attributes && v.attributes.attribute_pa_quantite;
+			if ( slug ) { highlight( slug ); }
+			var card = slug ? page.querySelector( '[data-fd-card="' + slug + '"]' ) : null;
+			var sg = page.querySelector( '[data-fd-sticky-grams]' );
+			var sp = page.querySelector( '[data-fd-sticky-perg]' );
+			var spr = page.querySelector( '[data-fd-sticky-price]' );
+			if ( card ) {
+				var label = card.querySelector( '[data-fd-card-top] div' );
+				if ( sg && label ) { sg.textContent = label.textContent.replace( /grammes?/i, 'g' ); }
+			}
+			var price = parseFloat( v.display_price );
+			var grams = card ? parseFloat( ( card.getAttribute( 'data-fd-card' ).match( /[\d.]+/ ) || [ '1' ] )[ 0 ] ) : 0;
+			if ( spr && ! isNaN( price ) ) { spr.textContent = fmtEur( price ); }
+			if ( sp && ! isNaN( price ) && grams > 0 ) { sp.textContent = fmtEur( price / grams ) + '/g'; }
+		} );
+		// Filet de sécurité : surbrillance au clic radio.
+		form.querySelectorAll( '.variation-radio' ).forEach( function ( r ) {
+			r.addEventListener( 'change', function () { if ( r.checked ) { highlight( r.value ); } } );
+		} );
+	}
+
+	/* ---- Barre sticky : révélée quand le bouton d'achat sort de l'écran ---- */
+	var sticky = page.querySelector( '[data-fd-sticky]' );
+	var sentinel = page.querySelector( '[data-fd-buy-sentinel]' );
+	if ( sticky && sentinel && 'IntersectionObserver' in window ) {
+		new IntersectionObserver( function ( entries ) {
+			entries.forEach( function ( en ) {
+				sticky.style.transform = en.isIntersecting ? 'translateY(150%)' : 'translateY(0)';
+			} );
+		}, { rootMargin: '0px 0px -100% 0px' } ).observe( sentinel );
+	}
+	var stickyBuy = page.querySelector( '[data-fd-sticky-buy]' );
+	if ( stickyBuy && form ) {
+		stickyBuy.addEventListener( 'click', function () {
+			var btn = form.querySelector( '.single_add_to_cart_button' );
+			if ( btn ) { btn.click(); }
+		} );
+	}
+
+	/* ---- Produits similaires : défilement auto (mobile) ---- */
+	var sim = page.querySelector( '[data-fd-sim]' );
+	if ( sim && window.matchMedia( '(max-width: 991px)' ).matches ) {
+		var idx = 0;
+		setInterval( function () {
+			var card = sim.firstElementChild;
+			if ( ! card ) { return; }
+			var step = card.getBoundingClientRect().width + 12;
+			var max = sim.children.length - 2;
+			if ( max < 1 ) { return; }
+			idx = ( idx + 1 ) % ( max + 1 );
+			sim.scrollTo( { left: Math.round( idx * step ), behavior: 'smooth' } );
+		}, 2600 );
+	}
+} )();
+</script>
+
+</body></html>

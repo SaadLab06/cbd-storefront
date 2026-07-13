@@ -1,0 +1,190 @@
+/* ==========================================================================
+   CBDOO - Mode Sombre (PC uniquement)
+   Surcharge la palette Tailwind nommee du theme (primary/grey/secondary) sous
+   html[data-theme="dark"]. TOUT est enferme dans @media (min-width:1024px) :
+   garantie structurelle « sur PC seulement », le mobile n'est jamais touche.
+   Specificite : html[data-theme="dark"] .bg-white (0,2,1) > .bg-white (0,1,0).
+   ========================================================================== */
+
+/* -- Bouton bascule (neutre ; le JS ne le monte que sur desktop) ----------- */
+.cbdoo-dm-toggle {
+	display: inline-flex; align-items: center; justify-content: center;
+	width: 40px; height: 40px; margin-right: 10px; padding: 0;
+	border: none; border-radius: 9999px; background: transparent;
+	color: #0f6157; cursor: pointer; flex: 0 0 auto;
+	transition: background-color .15s ease, color .15s ease;
+}
+.cbdoo-dm-toggle:hover { background: rgba(15, 97, 87, .12); }
+.cbdoo-dm-toggle:focus-visible { outline: 2px solid #0f6157; outline-offset: 2px; }
+
+@media (min-width: 1024px) {
+
+	html[data-theme="dark"] {
+		--dm-bg:        #14181a; /* fond de page          */
+		--dm-surface:   #1e2427; /* cartes, entete, blanc */
+		--dm-surface-2: #252c2f; /* zones gris clair      */
+		--dm-border:    #333b3e;
+		--dm-text:      #e7e9e7;
+		--dm-muted:     #a6adaa;
+		--dm-green:     #3fb39c; /* teal lisible (ex #0f6157) */
+		--dm-green-bg:  #21362d; /* ex vert clair #cee0b9     */
+		color-scheme: dark;
+	}
+
+	/* --- Base ------------------------------------------------------------- */
+	html[data-theme="dark"] body {
+		background-color: var(--dm-bg) !important;
+		color: var(--dm-text);
+	}
+	html[data-theme="dark"] .cbdoo-dm-toggle { color: var(--dm-text); }
+	html[data-theme="dark"] .cbdoo-dm-toggle:hover { background: rgba(255, 255, 255, .10); }
+
+	/* --- Fonds clairs -> surfaces sombres -------------------------------- */
+	html[data-theme="dark"] .bg-white,
+	html[data-theme="dark"] .bg-grey-0,
+	html[data-theme="dark"] header.bg-white,
+	html[data-theme="dark"] #banner-desktop { background-color: var(--dm-surface) !important; }
+
+	html[data-theme="dark"] .bg-grey,
+	html[data-theme="dark"] .bg-grey-50,
+	html[data-theme="dark"] .bg-grey-100,
+	html[data-theme="dark"] .bg-grey-200 { background-color: var(--dm-surface-2) !important; }
+
+	html[data-theme="dark"] .bg-primary-100,
+	html[data-theme="dark"] .bg-primary-light,
+	html[data-theme="dark"] .bg-primary-x-light,
+	html[data-theme="dark"] .bg-bg-light { background-color: var(--dm-green-bg) !important; }
+
+	/* --- Textes fonces -> clairs ----------------------------------------- */
+	html[data-theme="dark"] .text-black,
+	html[data-theme="dark"] .text-grey-900,
+	html[data-theme="dark"] .text-grey-800,
+	html[data-theme="dark"] .text-grey-700 { color: var(--dm-text) !important; }
+
+	html[data-theme="dark"] .text-grey,
+	html[data-theme="dark"] .text-grey-600,
+	html[data-theme="dark"] .text-grey-500 { color: var(--dm-muted) !important; }
+
+	/* Teal de marque (fonce) -> teal clair lisible.
+	   text-primary-400 (#9ec272), text-primary-200 (#8ba3ab) et text-white
+	   sont deja clairs : on les laisse. */
+	html[data-theme="dark"] .text-primary,
+	html[data-theme="dark"] .text-primary-600,
+	html[data-theme="dark"] .text-primary-700,
+	html[data-theme="dark"] .text-primary-800,
+	html[data-theme="dark"] .text-primary-900,
+	html[data-theme="dark"] .text-text-dark { color: var(--dm-green) !important; }
+
+	/* --- Bordures & filets ----------------------------------------------- */
+	html[data-theme="dark"] [class*="border-grey"],
+	html[data-theme="dark"] .border-primary,
+	html[data-theme="dark"] .border-primary-400 { border-color: var(--dm-border) !important; }
+
+	/* --- Champs de formulaire -------------------------------------------- */
+	html[data-theme="dark"] input:not([type="checkbox"]):not([type="radio"]):not([type="submit"]),
+	html[data-theme="dark"] select,
+	html[data-theme="dark"] textarea {
+		background-color: var(--dm-surface-2) !important;
+		color: var(--dm-text) !important;
+		border-color: var(--dm-border) !important;
+	}
+	html[data-theme="dark"] ::placeholder { color: var(--dm-muted) !important; opacity: 1; }
+
+	/* --- WooCommerce (boutique / panier / commande / compte) ------------- */
+	html[data-theme="dark"] .woocommerce-info,
+	html[data-theme="dark"] .woocommerce-message,
+	html[data-theme="dark"] .woocommerce-error,
+	html[data-theme="dark"] .cart_totals,
+	html[data-theme="dark"] table.shop_table,
+	html[data-theme="dark"] table.shop_table th,
+	html[data-theme="dark"] table.shop_table td,
+	html[data-theme="dark"] .woocommerce-checkout #order_review,
+	html[data-theme="dark"] .woocommerce-checkout #payment,
+	html[data-theme="dark"] .woocommerce-checkout #payment ul.payment_methods,
+	html[data-theme="dark"] .woocommerce-MyAccount-navigation ul,
+	html[data-theme="dark"] .woocommerce-MyAccount-content {
+		background-color: var(--dm-surface) !important;
+		color: var(--dm-text) !important;
+		border-color: var(--dm-border) !important;
+	}
+	html[data-theme="dark"] .woocommerce-checkout #payment ul.payment_methods li { border-color: var(--dm-border) !important; }
+	/* La fleche/pointe du bloc paiement Woo est en #fff par defaut */
+	html[data-theme="dark"] .woocommerce-checkout #payment div.payment_box::before { border-bottom-color: var(--dm-surface) !important; }
+	html[data-theme="dark"] .woocommerce-checkout #payment div.payment_box { background-color: var(--dm-surface-2) !important; color: var(--dm-text) !important; }
+
+	/* --- Fiche produit (plugin cbdoo-fiche-detail : styles inline) --------
+	   Page stylee en style="..." inline (specificite max) : on cible via
+	   selecteurs d'attribut. Variantes rgb() car le JS reecrit certaines
+	   couleurs au clic (le navigateur serialise #0b4d3c en rgb(11,77,60)). */
+	html[data-theme="dark"] #fd-page { background: var(--dm-bg) !important; color: var(--dm-text); }
+	html[data-theme="dark"] #fd-page [style*="background:#fff"]    { background: var(--dm-surface) !important; }
+	html[data-theme="dark"] #fd-page [style*="background:#fbfbf9"],
+	html[data-theme="dark"] #fd-page [style*="background:#f4f6f2"] { background: var(--dm-surface-2) !important; }
+	html[data-theme="dark"] #fd-page [style*="background:#f3f4f1"] { background: #2a3134 !important; }
+	html[data-theme="dark"] #fd-page .fd-stats                     { background: var(--dm-surface-2) !important; }
+	html[data-theme="dark"] #fd-page [style*="background:#e3ece5"],
+	html[data-theme="dark"] #fd-page [style*="rgb(227, 236, 229)"] { background: #243029 !important; }
+	html[data-theme="dark"] #fd-page [style*="background:#cfe0d2"],
+	html[data-theme="dark"] #fd-page [style*="rgb(207, 224, 210)"] { background: #2f4438 !important; }
+
+	html[data-theme="dark"] #fd-page [style*="color:#2b2b2b"],
+	html[data-theme="dark"] #fd-page [style*="color:#1f2421"],
+	html[data-theme="dark"] #fd-page [style*="color:#444"]         { color: var(--dm-text) !important; }
+	html[data-theme="dark"] #fd-page [style*="color:#6b726d"],
+	html[data-theme="dark"] #fd-page [style*="color:#9aa09a"],
+	html[data-theme="dark"] #fd-page [style*="color:#5e6b60"],
+	html[data-theme="dark"] #fd-page [style*="color:#8a8f8a"],
+	html[data-theme="dark"] #fd-page [style*="color:#c0c4bf"],
+	html[data-theme="dark"] #fd-page [style*="rgb(154, 160, 154)"] { color: var(--dm-muted) !important; }
+
+	html[data-theme="dark"] #fd-page [style*="color:#0b4d3c"],
+	html[data-theme="dark"] #fd-page [style*="rgb(11, 77, 60)"]    { color: #57c99f !important; }
+	html[data-theme="dark"] #fd-page [stroke="#0b4d3c"]            { stroke: #57c99f !important; }
+
+	html[data-theme="dark"] #fd-page [style*="1px solid #ecebe5"],
+	html[data-theme="dark"] #fd-page [style*="1px solid #e7e6e2"],
+	html[data-theme="dark"] #fd-page [style*="1px solid #e2e1db"],
+	html[data-theme="dark"] #fd-page [style*="1px solid #f2f1ec"],
+	html[data-theme="dark"] #fd-page [style*="1px solid #f0efe9"],
+	html[data-theme="dark"] #fd-page [style*="rgb(231, 230, 226)"] { border-color: var(--dm-border) !important; }
+	html[data-theme="dark"] #fd-page .fd-stats,
+	html[data-theme="dark"] #fd-page .fd-breadcrumb { border-color: var(--dm-border) !important; }
+	html[data-theme="dark"] #fd-page .fd-stat { border-right-color: var(--dm-border) !important; }
+
+	/* --- Ombres portees adoucies sur fond sombre ------------------------- */
+	html[data-theme="dark"] #fd-page [style*="box-shadow"] { box-shadow: 0 4px 14px rgba(0, 0, 0, .45) !important; }
+
+	/* --- Fiche : valeurs de stats (couleurs issues du <style>, pas inline) */
+	html[data-theme="dark"] #fd-page .fd-stat em,
+	html[data-theme="dark"] #fd-page .fd-stat-num em { color: var(--dm-text) !important; }
+	html[data-theme="dark"] #fd-page .fd-stat small { color: var(--dm-muted) !important; }
+
+	/* --- Bandeau caracteristiques du theme (vert clair #cee0b9) ----------- */
+	html[data-theme="dark"] .bandeau-produit { background-color: var(--dm-green-bg) !important; }
+	html[data-theme="dark"] .bandeau-produit,
+	html[data-theme="dark"] .bandeau-produit * { color: var(--dm-text) !important; }
+
+	/* --- Widget avis « Societe des Avis Garantis » (.grc-*) : panneaux
+	   blancs -> sombres, texte fonce -> clair. Les barres de note (fond jaune)
+	   ne sont pas touchees (on ne modifie que leur texte, invisible). -------- */
+	html[data-theme="dark"] [class*="grc-widget"],
+	html[data-theme="dark"] [class*="grc-review"],
+	html[data-theme="dark"] [class*="grc-card"] {
+		background-color: var(--dm-surface) !important;
+		border-color: var(--dm-border) !important;
+	}
+	html[data-theme="dark"] [class*="grc-"] p,
+	html[data-theme="dark"] [class*="grc-"] a,
+	html[data-theme="dark"] [class*="grc-"] li,
+	html[data-theme="dark"] [class*="grc-"] span,
+	html[data-theme="dark"] [class*="grc-"] div,
+	html[data-theme="dark"] [class*="grc-"] h1,
+	html[data-theme="dark"] [class*="grc-"] h2,
+	html[data-theme="dark"] [class*="grc-"] h3,
+	html[data-theme="dark"] [class*="grc-"] h4,
+	html[data-theme="dark"] [class*="grc-"] strong { color: var(--dm-text) !important; }
+
+	/* --- Images : jamais inversees (logo, photos produits) --------------- */
+	html[data-theme="dark"] img,
+	html[data-theme="dark"] video { filter: none !important; }
+}

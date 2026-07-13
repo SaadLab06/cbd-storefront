@@ -1,0 +1,391 @@
+- generic [active] [ref=f2e1]:
+  - paragraph [ref=f2e4]:
+    - strong [ref=f2e5]: 🔥🔥🔥 -20% avec le code SUMMER20 🔥🔥🔥
+    - text: (sauf accessoires)
+  - generic [ref=f2e8]:
+    - link "Icone recherche" [ref=f2e9] [cursor=pointer]
+    - textbox "Chercher" [ref=f2e10]
+    - link "Icone fermer" [ref=f2e11] [cursor=pointer]
+  - banner [ref=f2e12]:
+    - generic [ref=f2e14]:
+      - link "CBDOO - Boutique CBD en ligne" [ref=f2e16] [cursor=pointer]:
+        - /url: http://localhost:8080/
+        - img "CBDOO - Boutique CBD en ligne" [ref=f2e17]
+      - navigation [ref=f2e19]:
+        - list [ref=f2e20]:
+          - listitem [ref=f2e21]:
+            - link "BOUTIQUE CBD" [ref=f2e22] [cursor=pointer]:
+              - /url: http://localhost:8080/
+          - listitem [ref=f2e23]:
+            - link "Fleurs de CBD" [ref=f2e24] [cursor=pointer]:
+              - /url: http://localhost:8080/produits-CBD/fleurs-de-cbd/
+          - listitem [ref=f2e25]:
+            - link "RÉSINES CBD" [ref=f2e26] [cursor=pointer]:
+              - /url: http://localhost:8080/produits-CBD/resines-cbd/
+          - listitem [ref=f2e27]:
+            - link "CBD HYDROPONIQUE" [ref=f2e28] [cursor=pointer]:
+              - /url: http://localhost:8080/produits-CBD/cbd-hydroponique/
+          - listitem [ref=f2e29]:
+            - link "TRIM CBD" [ref=f2e30] [cursor=pointer]:
+              - /url: http://localhost:8080/produits-CBD/trim-cbd/
+          - listitem [ref=f2e31]:
+            - link "HUILES CBD" [ref=f2e32] [cursor=pointer]:
+              - /url: http://localhost:8080/produits-CBD/huiles-de-cbd/
+          - listitem [ref=f2e33]:
+            - link "DÉRIVÉS CBD" [ref=f2e34] [cursor=pointer]:
+              - /url: http://localhost:8080/produits-CBD/derives-cbd/
+            - list:
+              - listitem:
+                - link "10-OH-HHC":
+                  - /url: http://localhost:8080/produits-CBD/derives-cbd/10-oh-hhc/
+              - listitem:
+                - link "CBDP":
+                  - /url: http://localhost:8080/produits-CBD/derives-cbd/cbdp/
+              - listitem:
+                - link "THM":
+                  - /url: http://localhost:8080/produits-CBD/derives-cbd/thm/
+              - listitem:
+                - link "THCN":
+                  - /url: http://localhost:8080/produits-CBD/derives-cbd/thcn/
+              - listitem:
+                - link "MCPN":
+                  - /url: http://localhost:8080/produits-CBD/derives-cbd/mcpn/
+              - listitem:
+                - link "THV":
+                  - /url: http://localhost:8080/produits-CBD/derives-cbd/thv/
+          - listitem [ref=f2e35]:
+            - link "CONCENTRÉS CBD" [ref=f2e36] [cursor=pointer]:
+              - /url: http://localhost:8080/produits-CBD/concentres-cbd/
+          - listitem [ref=f2e37]:
+            - link "BOX CBD" [ref=f2e38] [cursor=pointer]:
+              - /url: http://localhost:8080/produits-CBD/box-decouverte/
+          - listitem [ref=f2e39]:
+            - link "DÉSTOCKAGE CBD" [ref=f2e40] [cursor=pointer]:
+              - /url: http://localhost:8080/produits-CBD/cbd-destockage/
+          - listitem [ref=f2e41]:
+            - link "ACCESSOIRES" [ref=f2e42] [cursor=pointer]:
+              - /url: http://localhost:8080/produits-CBD/accessoires/
+          - listitem [ref=f2e43]:
+            - link "BIEN-ÊTRE CBD" [ref=f2e44] [cursor=pointer]:
+              - /url: http://localhost:8080/produits-CBD/bien-etre-cbd/
+            - list:
+              - listitem:
+                - link "COSMÉTIQUES CBD":
+                  - /url: http://localhost:8080/produits-CBD/bien-etre-cbd/cosmetiques-cbd/
+              - listitem:
+                - link "GÉLULES CBD":
+                  - /url: http://localhost:8080/produits-CBD/bien-etre-cbd/gelules-cbd/
+              - listitem:
+                - link "NUTRITION CBD":
+                  - /url: http://localhost:8080/produits-CBD/bien-etre-cbd/nutrition-cbd/
+          - listitem [ref=f2e45]:
+            - link "Blog" [ref=f2e46] [cursor=pointer]:
+              - /url: http://localhost:8080/blog-actualite-cbd/
+      - list [ref=f2e48]:
+        - listitem [ref=f2e49]:
+          - link [ref=f2e50] [cursor=pointer]
+        - listitem [ref=f2e53]:
+          - link [ref=f2e54] [cursor=pointer]
+          - list:
+            - listitem:
+              - link "Se connecter":
+                - /url: http://localhost:8080/mon-compte/
+        - listitem [ref=f2e58]:
+          - generic [ref=f2e59]: "0"
+          - link [ref=f2e60] [cursor=pointer]
+          - list:
+            - listitem:
+              - generic:
+                - generic:
+                  - generic: 0 article
+                  - link "voir panier":
+                    - /url: http://localhost:8080/cart/
+                - paragraph: Votre panier est vide.
+  - generic [ref=f2e67]:
+    - generic [ref=f2e68]:
+      - link "Accueil 🌿" [ref=f2e69] [cursor=pointer]:
+        - /url: http://localhost:8080
+      - text: ">"
+      - link "ACHAT FLEURS DE CBD" [ref=f2e70] [cursor=pointer]:
+        - /url: http://localhost:8080/produits-CBD/fleurs-de-cbd/
+      - text: "> G13 HAZE"
+    - generic [ref=f2e71]:
+      - generic [ref=f2e73]:
+        - generic [ref=f2e76]: 🔥 NOUVEAU LOT -40% 🔥
+        - img "G13 HAZE FLEUR DE CBD" [ref=f2e80]
+      - generic [ref=f2e81]:
+        - generic [ref=f2e82]:
+          - heading "G13 HAZE" [level=1] [ref=f2e83]
+          - link "Avis Vérifiés 52 avis" [ref=f2e84] [cursor=pointer]:
+            - /url: "#fd-reviews"
+            - img "Avis Vérifiés" [ref=f2e85]
+            - generic [ref=f2e86]:
+              - img [ref=f2e88]
+              - img [ref=f2e96]
+            - generic [ref=f2e103]: 52 avis
+          - generic [ref=f2e104]:
+            - paragraph [ref=f2e105]:
+              - text: Notre
+              - strong [ref=f2e106]: G13 Haze
+              - text: présente de belles buds polleneuse vertes claires, craquantes ! Laissez-vous séduire par son odeur fruitée, aux douces notes boisées, qui vous offre une expérience relaxante et apaisante, ainsi qu’une sensation de calme et de bien-être. C’est une variété exceptionnelleet un véritable coup de coeur de l’equipe !
+            - generic [ref=f2e108]:
+              - generic [ref=f2e109]: 100% légal
+              - generic [ref=f2e110]: Manucure manuelle
+              - generic [ref=f2e111]: Aucun ajout chimique
+              - generic [ref=f2e112]:
+                - text: 100%
+                - text: naturel
+              - generic [ref=f2e113]: INDOOR Culture
+              - generic [ref=f2e114]: Taux THC
+              - generic [ref=f2e115]: SATIVA
+        - generic [ref=f2e117]:
+          - img [ref=f2e119]
+          - generic [ref=f2e122]: THC
+          - emphasis [ref=f2e123]: < 0,3%
+        - generic [ref=f2e124]:
+          - generic [ref=f2e125]:
+            - generic [ref=f2e126]: Choisissez votre format
+            - generic [ref=f2e129]:
+              - generic [ref=f2e130] [cursor=pointer]:
+                - radio "-40% 1G 4,51 €/g 7,51 € 4,51 €" [checked]
+                - generic [ref=f2e131]: "-40%"
+                - generic [ref=f2e132]:
+                  - generic [ref=f2e133]: 1G
+                  - generic [ref=f2e134]: 4,51 €/g
+                - generic [ref=f2e135]:
+                  - generic [ref=f2e136]: 7,51 €
+                  - generic [ref=f2e137]: 4,51 €
+              - generic [ref=f2e138] [cursor=pointer]:
+                - radio "-40% 4G 4,18 €/g 27,88 € 16,73 €"
+                - generic [ref=f2e139]: "-40%"
+                - generic [ref=f2e140]:
+                  - generic [ref=f2e141]: 4G
+                  - generic [ref=f2e142]: 4,18 €/g
+                - generic [ref=f2e143]:
+                  - generic [ref=f2e144]: 27,88 €
+                  - generic [ref=f2e145]: 16,73 €
+              - generic [ref=f2e146] [cursor=pointer]:
+                - radio "-40% 10G 3,68 €/g 61,36 € 36,82 €"
+                - generic [ref=f2e147]: "-40%"
+                - generic [ref=f2e148]:
+                  - generic [ref=f2e149]: 10G
+                  - generic [ref=f2e150]: 3,68 €/g
+                - generic [ref=f2e151]:
+                  - generic [ref=f2e152]: 61,36 €
+                  - generic [ref=f2e153]: 36,82 €
+              - generic [ref=f2e154] [cursor=pointer]:
+                - radio "-40% 20G 3,03 €/g 101,14 € 60,68 €"
+                - generic [ref=f2e155]: "-40%"
+                - generic [ref=f2e156]:
+                  - generic [ref=f2e157]: 20G
+                  - generic [ref=f2e158]: 3,03 €/g
+                - generic [ref=f2e159]:
+                  - generic [ref=f2e160]: 101,14 €
+                  - generic [ref=f2e161]: 60,68 €
+              - generic [ref=f2e162] [cursor=pointer]:
+                - radio "-40% 50G 2,67 €/g 222,60 € 133,56 €"
+                - generic [ref=f2e163]: "-40%"
+                - generic [ref=f2e164]:
+                  - generic [ref=f2e165]: 50G
+                  - generic [ref=f2e166]: 2,67 €/g
+                - generic [ref=f2e167]:
+                  - generic [ref=f2e168]: 222,60 €
+                  - generic [ref=f2e169]: 133,56 €
+              - generic [ref=f2e170] [cursor=pointer]:
+                - radio "-40% 100G 2,43 €/g 405,60 € 243,36 €"
+                - generic [ref=f2e171]: "-40%"
+                - generic [ref=f2e172]:
+                  - generic [ref=f2e173]: 100G
+                  - generic [ref=f2e174]: 2,43 €/g
+                - generic [ref=f2e175]:
+                  - generic [ref=f2e176]: 405,60 €
+                  - generic [ref=f2e177]: 243,36 €
+          - button "Ajouter au panier" [ref=f2e179] [cursor=pointer]:
+            - img [ref=f2e180]
+            - text: Ajouter au panier
+          - generic [ref=f2e186]:
+            - generic [ref=f2e187]:
+              - generic [ref=f2e188]: ⏳
+              - strong [ref=f2e190]: Livraison GRATUITE dès 50,00 €
+            - generic [ref=f2e191]:
+              - generic [ref=f2e192]: ⚡
+              - generic [ref=f2e193]:
+                - text: Commandez maintenant pour une livraison à partir du
+                - strong [ref=f2e194]: jeudi 9 juillet
+                - text: .
+        - generic [ref=f2e196]:
+          - generic [ref=f2e197]:
+            - img [ref=f2e198]
+            - generic [ref=f2e201]: Paiement sécurisé
+          - generic [ref=f2e202]:
+            - img [ref=f2e203]
+            - generic [ref=f2e207]: Cadeau dans chaque colis
+        - generic [ref=f2e208]:
+          - generic [ref=f2e209]:
+            - img [ref=f2e210]
+            - generic [ref=f2e212]:
+              - generic [ref=f2e213]: Échantillons offerts
+              - generic [ref=f2e214]: Dans chaque commande
+          - generic [ref=f2e215]:
+            - img [ref=f2e216]
+            - generic [ref=f2e221]:
+              - generic [ref=f2e222]: Livraison en 1 à 2 jours ouvrés
+              - generic [ref=f2e223]: Expédiée le jour même si commande avant 14h00
+            - generic [ref=f2e224]:
+              - img "Chronopost" [ref=f2e226]
+              - img "Colissimo" [ref=f2e228]
+              - img "GLS" [ref=f2e230]
+    - generic [ref=f2e231]:
+      - generic [ref=f2e232]:
+        - generic [ref=f2e233]:
+          - generic [ref=f2e234] [cursor=pointer]: Caractéristiques
+          - generic [ref=f2e235] [cursor=pointer]: Description
+          - generic [ref=f2e236] [cursor=pointer]: Légalité
+        - generic [ref=f2e239]:
+          - generic [ref=f2e240]:
+            - generic [ref=f2e241]: 🚫
+            - text: THC
+          - generic [ref=f2e242]: < 0,3%
+      - generic [ref=f2e244]: Avis clients
+      - generic [ref=f2e245]:
+        - generic [ref=f2e246]: Produits similaires
+        - generic [ref=f2e247]:
+          - link "STRAWBERRY FLEUR DE CBD STRAWBERRY à partir de 2,56 €/g (23)" [ref=f2e248] [cursor=pointer]:
+            - /url: http://localhost:8080/produit/strawberry/
+            - img "STRAWBERRY FLEUR DE CBD" [ref=f2e250]
+            - generic [ref=f2e251]: STRAWBERRY
+            - generic [ref=f2e252]: à partir de 2,56 €/g
+            - generic [ref=f2e253]:
+              - generic [ref=f2e254]:
+                - img [ref=f2e255]
+                - img [ref=f2e257]
+                - img [ref=f2e259]
+                - img [ref=f2e261]
+                - img [ref=f2e263]
+              - generic [ref=f2e265]: (23)
+          - link "moonstone fleurs cbd MOONSTONE à partir de 3,93 €/g (4)" [ref=f2e266] [cursor=pointer]:
+            - /url: http://localhost:8080/produit/moonstone/
+            - img "moonstone fleurs cbd" [ref=f2e268]
+            - generic [ref=f2e269]: MOONSTONE
+            - generic [ref=f2e270]: à partir de 3,93 €/g
+            - generic [ref=f2e271]:
+              - generic [ref=f2e272]:
+                - img [ref=f2e273]
+                - img [ref=f2e275]
+                - img [ref=f2e277]
+                - img [ref=f2e279]
+                - img [ref=f2e281]
+              - generic [ref=f2e283]: (4)
+          - link "PEACH SHERBET PEACH SHERBET à partir de 3,01 €/g (3)" [ref=f2e284] [cursor=pointer]:
+            - /url: http://localhost:8080/produit/peach-sherbet/
+            - img "PEACH SHERBET" [ref=f2e286]
+            - generic [ref=f2e287]: PEACH SHERBET
+            - generic [ref=f2e288]: à partir de 3,01 €/g
+            - generic [ref=f2e289]:
+              - generic [ref=f2e290]:
+                - img [ref=f2e291]
+                - img [ref=f2e293]
+                - img [ref=f2e295]
+                - img [ref=f2e297]
+                - img [ref=f2e299]
+              - generic [ref=f2e301]: (3)
+          - link "WHITE WIDOW CBD WHITE WIDOW V3 à partir de 1,77 €/g (47)" [ref=f2e302] [cursor=pointer]:
+            - /url: http://localhost:8080/produit/white-widow-3/
+            - img "WHITE WIDOW CBD" [ref=f2e304]
+            - generic [ref=f2e305]: WHITE WIDOW V3
+            - generic [ref=f2e306]: à partir de 1,77 €/g
+            - generic [ref=f2e307]:
+              - generic [ref=f2e308]:
+                - img [ref=f2e309]
+                - img [ref=f2e311]
+                - img [ref=f2e313]
+                - img [ref=f2e315]
+                - img [ref=f2e317]
+              - generic [ref=f2e319]: (47)
+    - generic [ref=f2e321]:
+      - generic [ref=f2e322]:
+        - img "G13 HAZE FLEUR DE CBD" [ref=f2e323]
+        - generic [ref=f2e324]:
+          - generic [ref=f2e325]: G13 HAZE
+          - generic [ref=f2e326]:
+            - generic [ref=f2e327]:
+              - img [ref=f2e329]
+              - img [ref=f2e337]
+            - generic [ref=f2e344]: 52 avis
+      - generic [ref=f2e345]:
+        - combobox "Choisir le format" [ref=f2e346] [cursor=pointer]:
+          - option "1G" [selected]
+          - option "4G"
+          - option "10G"
+          - option "20G"
+          - option "50G"
+          - option "100G"
+        - generic [ref=f2e347]: 4,51 €/g
+      - generic [ref=f2e348]: 4,51 €
+      - button "Ajouter au panier" [ref=f2e349] [cursor=pointer]:
+        - text: Ajouter
+        - generic [ref=f2e350]: au panier
+        - img [ref=f2e351]
+  - contentinfo [ref=f2e357]:
+    - generic [ref=f2e358]:
+      - generic [ref=f2e359]:
+        - heading "CONTACT" [level=5] [ref=f2e360]
+        - list [ref=f2e361]:
+          - listitem [ref=f2e362]:
+            - link "06 70 73 89 02" [ref=f2e363] [cursor=pointer]:
+              - /url: tel:0670738902
+              - img [ref=f2e364]
+              - text: 06 70 73 89 02
+          - listitem [ref=f2e366]:
+            - link "cbdoo@cbdoo.shop" [ref=f2e367] [cursor=pointer]:
+              - /url: http://localhost:8080/produit/g13-haze/
+              - img [ref=f2e368]
+              - text: cbdoo@cbdoo.shop
+      - generic [ref=f2e370]:
+        - heading "CBDOO" [level=5] [ref=f2e371]
+        - list [ref=f2e372]:
+          - listitem [ref=f2e373]:
+            - generic [ref=f2e374] [cursor=pointer]: Qui sommes-nous
+          - listitem [ref=f2e375]:
+            - generic [ref=f2e376] [cursor=pointer]: Livraison
+          - listitem [ref=f2e377]:
+            - generic [ref=f2e378] [cursor=pointer]: Nos avis
+          - listitem [ref=f2e379]:
+            - generic [ref=f2e380] [cursor=pointer]: Parrainage
+          - listitem [ref=f2e381]:
+            - generic [ref=f2e382] [cursor=pointer]: FAQ
+      - generic [ref=f2e383]:
+        - heading "INFORMATIONS LÉGALES" [level=5] [ref=f2e384]
+        - list [ref=f2e385]:
+          - listitem [ref=f2e386]:
+            - generic [ref=f2e387] [cursor=pointer]: Conditions Générales de Vente
+          - listitem [ref=f2e388]:
+            - generic [ref=f2e389] [cursor=pointer]: Mentions légales
+          - listitem [ref=f2e390]:
+            - generic [ref=f2e391] [cursor=pointer]: Plan du site
+      - generic [ref=f2e392]:
+        - generic [ref=f2e393]:
+          - link "Facebook" [ref=f2e394] [cursor=pointer]:
+            - /url: https://www.facebook.com/localhost:8080/
+            - link "Facebook" [ref=f2e395]
+          - link "Instagram" [ref=f2e398] [cursor=pointer]:
+            - /url: https://www.instagram.com/Cbdoofr/
+            - link "Instagram" [ref=f2e399]
+        - generic [ref=f2e406]:
+          - link "Youtube" [ref=f2e407] [cursor=pointer]:
+            - /url: https://www.youtube.com/channel/UC9onUqp-f2cIIvlT0k7RyzA/videos
+            - link "Youtube" [ref=f2e408]
+          - link "X" [ref=f2e412] [cursor=pointer]:
+            - /url: https://twitter.com/cbdoo1
+            - link "X" [ref=f2e413]
+        - link "Telegram" [ref=f2e418] [cursor=pointer]:
+          - /url: https://t.me/CBDOO_FR
+          - link "Telegram" [ref=f2e419]
+      - img [ref=f2e424]
+    - paragraph [ref=f2e433]:
+      - text: Nos produits ne sont pas des médicaments.
+      - text: 🔞 Vente interdite aux moins de 18 ans
+    - paragraph [ref=f2e434]: © Copyright 2019-2026 GoElephant sp. z o.o. - Tous droits réservés
+  - generic [ref=f2e436] [cursor=pointer]:
+    - generic [ref=f2e437]: CBDOO à votre écoute
+    - img [ref=f2e438]

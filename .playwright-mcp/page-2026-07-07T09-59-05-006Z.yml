@@ -1,0 +1,343 @@
+- generic [active] [ref=f6e1]:
+  - paragraph [ref=f6e4]:
+    - strong [ref=f6e5]: 🔥🔥🔥 -20% avec le code SUMMER20 🔥🔥🔥
+    - text: (sauf accessoires)
+  - generic [ref=f6e8]:
+    - link "Icone recherche" [ref=f6e9] [cursor=pointer]
+    - textbox "Chercher" [ref=f6e10]
+    - link "Icone fermer" [ref=f6e11] [cursor=pointer]
+  - banner [ref=f6e12]:
+    - generic [ref=f6e13]:
+      - generic [ref=f6e14]:
+        - link "CBDOO - Boutique CBD en ligne" [ref=f6e16] [cursor=pointer]:
+          - /url: http://localhost:8080/
+          - img "CBDOO - Boutique CBD en ligne" [ref=f6e17]
+        - navigation [ref=f6e19]:
+          - list [ref=f6e20]:
+            - listitem [ref=f6e21]:
+              - link "BOUTIQUE CBD" [ref=f6e22] [cursor=pointer]:
+                - /url: http://localhost:8080/
+            - listitem [ref=f6e23]:
+              - link "Fleurs de CBD" [ref=f6e24] [cursor=pointer]:
+                - /url: http://localhost:8080/produits-CBD/fleurs-de-cbd/
+            - listitem [ref=f6e25]:
+              - link "RÉSINES CBD" [ref=f6e26] [cursor=pointer]:
+                - /url: http://localhost:8080/produits-CBD/resines-cbd/
+            - listitem [ref=f6e27]:
+              - link "CBD HYDROPONIQUE" [ref=f6e28] [cursor=pointer]:
+                - /url: http://localhost:8080/produits-CBD/cbd-hydroponique/
+            - listitem [ref=f6e29]:
+              - link "TRIM CBD" [ref=f6e30] [cursor=pointer]:
+                - /url: http://localhost:8080/produits-CBD/trim-cbd/
+            - listitem [ref=f6e31]:
+              - link "HUILES CBD" [ref=f6e32] [cursor=pointer]:
+                - /url: http://localhost:8080/produits-CBD/huiles-de-cbd/
+            - listitem [ref=f6e33]:
+              - link "DÉRIVÉS CBD" [ref=f6e34] [cursor=pointer]:
+                - /url: http://localhost:8080/produits-CBD/derives-cbd/
+              - list:
+                - listitem:
+                  - link "10-OH-HHC":
+                    - /url: http://localhost:8080/produits-CBD/derives-cbd/10-oh-hhc/
+                - listitem:
+                  - link "CBDP":
+                    - /url: http://localhost:8080/produits-CBD/derives-cbd/cbdp/
+                - listitem:
+                  - link "THM":
+                    - /url: http://localhost:8080/produits-CBD/derives-cbd/thm/
+                - listitem:
+                  - link "THCN":
+                    - /url: http://localhost:8080/produits-CBD/derives-cbd/thcn/
+                - listitem:
+                  - link "MCPN":
+                    - /url: http://localhost:8080/produits-CBD/derives-cbd/mcpn/
+                - listitem:
+                  - link "THV":
+                    - /url: http://localhost:8080/produits-CBD/derives-cbd/thv/
+            - listitem [ref=f6e35]:
+              - link "CONCENTRÉS CBD" [ref=f6e36] [cursor=pointer]:
+                - /url: http://localhost:8080/produits-CBD/concentres-cbd/
+            - listitem [ref=f6e37]:
+              - link "BOX CBD" [ref=f6e38] [cursor=pointer]:
+                - /url: http://localhost:8080/produits-CBD/box-decouverte/
+            - listitem [ref=f6e39]:
+              - link "DÉSTOCKAGE CBD" [ref=f6e40] [cursor=pointer]:
+                - /url: http://localhost:8080/produits-CBD/cbd-destockage/
+            - listitem [ref=f6e41]:
+              - link "ACCESSOIRES" [ref=f6e42] [cursor=pointer]:
+                - /url: http://localhost:8080/produits-CBD/accessoires/
+            - listitem [ref=f6e43]:
+              - link "BIEN-ÊTRE CBD" [ref=f6e44] [cursor=pointer]:
+                - /url: http://localhost:8080/produits-CBD/bien-etre-cbd/
+              - list:
+                - listitem:
+                  - link "COSMÉTIQUES CBD":
+                    - /url: http://localhost:8080/produits-CBD/bien-etre-cbd/cosmetiques-cbd/
+                - listitem:
+                  - link "GÉLULES CBD":
+                    - /url: http://localhost:8080/produits-CBD/bien-etre-cbd/gelules-cbd/
+                - listitem:
+                  - link "NUTRITION CBD":
+                    - /url: http://localhost:8080/produits-CBD/bien-etre-cbd/nutrition-cbd/
+            - listitem [ref=f6e45]:
+              - link "Blog" [ref=f6e46] [cursor=pointer]:
+                - /url: http://localhost:8080/blog-actualite-cbd/
+        - list [ref=f6e48]:
+          - listitem [ref=f6e49]:
+            - link [ref=f6e50] [cursor=pointer]
+          - listitem [ref=f6e53]:
+            - link [ref=f6e54] [cursor=pointer]
+            - list:
+              - listitem:
+                - link "Se connecter":
+                  - /url: http://localhost:8080/mon-compte/
+          - listitem [ref=f6e58]:
+            - generic [ref=f6e59]: "0"
+            - link [ref=f6e60] [cursor=pointer]
+            - list:
+              - listitem:
+                - generic:
+                  - generic:
+                    - generic: 0 article
+                    - link "voir panier":
+                      - /url: http://localhost:8080/cart/
+                  - paragraph: Votre panier est vide.
+      - generic [ref=f6e67]:
+        - text: Une question ?
+        - link "06 70 73 89 02" [ref=f6e68] [cursor=pointer]:
+          - /url: tel:+33670738902
+    - generic [ref=f6e69]:
+      - text: Une question ?
+      - link "06 70 73 89 02" [ref=f6e70] [cursor=pointer]:
+        - /url: tel:+33670738902
+  - generic [ref=f6e71]:
+    - generic [ref=f6e72]: 🌿 Échantillons offerts pour tester la qualité avant de commander · Réservé aux professionnels 🌿
+    - generic [ref=f6e73]:
+      - text: 👑 Le grossiste où le revendeur est roi
+      - heading "Des fleurs CBD 100 % naturelles, au prix grossiste, chez vous en 24 h" [level=1] [ref=f6e74]
+      - paragraph [ref=f6e75]: "On fournit ce qu'il manque dans votre catalogue : des fleurs sans néocannabinoïdes, analysées lot par lot, expédiées le jour même. Le produit que vous commandez est celui que vous recevez. Zéro mauvaise surprise."
+      - generic [ref=f6e76]:
+        - link "Demander la grille tarifaire" [ref=f6e77] [cursor=pointer]:
+          - /url: "#contact"
+        - link "Échantillons offerts 🎁" [ref=f6e78] [cursor=pointer]:
+          - /url: "#echantillon"
+      - generic [ref=f6e79]:
+        - generic [ref=f6e80]:
+          - generic [ref=f6e81]: 100 000+
+          - text: commandes expédiées en Europe
+        - generic [ref=f6e82]:
+          - generic [ref=f6e83]: 9,7/10
+          - text: sur ~1900 avis vérifiés
+        - generic [ref=f6e84]:
+          - generic [ref=f6e85]: "2018"
+          - text: dans le CBD, sans interruption
+        - generic [ref=f6e86]:
+          - generic [ref=f6e87]: 24 h
+          - text: livraison France métropolitaine
+    - generic [ref=f6e90]:
+      - generic [ref=f6e91]:
+        - heading "Fini les mauvaises surprises à la réception 🤝" [level=2] [ref=f6e92]
+        - paragraph [ref=f6e93]: "Après 8 ans dans le CBD, le constat est simple : la majorité des fournisseurs sont catastrophiques. Entre les délais flous, les lots qui ne correspondent pas aux photos et les analyses introuvables, difficile de ne pas s'arracher les cheveux."
+        - paragraph [ref=f6e94]: On vous propose d'être votre partenaire humain, pour les produits que vous n'arrivez pas à sourcer, ou que vous achetez trop cher.
+      - generic [ref=f6e95]:
+        - text: 9,7/10
+        - generic [ref=f6e96]: ★★★★★
+        - paragraph [ref=f6e97]: "Derrière CBDOO Pro, il y a la boutique CBDOO : plus de 100 000 commandes expédiées dans toute l'Europe depuis 2018. On applique au B2B les règles qui marchent en B2C, tout simplement."
+    - generic [ref=f6e99]:
+      - heading "Nos règles, non négociables 🤝" [level=2] [ref=f6e100]
+      - generic [ref=f6e101]:
+        - generic [ref=f6e102]:
+          - generic [ref=f6e103]: ✅
+          - heading "Le produit que vous commandez" [level=3] [ref=f6e104]
+          - paragraph [ref=f6e105]: Ce que vous voyez, c'est ce que vous recevez. Même lot, même qualité, zéro substitution.
+        - generic [ref=f6e106]:
+          - generic [ref=f6e107]: 💶
+          - heading "Remboursé si problème" [level=3] [ref=f6e108]
+          - paragraph [ref=f6e109]: Pas satisfait, ou le moindre souci sur la commande ? Vous renvoyez, on rembourse. On n'est pas là pour arnaquer.
+        - generic [ref=f6e110]:
+          - generic [ref=f6e111]: 🚚
+          - heading "Livraison 24 h France" [level=3] [ref=f6e112]
+          - paragraph [ref=f6e113]: Commande validée avant 14 h, expédiée le jour même. Chronopost, GLS ou Colissimo, métropole.
+        - generic [ref=f6e114]:
+          - generic [ref=f6e115]: 📞
+          - heading "Un vrai interlocuteur" [level=3] [ref=f6e116]
+          - paragraph [ref=f6e117]: Vous parlez à quelqu'un qui connaît les produits. Pas de blabla commercial, un avis honnête sur ce que vous achetez.
+    - generic [ref=f6e119]:
+      - heading "Fleurs naturelles, zéro néocannabinoïde 🌿" [level=2] [ref=f6e120]
+      - paragraph [ref=f6e121]: "Notre spécialité : des fleurs de chanvre 100 % naturelles, THC ≤ 0,3 %. Rien d'autre."
+      - generic [ref=f6e122]:
+        - generic [ref=f6e123]:
+          - heading "Zéro risque légal pour votre boutique" [level=3] [ref=f6e124]
+          - paragraph [ref=f6e125]: Pendant que les produits de synthèse se font retirer des rayons, vous vendez des fleurs de chanvre conformes. Vous dormez tranquille.
+        - generic [ref=f6e126]:
+          - heading "Analyses jointes à chaque lot" [level=3] [ref=f6e127]
+          - paragraph [ref=f6e128]: Certificat d'analyse d'un laboratoire indépendant dans le carton et par mail, à chaque commande.
+        - generic [ref=f6e129]:
+          - heading "Un stock plus large que le catalogue" [level=3] [ref=f6e130]
+          - paragraph [ref=f6e131]: Ce qui est affiché n'est qu'une partie de ce qu'on a. Une variété précise, un profil particulier, un budget à tenir ? Dites-nous, on a probablement ce qu'il vous faut.
+      - generic [ref=f6e132]:
+        - generic [ref=f6e133]:
+          - strong [ref=f6e134]: Tarifs dégressifs 📉
+          - paragraph [ref=f6e135]: Plus vous prenez, moins le gramme vous coûte. Panachage possible entre variétés. Grille complète envoyée sur demande. Plus d'1 kg ? On en parle directement.
+        - generic [ref=f6e136]:
+          - generic [ref=f6e137]: 100 g
+          - generic [ref=f6e138]: 250 g
+          - generic [ref=f6e139]: 500 g
+          - generic [ref=f6e140]: 1 kg
+    - generic [ref=f6e142]:
+      - generic [ref=f6e143]:
+        - heading "Échantillons offerts, testez avant de commander 🎁" [level=2] [ref=f6e144]
+        - paragraph [ref=f6e145]: On échange sur vos besoins, puis on vous envoie les échantillons adaptés à ce que vous vendez. Vous jugez la qualité par vous-même. Pas de blabla, le produit parle.
+      - list [ref=f6e146]:
+        - listitem [ref=f6e147]:
+          - generic [ref=f6e148]: "1."
+          - generic [ref=f6e149]: "Vous nous contactez et on échange sur vos besoins : ce que vous vendez, ce qui vous manque, ce que vous cherchez."
+        - listitem [ref=f6e150]:
+          - generic [ref=f6e151]: "2."
+          - generic [ref=f6e152]: On sélectionne les variétés adaptées et on vous envoie les échantillons.
+        - listitem [ref=f6e153]:
+          - generic [ref=f6e154]: "3."
+          - generic [ref=f6e155]: Vous jugez en main. Si ça vous va, on passe commande.
+    - generic [ref=f6e157]:
+      - heading "Comment on bosse ⚙️" [level=2] [ref=f6e158]
+      - paragraph [ref=f6e159]: Les règles sont claires, du devis à la réception.
+      - generic [ref=f6e160]:
+        - generic [ref=f6e161]:
+          - heading "Commande" [level=3] [ref=f6e162]
+          - paragraph [ref=f6e163]: Vous validez par mail ou WhatsApp. On vous envoie le pro forma.
+        - generic [ref=f6e164]:
+          - heading "Paiement" [level=3] [ref=f6e165]
+          - paragraph [ref=f6e166]: "Première commande : on prépare dès réception de la preuve de virement."
+        - generic [ref=f6e167]:
+          - heading "Expédition" [level=3] [ref=f6e168]
+          - paragraph [ref=f6e169]: Paiement reçu avant 14 h = expédié dans la journée. Photo du colis avant départ.
+        - generic [ref=f6e170]:
+          - heading "Livraison 24 h" [level=3] [ref=f6e171]
+          - paragraph [ref=f6e172]: Colis chez vous le lendemain. SMS du livreur, et on confirme de notre côté.
+        - generic [ref=f6e173]:
+          - heading "Réception" [level=3] [ref=f6e174]
+          - paragraph [ref=f6e175]: Exactement ce que vous avez commandé. Analyses jointes dans le carton.
+      - paragraph [ref=f6e176]: On reste joignables 7 j/7. Une question, un souci ? On répond. Pas de répondeur, pas de « je vais demander à mon chef ».
+    - generic [ref=f6e178]:
+      - heading "Ce qui nous sépare des autres 🔥" [level=2] [ref=f6e179]
+      - table [ref=f6e181]:
+        - rowgroup [ref=f6e182]:
+          - row "Le critère Fournisseur lambda CBDOO Pro" [ref=f6e183]:
+            - columnheader "Le critère" [ref=f6e184]
+            - columnheader "Fournisseur lambda" [ref=f6e185]
+            - columnheader "CBDOO Pro" [ref=f6e186]
+          - row "Conformité du produit ✗ Aléatoire ✓ Exactement ce que vous commandez" [ref=f6e187]:
+            - cell "Conformité du produit" [ref=f6e188]
+            - cell "✗ Aléatoire" [ref=f6e189]
+            - cell "✓ Exactement ce que vous commandez" [ref=f6e190]
+          - row "Analyses ✗ Absentes ✓ Jointes au carton + par mail" [ref=f6e191]:
+            - cell "Analyses" [ref=f6e192]
+            - cell "✗ Absentes" [ref=f6e193]
+            - cell "✓ Jointes au carton + par mail" [ref=f6e194]
+          - row "Délais de livraison ✗ Flous, jamais de date ferme ✓ 24 h chrono, date ferme" [ref=f6e195]:
+            - cell "Délais de livraison" [ref=f6e196]
+            - cell "✗ Flous, jamais de date ferme" [ref=f6e197]
+            - cell "✓ 24 h chrono, date ferme" [ref=f6e198]
+          - row "Interlocuteur ✗ Ne connaît pas le produit ✓ Un vrai connaisseur, dispo 7 j/7" [ref=f6e199]:
+            - cell "Interlocuteur" [ref=f6e200]
+            - cell "✗ Ne connaît pas le produit" [ref=f6e201]
+            - cell "✓ Un vrai connaisseur, dispo 7 j/7" [ref=f6e202]
+          - row "En cas de souci ✗ SAV inexistant ✓ On reprend, on rembourse" [ref=f6e203]:
+            - cell "En cas de souci" [ref=f6e204]
+            - cell "✗ SAV inexistant" [ref=f6e205]
+            - cell "✓ On reprend, on rembourse" [ref=f6e206]
+          - row "Vision ✗ Court terme ✓ Long terme" [ref=f6e207]:
+            - cell "Vision" [ref=f6e208]
+            - cell "✗ Court terme" [ref=f6e209]
+            - cell "✓ Long terme" [ref=f6e210]
+    - generic [ref=f6e212]:
+      - heading "FAQ ❓" [level=2] [ref=f6e213]
+      - generic [ref=f6e214]:
+        - group [ref=f6e215]:
+          - generic "Quel est le minimum de commande ? +" [ref=f6e216] [cursor=pointer]
+        - group [ref=f6e217]:
+          - generic "Faut-il un SIRET ? +" [ref=f6e218] [cursor=pointer]
+        - group [ref=f6e219]:
+          - generic "Quels moyens de paiement ? +" [ref=f6e220] [cursor=pointer]
+        - group [ref=f6e221]:
+          - generic "Et si je change d'avis ? +" [ref=f6e222] [cursor=pointer]
+        - group [ref=f6e223]:
+          - generic "Livrez-vous hors de France ? +" [ref=f6e224] [cursor=pointer]
+    - generic [ref=f6e227]:
+      - heading "Devenez revendeur 🤝" [level=2] [ref=f6e228]
+      - paragraph [ref=f6e229]: Écrivez-nous, on revient vers vous sous 24 h ouvrées avec la grille tarifaire complète et une proposition d'échantillons. Votre contact ? Un amateur de weed, pas un commercial qui ne s'y connaît pas. On parle qualité, terpènes et logistique, entre pros.
+      - generic [ref=f6e230]:
+        - link "💬 Écrire sur WhatsApp" [ref=f6e231] [cursor=pointer]:
+          - /url: https://wa.me/33648091511
+        - link "✉️ pro@cbdoo.fr" [ref=f6e232] [cursor=pointer]:
+          - /url: mailto:pro@cbdoo.fr
+      - paragraph [ref=f6e233]:
+        - text: "Ou directement :"
+        - link "06 48 09 15 11" [ref=f6e234] [cursor=pointer]:
+          - /url: tel:+33648091511
+        - text: · 7 j/7
+  - contentinfo [ref=f6e235]:
+    - generic [ref=f6e236]:
+      - generic [ref=f6e237]:
+        - heading "CONTACT" [level=5] [ref=f6e238]
+        - list [ref=f6e239]:
+          - listitem [ref=f6e240]:
+            - link "06 70 73 89 02" [ref=f6e241] [cursor=pointer]:
+              - /url: tel:0670738902
+              - img [ref=f6e242]
+              - text: 06 70 73 89 02
+          - listitem [ref=f6e244]:
+            - link "cbdoo@cbdoo.shop" [ref=f6e245] [cursor=pointer]:
+              - /url: http://localhost:8080/devenir-revendeur/
+              - img [ref=f6e246]
+              - text: cbdoo@cbdoo.shop
+      - generic [ref=f6e248]:
+        - heading "CBDOO" [level=5] [ref=f6e249]
+        - list [ref=f6e250]:
+          - listitem [ref=f6e251]:
+            - generic [ref=f6e252] [cursor=pointer]: Qui sommes-nous
+          - listitem [ref=f6e253]:
+            - generic [ref=f6e254] [cursor=pointer]: Livraison
+          - listitem [ref=f6e255]:
+            - generic [ref=f6e256] [cursor=pointer]: Nos avis
+          - listitem [ref=f6e257]:
+            - generic [ref=f6e258] [cursor=pointer]: Parrainage
+          - listitem [ref=f6e259]:
+            - generic [ref=f6e260] [cursor=pointer]: FAQ
+          - listitem [ref=f6e261]:
+            - generic [ref=f6e262] [cursor=pointer]: Devenir revendeur
+      - generic [ref=f6e263]:
+        - heading "INFORMATIONS LÉGALES" [level=5] [ref=f6e264]
+        - list [ref=f6e265]:
+          - listitem [ref=f6e266]:
+            - generic [ref=f6e267] [cursor=pointer]: Conditions Générales de Vente
+          - listitem [ref=f6e268]:
+            - generic [ref=f6e269] [cursor=pointer]: Mentions légales
+          - listitem [ref=f6e270]:
+            - generic [ref=f6e271] [cursor=pointer]: Plan du site
+      - generic [ref=f6e272]:
+        - generic [ref=f6e273]:
+          - link "Facebook" [ref=f6e274] [cursor=pointer]:
+            - /url: https://www.facebook.com/localhost:8080/
+            - link "Facebook" [ref=f6e275]
+          - link "Instagram" [ref=f6e278] [cursor=pointer]:
+            - /url: https://www.instagram.com/Cbdoofr/
+            - link "Instagram" [ref=f6e279]
+        - generic [ref=f6e286]:
+          - link "Youtube" [ref=f6e287] [cursor=pointer]:
+            - /url: https://www.youtube.com/channel/UC9onUqp-f2cIIvlT0k7RyzA/videos
+            - link "Youtube" [ref=f6e288]
+          - link "X" [ref=f6e292] [cursor=pointer]:
+            - /url: https://twitter.com/cbdoo1
+            - link "X" [ref=f6e293]
+        - link "Telegram" [ref=f6e298] [cursor=pointer]:
+          - /url: https://t.me/CBDOO_FR
+          - link "Telegram" [ref=f6e299]
+      - img [ref=f6e304]
+    - paragraph [ref=f6e313]:
+      - text: Nos produits ne sont pas des médicaments.
+      - text: 🔞 Vente interdite aux moins de 18 ans
+    - paragraph [ref=f6e314]: © Copyright 2019-2026 GoElephant sp. z o.o. - Tous droits réservés
+  - generic [ref=f6e316] [cursor=pointer]:
+    - generic [ref=f6e317]: CBDOO à votre écoute
+    - img [ref=f6e318]

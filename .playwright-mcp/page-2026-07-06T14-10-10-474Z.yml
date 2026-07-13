@@ -1,0 +1,251 @@
+- generic [active] [ref=f3e1]:
+  - paragraph [ref=f3e4]:
+    - strong [ref=f3e5]: 🔥 -20% avec le code SUMMER20 🔥
+  - generic [ref=f3e8]:
+    - link "Icone recherche" [ref=f3e9] [cursor=pointer]
+    - textbox "Chercher" [ref=f3e10]
+    - link "Icone fermer" [ref=f3e11] [cursor=pointer]
+  - banner [ref=f3e12]:
+    - generic [ref=f3e13]:
+      - button "Menu" [ref=f3e14] [cursor=pointer]
+      - link "CBDOO - Boutique CBD en ligne" [ref=f3e19] [cursor=pointer]:
+        - /url: http://localhost:8080/
+        - img "CBDOO - Boutique CBD en ligne" [ref=f3e20]
+      - generic [ref=f3e21]:
+        - link [ref=f3e22] [cursor=pointer]
+        - button "Mon compte" [ref=f3e25] [cursor=pointer]:
+          - link [ref=f3e26]
+        - generic "Panier" [ref=f3e30] [cursor=pointer]:
+          - link [ref=f3e31]
+          - generic [ref=f3e38]: "0"
+    - generic [ref=f3e40]:
+      - generic [ref=f3e41]:
+        - generic [ref=f3e42]: 0 article
+        - link "voir panier" [ref=f3e43] [cursor=pointer]:
+          - /url: http://localhost:8080/cart/
+      - paragraph [ref=f3e44]: Votre panier est vide.
+  - main [ref=f3e46]:
+    - navigation "Breadcrumb" [ref=f3e49]:
+      - link "Accueil 🌿" [ref=f3e50] [cursor=pointer]:
+        - /url: http://localhost:8080
+      - text: ">"
+      - link "Cadeau CBD" [ref=f3e51] [cursor=pointer]:
+        - /url: http://localhost:8080/produits-CBD/gift/
+      - text: "> 🎁 – G13 HAZE"
+    - generic [ref=f3e52]:
+      - generic [ref=f3e53]:
+        - link "g13 haze bcd" [ref=f3e59] [cursor=pointer]:
+          - /url: http://localhost:8080/wp-content/uploads/2024/05/G13-HAZE-7-1-1.jpg
+          - img "g13 haze bcd" [ref=f3e60]
+        - generic [ref=f3e62]:
+          - heading "🎁 – G13 HAZE" [level=1] [ref=f3e63]
+          - generic [ref=f3e64]:
+            - img "Avis Vérifiés" [ref=f3e65]
+            - generic [ref=f3e66]:
+              - img [ref=f3e68]
+              - img [ref=f3e76]
+            - link "114 avis" [ref=f3e83] [cursor=pointer]:
+              - /url: "#"
+          - generic [ref=f3e84]:
+            - paragraph [ref=f3e97]:
+              - text: Notre
+              - strong [ref=f3e98]: G13 Haze
+              - text: présente de belles buds polleneuse vertes claires, craquantes ! Laissez-vous séduire par son odeur fruitée, aux douces notes citronnées, qui vous offre une expérience relaxante et apaisante, ainsi qu’une sensation de calme et de bien-être. C’est une variété exceptionnelle, c’est un véritable coup de coeur !
+            - generic [ref=f3e99]:
+              - generic [ref=f3e100]:
+                - img [ref=f3e102]
+                - img [ref=f3e109]
+                - img [ref=f3e114]
+                - img [ref=f3e120]
+                - img [ref=f3e124]
+                - img [ref=f3e127]
+                - img [ref=f3e149]
+              - generic [ref=f3e154]:
+                - generic [ref=f3e155]: 100% légal
+                - generic [ref=f3e156]: Manucure manuelle
+                - generic [ref=f3e157]: Aucun ajout chimique
+                - generic [ref=f3e158]:
+                  - text: 100%
+                  - text: naturel
+                - generic [ref=f3e159]: INDOOR Culture
+                - generic [ref=f3e160]: Taux THC
+                - generic [ref=f3e161]: SATIVA
+          - generic [ref=f3e162]:
+            - generic [ref=f3e165]:
+              - generic [ref=f3e167] [cursor=pointer]:
+                - text: "1"
+                - text: gramme
+              - generic [ref=f3e169] [cursor=pointer]:
+                - text: "2"
+                - text: grammes
+              - generic [ref=f3e171] [cursor=pointer]:
+                - text: "4"
+                - text: grammes
+              - generic [ref=f3e173] [cursor=pointer]:
+                - text: "8"
+                - text: grammes
+              - generic [ref=f3e175] [cursor=pointer]:
+                - text: "10"
+                - text: grammes
+              - generic [ref=f3e177] [cursor=pointer]:
+                - text: "20"
+                - text: grammes
+              - generic [ref=f3e179] [cursor=pointer]:
+                - text: "50"
+                - text: grammes
+              - generic [ref=f3e181] [cursor=pointer]:
+                - text: "100"
+                - text: grammes
+            - generic [ref=f3e182]:
+              - alert [ref=f3e183]:
+                - paragraph [ref=f3e185]: 4,90 € le gramme
+                - generic [ref=f3e189]: 98,00 €
+                - paragraph [ref=f3e191]: En stock
+              - generic [ref=f3e192]:
+                - generic [ref=f3e193]:
+                  - generic [ref=f3e194] [cursor=pointer]: "-"
+                  - generic [ref=f3e195]: quantité de 🎁 - G13 HAZE
+                  - spinbutton "Quantité de produits" [ref=f3e196]: "1"
+                  - generic [ref=f3e197] [cursor=pointer]: +
+                - button "Ajouter au panier" [ref=f3e198] [cursor=pointer]
+          - generic [ref=f3e200]:
+            - text: "Catégorie :"
+            - link "Cadeau CBD" [ref=f3e201] [cursor=pointer]:
+              - /url: http://localhost:8080/produits-CBD/gift/
+      - complementary [ref=f3e202]:
+        - generic [ref=f3e203]:
+          - generic [ref=f3e204]:
+            - img [ref=f3e206]
+            - paragraph [ref=f3e207]:
+              - text: Livraison offerte à partir de 50€
+              - text: (délai 1 à 2 jours)
+          - generic [ref=f3e208]:
+            - img [ref=f3e210]
+            - paragraph [ref=f3e211]: Expédition dans la journée si commande avant 14h00
+          - generic [ref=f3e212]:
+            - img [ref=f3e214]
+            - paragraph [ref=f3e215]: Réception garantie
+          - generic [ref=f3e216] [cursor=pointer]:
+            - img [ref=f3e218]
+            - paragraph [ref=f3e219]:
+              - text: Nombreux cadeaux
+              - img [ref=f3e220]
+        - generic [ref=f3e222]: 10% de réduction et livraison en point relais offerte avec le code promo NOUVEAU
+      - tabpanel [ref=f3e224]:
+        - generic [ref=f3e225]:
+          - heading "G13 HAZE" [level=2] [ref=f3e226]:
+            - strong [ref=f3e227]: G13 HAZE
+          - paragraph [ref=f3e228]: "Caractéristiques du produit:"
+          - list [ref=f3e229]:
+            - listitem [ref=f3e230]: "THC : < 0.2%"
+            - listitem [ref=f3e231]: "CBD : < 20%"
+            - listitem [ref=f3e232]: "Goût: Fruité"
+            - listitem [ref=f3e233]: "Culture : indoor"
+            - listitem [ref=f3e234]: "Parents : –"
+            - listitem [ref=f3e235]: "Curing : 3 mois"
+            - listitem [ref=f3e236]: "Temps de séchage : 2 semaines"
+            - listitem [ref=f3e237]: "Génétique : sativa"
+            - listitem [ref=f3e238]: "Taille des têtes : moyenne"
+            - listitem [ref=f3e239]: "Texture : craquante"
+            - listitem [ref=f3e240]: "Puissance en bouche : forte"
+            - listitem [ref=f3e241]: "Effet : puissant, apaise et détend"
+          - paragraph [ref=f3e242]:
+            - text: Nous avons sélectionné les meilleurs Master Grower d’Europe pour la culture de nos
+            - link "fleurs de CBD" [ref=f3e243] [cursor=pointer]:
+              - /url: http://localhost:8080/produits-CBD/fleurs-de-cbd/
+            - text: . Chaque fleur est cultivée de manière organique et respectueuse de l’environnement avant d’être ramassée et manucurée à la main selon un protocole précis et rigoureux.
+            - text: C’est grâce à toute notre attention que
+            - strong [ref=f3e244]: nos fleurs de CBD
+            - text: sont aussi belles que bonnes.
+          - heading "Fleur CBD pas cher" [level=2] [ref=f3e245]:
+            - strong [ref=f3e246]: Fleur CBD pas cher
+          - paragraph [ref=f3e247]: "Pour nous, l’important c’est que nos produits vous fasse passer un bon moment et qu’ils soient accessible à tous : nous n’avons jamais augmenté nos prix au fil des années !"
+          - paragraph [ref=f3e248]:
+            - text: Pour vous proposer des
+            - strong [ref=f3e249]: fleurs de CBD pas cher
+            - text: ", nous proposons également :"
+          - list [ref=f3e250]:
+            - listitem [ref=f3e251]: La livraison de nos produits est offerte pour plus 50 € d’achat
+            - listitem [ref=f3e252]: Chaque livraison vous donne droit à des cadeaux (que vous choisissez)
+            - listitem [ref=f3e253]: Des promotions régulières pour vous permettre de profiter pleinement de vos variétés préférées
+          - paragraph [ref=f3e254]: Vous êtes un de nos nouveaux clients ? Entrez le code NOUVEAU lors de votre première commande ! Vous bénéficierez de 10% de remise et des frais de port offerts !
+          - heading "Des fleurs de CBD légales et de qualité" [level=2] [ref=f3e255]:
+            - strong [ref=f3e256]: Des fleurs de CBD légales et de qualité
+          - paragraph [ref=f3e257]: Nos produits proviennent uniquement de fournisseurs contrôlés et sont issus de variétés de chanvres autorisées par l’Union Européenne. Produit analysé dans un laboratoire indépendant.
+          - paragraph [ref=f3e258]:
+            - text: Chacun des lots de
+            - strong [ref=f3e259]: fleur de CBD
+            - strong [ref=f3e260]: G13 HAZE
+            - text: possède un certificat d’analyse attestant un taux de THC inférieur à 0.2%.
+            - strong [ref=f3e261]: Produit légal
+            - text: car THC inférieur à 0.2%. Autorisé à la vente. Ne pas transformer. Produit destiné à l’infusion. Livrés dans un emballage hermétique avec fermeture étanche. Chaque emballage est scellé. Producteur et distributeur ne sont plus responsables du contenu des lors que le sceau est rompu.
+          - paragraph [ref=f3e262]: Les cannabinoïdes sont sensibles à la lumière. Pour que votre hash ou vos fleurs conservent toute leur puissance, veuillez les conserver à l’abri de la lumière, de la chaleur et de l’humidité. Tous nos produits sont issus de variétés de chanvre autorisées par l’Union européenne. Il ne s’agit en aucun cas d’un médicament et ne doivent pas être utilisés en tant que tels.
+          - paragraph [ref=f3e263]
+          - paragraph [ref=f3e264]
+          - heading "IMPORTANT" [level=2] [ref=f3e265]
+          - paragraph [ref=f3e266]: "Nos produits sont authentiques : ils proviennent uniquement de fournisseurs contrôlés et sont issus de variétés de chanvre autorisées par l’Union Européenne."
+          - paragraph [ref=f3e267]: Cultivés naturellement avec des méthodes écologiques et organiques, sans ajout chimique de CBD en poudre ou de terpènes artificiels. Ils contiennent tous les cannabinoïdes mineurs présents naturellement dans le chanvre (CBDA, CBG, CBGA, CBN, CBC, etc.).
+          - paragraph [ref=f3e268]: Nos produits sont analysés par au moins un laboratoire indépendant, et chaque lot possède un certificat d’analyse attestant d’un taux de THC inférieur à 0,2 %. Ils sont par conséquent légaux et autorisés à la vente.
+          - paragraph [ref=f3e269]: Nos produits sont livrés dans un emballage scellé, hermétique et étanche. Les producteurs et le distributeur ne sont plus responsables du contenu une fois le scellé rompu.
+          - paragraph [ref=f3e270]: "Nos produits ne sont pas des médicaments : ils ne doivent en aucun cas se substituer à un traitement."
+  - contentinfo [ref=f3e271]:
+    - generic [ref=f3e272]:
+      - generic [ref=f3e273]:
+        - heading "CONTACT" [level=5] [ref=f3e274]
+        - list [ref=f3e275]:
+          - listitem [ref=f3e276]:
+            - link "06 70 73 89 02" [ref=f3e277] [cursor=pointer]:
+              - /url: tel:0670738902
+              - img [ref=f3e278]
+              - text: 06 70 73 89 02
+          - listitem [ref=f3e280]:
+            - link "cbdoo@cbdoo.shop" [ref=f3e281] [cursor=pointer]:
+              - /url: http://localhost:8080/produit/g13-haze-gift/
+              - img [ref=f3e282]
+              - text: cbdoo@cbdoo.shop
+      - generic [ref=f3e284]:
+        - heading "CBDOO" [level=5] [ref=f3e285]
+        - list [ref=f3e286]:
+          - listitem [ref=f3e287]:
+            - generic [ref=f3e288] [cursor=pointer]: Qui sommes-nous
+          - listitem [ref=f3e289]:
+            - generic [ref=f3e290] [cursor=pointer]: Livraison
+          - listitem [ref=f3e291]:
+            - generic [ref=f3e292] [cursor=pointer]: Nos avis
+          - listitem [ref=f3e293]:
+            - generic [ref=f3e294] [cursor=pointer]: Parrainage
+          - listitem [ref=f3e295]:
+            - generic [ref=f3e296] [cursor=pointer]: FAQ
+      - generic [ref=f3e297]:
+        - heading "INFORMATIONS LÉGALES" [level=5] [ref=f3e298]
+        - list [ref=f3e299]:
+          - listitem [ref=f3e300]:
+            - generic [ref=f3e301] [cursor=pointer]: Conditions Générales de Vente
+          - listitem [ref=f3e302]:
+            - generic [ref=f3e303] [cursor=pointer]: Mentions légales
+          - listitem [ref=f3e304]:
+            - generic [ref=f3e305] [cursor=pointer]: Plan du site
+      - generic [ref=f3e306]:
+        - generic [ref=f3e307]:
+          - link "Facebook" [ref=f3e308] [cursor=pointer]:
+            - /url: https://www.facebook.com/localhost:8080/
+            - link "Facebook" [ref=f3e309]
+          - link "Instagram" [ref=f3e312] [cursor=pointer]:
+            - /url: https://www.instagram.com/Cbdoofr/
+            - link "Instagram" [ref=f3e313]
+        - generic [ref=f3e320]:
+          - link "Youtube" [ref=f3e321] [cursor=pointer]:
+            - /url: https://www.youtube.com/channel/UC9onUqp-f2cIIvlT0k7RyzA/videos
+            - link "Youtube" [ref=f3e322]
+          - link "X" [ref=f3e326] [cursor=pointer]:
+            - /url: https://twitter.com/cbdoo1
+            - link "X" [ref=f3e327]
+        - link "Telegram" [ref=f3e332] [cursor=pointer]:
+          - /url: https://t.me/CBDOO_FR
+          - link "Telegram" [ref=f3e333]
+      - img [ref=f3e338]
+    - paragraph [ref=f3e347]:
+      - text: Nos produits ne sont pas des médicaments.
+      - text: 🔞 Vente interdite aux moins de 18 ans
+    - paragraph [ref=f3e348]: © Copyright 2019-2026 GoElephant sp. z o.o. - Tous droits réservés
+  - img [ref=f3e351] [cursor=pointer]

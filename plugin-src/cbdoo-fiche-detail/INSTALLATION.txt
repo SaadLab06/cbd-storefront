@@ -1,0 +1,40 @@
+CBDOO — Fiche produit détail (extension)
+==========================================
+
+INSTALLATION (aucun accès FTP requis)
+-------------------------------------
+1. WordPress > Extensions > Ajouter > Téléverser une extension
+2. Choisir le fichier  cbdoo-fiche-detail.zip  > Installer maintenant
+3. Activer l'extension
+
+L'upload n'ajoute PAS encore la nouvelle page : il rend le nouveau gabarit
+DISPONIBLE. Il s'active produit par produit (pour ne pas toucher les autres
+fiches).
+
+ACTIVER LE NOUVEAU DESIGN SUR UN PRODUIT
+----------------------------------------
+1. Produits > (ouvrir le produit voulu, ex. Tangerine Dream)
+2. Dans la colonne de droite, encadré « Fiche produit détail » :
+   - basculer l'interrupteur « Activer la nouvelle fiche détail » sur ACTIVÉE
+   - (optionnel) remplir les caractéristiques : Goût, Culture, Génétique,
+     Curing, Texture, Effets… (les lignes vides sont masquées ; THC = « < 0,3% »
+     par défaut)
+3. Mettre à jour le produit, puis ouvrir sa page : le nouveau design s'affiche.
+
+Pour revenir au design standard : rebasculer l'interrupteur sur « Standard »
+(ou désactiver l'extension — tout revient à l'état d'origine, rien n'est écrasé).
+
+DÉPENDANCES (déjà en place sur cbdoo.fr)
+----------------------------------------
+- Thème « cbdoo » actif (fournit la classe \CBDOO\WC\Product et le script
+  assets/js/SingleProduct.js utilisé par le sélecteur de format)
+- WooCommerce
+- Advanced Custom Fields PRO
+- Société des Avis Garantis (widget d'avis, conservé tel quel)
+
+NOTES
+-----
+- Couleur principale du gabarit : #0b4d3c (vert). À confirmer si vous préférez
+  le vert de marque du thème (#116157).
+- Le grammage et les remises « vrac » sont calculés automatiquement à partir
+  des prix de variation (attribut pa_quantite). Aucune saisie nécessaire.

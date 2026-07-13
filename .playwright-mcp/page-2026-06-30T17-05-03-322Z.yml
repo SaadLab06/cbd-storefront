@@ -1,0 +1,450 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - heading "CBDOO · Nouvelle fiche produit" [level=1] [ref=e4]
+    - paragraph [ref=e5]: Aperçu du nouveau gabarit · produit « Tangerine Dream » · images réelles cbdoo.fr · démo interactive (galerie, formats, onglets).
+  - generic [ref=e6]: Ordinateur (Desktop)
+  - generic [ref=e8]:
+    - generic [ref=e13]:
+      - img [ref=e14]
+      - text: cbdoo.fr/produit/tangerine-dream
+    - generic [ref=e18]:
+      - generic [ref=e19]: Accueil / Achat fleurs de CBD / Tangerine Dream
+      - generic [ref=e20]:
+        - generic [ref=e23]:
+          - button [ref=e24] [cursor=pointer]
+          - button [ref=e25] [cursor=pointer]
+        - generic [ref=e26]:
+          - heading "Tangerine Dream" [level=1] [ref=e27]
+          - generic [ref=e28]:
+            - generic [ref=e29]:
+              - img [ref=e30]
+              - img [ref=e32]
+              - img [ref=e34]
+              - img [ref=e36]
+              - img [ref=e38]
+            - generic [ref=e40]: 50 avis
+          - paragraph [ref=e41]:
+            - text: Notre fleur de CBD
+            - strong [ref=e42]: Tangerine Dream
+            - text: a un goût très intense rappelant le bonbon sucré, et de légères effluves florales. Calibre moyen, têtes compactes, couleur verte et marron.
+          - generic [ref=e43]:
+            - generic [ref=e44]:
+              - img [ref=e46]
+              - generic [ref=e49]: CBD
+              - emphasis [ref=e50]: < 20%
+            - generic [ref=e51]:
+              - img [ref=e53]
+              - generic [ref=e56]: THC
+              - emphasis [ref=e57]: < 0,3%
+            - generic [ref=e58]:
+              - img [ref=e60]
+              - generic [ref=e63]: Culture
+              - emphasis [ref=e64]: Greenhouse
+            - generic [ref=e65]:
+              - img [ref=e67]
+              - generic [ref=e71]: Génétique
+              - emphasis [ref=e72]: Sativa
+            - generic [ref=e73]:
+              - img [ref=e75]
+              - generic [ref=e77]: Goût
+              - emphasis [ref=e78]: Agrume
+          - generic [ref=e79]: Choisissez votre format
+          - generic [ref=e80]:
+            - generic [ref=e81] [cursor=pointer]:
+              - generic [ref=e82]:
+                - text: 1 G
+                - generic [ref=e83]: 3,90 €/gr
+              - generic [ref=e85]: 3,90 €
+            - generic [ref=e86] [cursor=pointer]:
+              - generic [ref=e87]: 5%
+              - generic [ref=e88]:
+                - text: 2 G
+                - generic [ref=e89]: 3,71 €/gr
+              - generic [ref=e90]:
+                - generic [ref=e91]: 7,80 €
+                - generic [ref=e92]: 7,41 €
+            - generic [ref=e93] [cursor=pointer]:
+              - generic [ref=e94]: 10%
+              - generic [ref=e95]:
+                - text: 5 G
+                - generic [ref=e96]: 3,51 €/gr
+              - generic [ref=e97]:
+                - generic [ref=e98]: 19,50 €
+                - generic [ref=e99]: 17,55 €
+            - generic [ref=e100] [cursor=pointer]:
+              - generic [ref=e101]: 15%
+              - generic [ref=e102]:
+                - text: 10 G
+                - generic [ref=e103]: 3,32 €/gr
+              - generic [ref=e104]:
+                - generic [ref=e105]: 39,00 €
+                - generic [ref=e106]: 33,15 €
+            - generic [ref=e107] [cursor=pointer]:
+              - generic [ref=e108]: 20%
+              - generic [ref=e109]:
+                - text: 25 G
+                - generic [ref=e110]: 3,12 €/gr
+              - generic [ref=e111]:
+                - generic [ref=e112]: 97,50 €
+                - generic [ref=e113]: 78,00 €
+            - generic [ref=e114] [cursor=pointer]:
+              - generic [ref=e115]: 40%
+              - generic [ref=e116]:
+                - text: 50 G
+                - generic [ref=e117]: 2,34 €/gr
+              - generic [ref=e118]:
+                - generic [ref=e119]: 195,00 €
+                - generic [ref=e120]: 117,00 €
+            - generic [ref=e121] [cursor=pointer]:
+              - generic [ref=e122]: 50%
+              - generic [ref=e123]:
+                - text: 100 G
+                - generic [ref=e124]: 1,95 €/gr
+              - generic [ref=e125]:
+                - generic [ref=e126]: 390,00 €
+                - generic [ref=e127]: 195,00 €
+          - button "Ajouter au panier 3,90 €" [ref=e129] [cursor=pointer]:
+            - img [ref=e130]
+            - text: Ajouter au panier
+            - generic [ref=e134]: 3,90 €
+          - generic [ref=e135]:
+            - generic [ref=e136]:
+              - generic [ref=e137]: ⏳
+              - strong [ref=e139]: Livraison GRATUITE dès 50,00 €
+            - generic [ref=e140]:
+              - generic [ref=e141]: ⚡
+              - generic [ref=e142]:
+                - text: Commandez maintenant pour une livraison à partir du
+                - strong [ref=e143]: mercredi 1 juillet
+                - text: .
+          - generic [ref=e144]:
+            - generic [ref=e145]:
+              - img [ref=e146]
+              - generic [ref=e149]: Paiement sécurisé
+            - generic [ref=e150]:
+              - img [ref=e151]
+              - generic [ref=e155]: Cadeau dans chaque colis
+      - generic [ref=e156]:
+        - generic [ref=e157]:
+          - generic [ref=e158] [cursor=pointer]: Caractéristiques
+          - generic [ref=e159] [cursor=pointer]: Description
+          - generic [ref=e160] [cursor=pointer]: Légalité
+        - generic [ref=e161]:
+          - generic [ref=e162]:
+            - generic [ref=e163]: 🚫 THC
+            - generic [ref=e164]: < 0,2%
+          - generic [ref=e165]:
+            - generic [ref=e166]: 💚 CBD
+            - generic [ref=e167]: < 20%
+          - generic [ref=e168]:
+            - generic [ref=e169]: 👅 Goût
+            - generic [ref=e170]: Herbacé, Agrume
+          - generic [ref=e171]:
+            - generic [ref=e172]: 💨 Puissance aromatique
+            - generic [ref=e173]: Forte
+          - generic [ref=e174]:
+            - generic [ref=e175]: 🏠 Culture
+            - generic [ref=e176]: Greenhouse
+          - generic [ref=e177]:
+            - generic [ref=e178]: 🧬 Génétique
+            - generic [ref=e179]: Sativa
+          - generic [ref=e180]:
+            - generic [ref=e181]: 🌿 Parents
+            - generic [ref=e182]: California Orange × Skunk × G13
+          - generic [ref=e183]:
+            - generic [ref=e184]: ✂️ Manucure
+            - generic [ref=e185]: Manuelle
+          - generic [ref=e186]:
+            - generic [ref=e187]: 🫙 Curing
+            - generic [ref=e188]: 3 mois
+          - generic [ref=e189]:
+            - generic [ref=e190]: 🤚 Texture
+            - generic [ref=e191]: Compacte
+          - generic [ref=e192]:
+            - generic [ref=e193]: 😌 Effets
+            - generic [ref=e194]: Puissant, apaisant, détend
+        - generic [ref=e195]: Avis clients
+        - generic [ref=e196]:
+          - generic [ref=e197]:
+            - generic [ref=e198]:
+              - generic [ref=e199]: M
+              - generic [ref=e200]:
+                - text: Marc D.
+                - generic [ref=e201]: ★★★★★
+              - generic [ref=e202]: 12/06/2026
+            - paragraph [ref=e203]: Très bonne fleur, goût d'agrumes au top et livraison rapide. Je recommande.
+          - generic [ref=e204]:
+            - generic [ref=e205]:
+              - generic [ref=e206]: S
+              - generic [ref=e207]:
+                - text: Sophie L.
+                - generic [ref=e208]: ★★★★★
+              - generic [ref=e209]: 03/06/2026
+            - paragraph [ref=e210]: Parfaite pour se détendre le soir, odeur incroyable. Conforme à la description.
+          - generic [ref=e211]: ⭐ Emplacement du widget « Société des Avis Garantis ». Les vrais avis s'affichent ici sur le site.
+        - generic [ref=e212]: Produits similaires
+        - generic [ref=e213]:
+          - generic [ref=e214]:
+            - generic [ref=e216]: AMNESIA HAZE
+            - generic [ref=e217]: à partir de 4,50 €/g
+            - generic [ref=e218]:
+              - img [ref=e219]
+              - img [ref=e221]
+              - img [ref=e223]
+              - img [ref=e225]
+              - img [ref=e227]
+              - generic [ref=e229]: (18)
+          - generic [ref=e230]:
+            - generic [ref=e232]: WHITE WIDOW V3
+            - generic [ref=e233]: à partir de 4,50 €/g
+            - generic [ref=e234]:
+              - img [ref=e235]
+              - img [ref=e237]
+              - img [ref=e239]
+              - img [ref=e241]
+              - img [ref=e243]
+              - generic [ref=e245]: (24)
+          - generic [ref=e246]:
+            - generic [ref=e248]: GELATO
+            - generic [ref=e249]: à partir de 4,50 €/g
+            - generic [ref=e250]:
+              - img [ref=e251]
+              - img [ref=e253]
+              - img [ref=e255]
+              - img [ref=e257]
+              - img [ref=e259]
+              - generic [ref=e261]: (12)
+          - generic [ref=e262]:
+            - generic [ref=e264]: GORILLA GLUE
+            - generic [ref=e265]: à partir de 4,50 €/g
+            - generic [ref=e266]:
+              - img [ref=e267]
+              - img [ref=e269]
+              - img [ref=e271]
+              - img [ref=e273]
+              - img [ref=e275]
+              - generic [ref=e277]: (9)
+  - generic [ref=e278]: Mobile
+  - generic [ref=e282]:
+    - generic [ref=e283]: Accueil / Achat fleurs de CBD / Tangerine Dream
+    - generic [ref=e284]:
+      - generic [ref=e287]:
+        - button [ref=e288] [cursor=pointer]
+        - button [ref=e289] [cursor=pointer]
+      - generic [ref=e290]:
+        - heading "Tangerine Dream" [level=1] [ref=e291]
+        - generic [ref=e292]:
+          - generic [ref=e293]:
+            - img [ref=e294]
+            - img [ref=e296]
+            - img [ref=e298]
+            - img [ref=e300]
+            - img [ref=e302]
+          - generic [ref=e304]: 50 avis
+        - paragraph [ref=e305]:
+          - text: Notre fleur de CBD
+          - strong [ref=e306]: Tangerine Dream
+          - text: a un goût très intense rappelant le bonbon sucré, et de légères effluves florales. Calibre moyen, têtes compactes, couleur verte et marron.
+        - generic [ref=e307]:
+          - generic [ref=e308]:
+            - img [ref=e310]
+            - generic [ref=e313]: CBD
+            - emphasis [ref=e314]: < 20%
+          - generic [ref=e315]:
+            - img [ref=e317]
+            - generic [ref=e320]: THC
+            - emphasis [ref=e321]: < 0,3%
+          - generic [ref=e322]:
+            - img [ref=e324]
+            - generic [ref=e327]: Culture
+            - emphasis [ref=e328]: Greenhouse
+          - generic [ref=e329]:
+            - img [ref=e331]
+            - generic [ref=e335]: Génétique
+            - emphasis [ref=e336]: Sativa
+          - generic [ref=e337]:
+            - img [ref=e339]
+            - generic [ref=e341]: Goût
+            - emphasis [ref=e342]: Agrume
+        - generic [ref=e343]: Choisissez votre format
+        - generic [ref=e344]:
+          - generic [ref=e345] [cursor=pointer]:
+            - generic [ref=e346]:
+              - text: 1 G
+              - generic [ref=e347]: 3,90 €/gr
+            - generic [ref=e349]: 3,90 €
+          - generic [ref=e350] [cursor=pointer]:
+            - generic [ref=e351]: 5%
+            - generic [ref=e352]:
+              - text: 2 G
+              - generic [ref=e353]: 3,71 €/gr
+            - generic [ref=e354]:
+              - generic [ref=e355]: 7,80 €
+              - generic [ref=e356]: 7,41 €
+          - generic [ref=e357] [cursor=pointer]:
+            - generic [ref=e358]: 10%
+            - generic [ref=e359]:
+              - text: 5 G
+              - generic [ref=e360]: 3,51 €/gr
+            - generic [ref=e361]:
+              - generic [ref=e362]: 19,50 €
+              - generic [ref=e363]: 17,55 €
+          - generic [ref=e364] [cursor=pointer]:
+            - generic [ref=e365]: 15%
+            - generic [ref=e366]:
+              - text: 10 G
+              - generic [ref=e367]: 3,32 €/gr
+            - generic [ref=e368]:
+              - generic [ref=e369]: 39,00 €
+              - generic [ref=e370]: 33,15 €
+          - generic [ref=e371] [cursor=pointer]:
+            - generic [ref=e372]: 20%
+            - generic [ref=e373]:
+              - text: 25 G
+              - generic [ref=e374]: 3,12 €/gr
+            - generic [ref=e375]:
+              - generic [ref=e376]: 97,50 €
+              - generic [ref=e377]: 78,00 €
+          - generic [ref=e378] [cursor=pointer]:
+            - generic [ref=e379]: 40%
+            - generic [ref=e380]:
+              - text: 50 G
+              - generic [ref=e381]: 2,34 €/gr
+            - generic [ref=e382]:
+              - generic [ref=e383]: 195,00 €
+              - generic [ref=e384]: 117,00 €
+          - generic [ref=e385] [cursor=pointer]:
+            - generic [ref=e386]: 50%
+            - generic [ref=e387]:
+              - text: 100 G
+              - generic [ref=e388]: 1,95 €/gr
+            - generic [ref=e389]:
+              - generic [ref=e390]: 390,00 €
+              - generic [ref=e391]: 195,00 €
+        - button "Ajouter au panier 3,90 €" [ref=e393] [cursor=pointer]:
+          - img [ref=e394]
+          - text: Ajouter au panier
+          - generic [ref=e398]: 3,90 €
+        - generic [ref=e399]:
+          - generic [ref=e400]:
+            - generic [ref=e401]: ⏳
+            - strong [ref=e403]: Livraison GRATUITE dès 50,00 €
+          - generic [ref=e404]:
+            - generic [ref=e405]: ⚡
+            - generic [ref=e406]:
+              - text: Commandez maintenant pour une livraison à partir du
+              - strong [ref=e407]: mercredi 1 juillet
+              - text: .
+        - generic [ref=e408]:
+          - generic [ref=e409]:
+            - img [ref=e410]
+            - generic [ref=e413]: Paiement sécurisé
+          - generic [ref=e414]:
+            - img [ref=e415]
+            - generic [ref=e419]: Cadeau dans chaque colis
+    - generic [ref=e420]:
+      - generic [ref=e421]:
+        - generic [ref=e422] [cursor=pointer]: Caractéristiques
+        - generic [ref=e423] [cursor=pointer]: Description
+        - generic [ref=e424] [cursor=pointer]: Légalité
+      - generic [ref=e425]:
+        - generic [ref=e426]:
+          - generic [ref=e427]: 🚫 THC
+          - generic [ref=e428]: < 0,2%
+        - generic [ref=e429]:
+          - generic [ref=e430]: 💚 CBD
+          - generic [ref=e431]: < 20%
+        - generic [ref=e432]:
+          - generic [ref=e433]: 👅 Goût
+          - generic [ref=e434]: Herbacé, Agrume
+        - generic [ref=e435]:
+          - generic [ref=e436]: 💨 Puissance aromatique
+          - generic [ref=e437]: Forte
+        - generic [ref=e438]:
+          - generic [ref=e439]: 🏠 Culture
+          - generic [ref=e440]: Greenhouse
+        - generic [ref=e441]:
+          - generic [ref=e442]: 🧬 Génétique
+          - generic [ref=e443]: Sativa
+        - generic [ref=e444]:
+          - generic [ref=e445]: 🌿 Parents
+          - generic [ref=e446]: California Orange × Skunk × G13
+        - generic [ref=e447]:
+          - generic [ref=e448]: ✂️ Manucure
+          - generic [ref=e449]: Manuelle
+        - generic [ref=e450]:
+          - generic [ref=e451]: 🫙 Curing
+          - generic [ref=e452]: 3 mois
+        - generic [ref=e453]:
+          - generic [ref=e454]: 🤚 Texture
+          - generic [ref=e455]: Compacte
+        - generic [ref=e456]:
+          - generic [ref=e457]: 😌 Effets
+          - generic [ref=e458]: Puissant, apaisant, détend
+      - generic [ref=e459]: Avis clients
+      - generic [ref=e460]:
+        - generic [ref=e461]:
+          - generic [ref=e462]:
+            - generic [ref=e463]: M
+            - generic [ref=e464]:
+              - text: Marc D.
+              - generic [ref=e465]: ★★★★★
+            - generic [ref=e466]: 12/06/2026
+          - paragraph [ref=e467]: Très bonne fleur, goût d'agrumes au top et livraison rapide. Je recommande.
+        - generic [ref=e468]:
+          - generic [ref=e469]:
+            - generic [ref=e470]: S
+            - generic [ref=e471]:
+              - text: Sophie L.
+              - generic [ref=e472]: ★★★★★
+            - generic [ref=e473]: 03/06/2026
+          - paragraph [ref=e474]: Parfaite pour se détendre le soir, odeur incroyable. Conforme à la description.
+        - generic [ref=e475]: ⭐ Emplacement du widget « Société des Avis Garantis ». Les vrais avis s'affichent ici sur le site.
+      - generic [ref=e476]: Produits similaires
+      - generic [ref=e477]:
+        - generic [ref=e478]:
+          - generic [ref=e480]: AMNESIA HAZE
+          - generic [ref=e481]: à partir de 4,50 €/g
+          - generic [ref=e482]:
+            - img [ref=e483]
+            - img [ref=e485]
+            - img [ref=e487]
+            - img [ref=e489]
+            - img [ref=e491]
+            - generic [ref=e493]: (18)
+        - generic [ref=e494]:
+          - generic [ref=e496]: WHITE WIDOW V3
+          - generic [ref=e497]: à partir de 4,50 €/g
+          - generic [ref=e498]:
+            - img [ref=e499]
+            - img [ref=e501]
+            - img [ref=e503]
+            - img [ref=e505]
+            - img [ref=e507]
+            - generic [ref=e509]: (24)
+        - generic [ref=e510]:
+          - generic [ref=e512]: GELATO
+          - generic [ref=e513]: à partir de 4,50 €/g
+          - generic [ref=e514]:
+            - img [ref=e515]
+            - img [ref=e517]
+            - img [ref=e519]
+            - img [ref=e521]
+            - img [ref=e523]
+            - generic [ref=e525]: (12)
+        - generic [ref=e526]:
+          - generic [ref=e528]: GORILLA GLUE
+          - generic [ref=e529]: à partir de 4,50 €/g
+          - generic [ref=e530]:
+            - img [ref=e531]
+            - img [ref=e533]
+            - img [ref=e535]
+            - img [ref=e537]
+            - img [ref=e539]
+            - generic [ref=e541]: (9)
+    - generic [ref=e542]:
+      - generic [ref=e544]:
+        - generic [ref=e545]: 1 g
+        - generic [ref=e546]: 3,90 €/g
+      - generic [ref=e547]: 3,90 €
+      - button "Ajouter" [ref=e548] [cursor=pointer]

@@ -1,0 +1,311 @@
+- generic [active] [ref=e1]:
+  - paragraph [ref=e4]:
+    - strong [ref=e5]: 🔥 -20% avec le code SUMMER20 🔥
+  - generic [ref=e8]:
+    - link "Icone recherche" [ref=e9] [cursor=pointer]
+    - textbox "Chercher" [ref=e10]
+    - link "Icone fermer" [ref=e11] [cursor=pointer]
+  - banner [ref=e12]:
+    - generic [ref=e13]:
+      - button "Menu" [ref=e14] [cursor=pointer]
+      - link "CBDOO - Boutique CBD en ligne" [ref=e19] [cursor=pointer]:
+        - /url: http://localhost:8080/
+        - img "CBDOO - Boutique CBD en ligne" [ref=e20]
+      - generic [ref=e21]:
+        - link [ref=e22] [cursor=pointer]
+        - button "Mon compte" [ref=e25] [cursor=pointer]:
+          - link [ref=e26]
+        - generic "Panier" [ref=e30] [cursor=pointer]:
+          - link [ref=e31]
+          - generic [ref=e38]: "0"
+    - generic [ref=e40]:
+      - generic [ref=e41]:
+        - generic [ref=e42]: 0 article
+        - link "voir panier" [ref=e43] [cursor=pointer]:
+          - /url: http://localhost:8080/cart/
+      - paragraph [ref=e44]: Votre panier est vide.
+  - generic [ref=e45]:
+    - generic [ref=e46]:
+      - link "Accueil 🌿" [ref=e47] [cursor=pointer]:
+        - /url: http://localhost:8080
+      - text: ">"
+      - link "ACHAT FLEURS DE CBD" [ref=e48] [cursor=pointer]:
+        - /url: http://localhost:8080/produits-CBD/fleurs-de-cbd/
+      - text: "> G13 HAZE"
+    - generic [ref=e49]:
+      - generic [ref=e50]:
+        - generic [ref=e53]: 🔥 NOUVEAU LOT -40% 🔥
+        - img "G13 HAZE FLEUR DE CBD" [ref=e57]
+      - generic [ref=e58]:
+        - generic [ref=e59]:
+          - heading "G13 HAZE" [level=1] [ref=e60]
+          - link "52 avis" [ref=e61] [cursor=pointer]:
+            - /url: "#fd-reviews"
+            - generic [ref=e62]:
+              - img [ref=e63]
+              - img [ref=e65]
+              - img [ref=e67]
+              - img [ref=e69]
+              - img [ref=e71]
+            - generic [ref=e73]: 52 avis
+          - generic [ref=e74]:
+            - paragraph [ref=e75]:
+              - text: Notre
+              - strong [ref=e76]: G13 Haze
+              - text: présente de belles buds polleneuse vertes claires, craquantes ! Laissez-vous séduire par son odeur fruitée, aux douces notes boisées, qui vous offre une expérience relaxante et apaisante, ainsi qu’une sensation de calme et de bien-être. C’est une variété exceptionnelleet un véritable coup de coeur de l’equipe !
+            - generic [ref=e78]:
+              - generic [ref=e79]: 100% légal
+              - generic [ref=e80]: Manucure manuelle
+              - generic [ref=e81]: Aucun ajout chimique
+              - generic [ref=e82]:
+                - text: 100%
+                - text: naturel
+              - generic [ref=e83]: INDOOR Culture
+              - generic [ref=e84]: Taux THC
+              - generic [ref=e85]: SATIVA
+        - generic [ref=e87]:
+          - img [ref=e89]
+          - generic [ref=e92]: THC
+          - emphasis [ref=e93]: < 0,3%
+        - generic [ref=e94]:
+          - generic [ref=e95]:
+            - generic [ref=e96]: Choisissez votre format
+            - generic [ref=e99]:
+              - generic [ref=e100] [cursor=pointer]:
+                - radio "1 GRAMME 4,51 €/gr 4,51 €" [checked]
+                - generic [ref=e101]:
+                  - generic [ref=e102]: 1 GRAMME
+                  - generic [ref=e103]: 4,51 €/gr
+                - generic [ref=e105]: 4,51 €
+              - generic [ref=e106] [cursor=pointer]:
+                - radio "-7% 4 GRAMMES 4,18 €/gr 18,02 € 16,73 €"
+                - generic [ref=e107]: "-7%"
+                - generic [ref=e108]:
+                  - generic [ref=e109]: 4 GRAMMES
+                  - generic [ref=e110]: 4,18 €/gr
+                - generic [ref=e111]:
+                  - generic [ref=e112]: 18,02 €
+                  - generic [ref=e113]: 16,73 €
+              - generic [ref=e114] [cursor=pointer]:
+                - radio "-18% 10 GRAMMES 3,68 €/gr 45,06 € 36,82 €"
+                - generic [ref=e115]: "-18%"
+                - generic [ref=e116]:
+                  - generic [ref=e117]: 10 GRAMMES
+                  - generic [ref=e118]: 3,68 €/gr
+                - generic [ref=e119]:
+                  - generic [ref=e120]: 45,06 €
+                  - generic [ref=e121]: 36,82 €
+              - generic [ref=e122] [cursor=pointer]:
+                - radio "-33% 20 GRAMMES 3,03 €/gr 90,12 € 60,68 €"
+                - generic [ref=e123]: "-33%"
+                - generic [ref=e124]:
+                  - generic [ref=e125]: 20 GRAMMES
+                  - generic [ref=e126]: 3,03 €/gr
+                - generic [ref=e127]:
+                  - generic [ref=e128]: 90,12 €
+                  - generic [ref=e129]: 60,68 €
+              - generic [ref=e130] [cursor=pointer]:
+                - radio "-41% 50 GRAMMES 2,67 €/gr 225,30 € 133,56 €"
+                - generic [ref=e131]: "-41%"
+                - generic [ref=e132]:
+                  - generic [ref=e133]: 50 GRAMMES
+                  - generic [ref=e134]: 2,67 €/gr
+                - generic [ref=e135]:
+                  - generic [ref=e136]: 225,30 €
+                  - generic [ref=e137]: 133,56 €
+              - generic [ref=e138] [cursor=pointer]:
+                - radio "-46% 100 GRAMMES 2,43 €/gr 450,60 € 243,36 €"
+                - generic [ref=e139]: "-46%"
+                - generic [ref=e140]:
+                  - generic [ref=e141]: 100 GRAMMES
+                  - generic [ref=e142]: 2,43 €/gr
+                - generic [ref=e143]:
+                  - generic [ref=e144]: 450,60 €
+                  - generic [ref=e145]: 243,36 €
+          - generic [ref=e146]:
+            - paragraph [ref=e148]: 7,51 € le gramme 4,51 € le gramme
+            - generic [ref=e150]:
+              - deletion [ref=e151]:
+                - generic [ref=e153]: 7,51 €
+              - generic [ref=e154]: "Le prix initial était : 7,51 €."
+              - insertion [ref=e155]:
+                - generic [ref=e157]: 4,51 €
+              - generic [ref=e158]: "Le prix actuel est : 4,51 €."
+            - paragraph [ref=e160]: En stock
+          - button "Ajouter au panier" [ref=e162] [cursor=pointer]:
+            - img [ref=e163]
+            - text: Ajouter au panier
+        - generic [ref=e167]:
+          - generic [ref=e168]:
+            - generic [ref=e169]: ⏳
+            - strong [ref=e171]: Livraison GRATUITE dès 50,00 €
+          - generic [ref=e172]:
+            - generic [ref=e173]: ⚡
+            - generic [ref=e174]:
+              - text: Commandez maintenant pour une livraison à partir du
+              - strong [ref=e175]: vendredi 3 juillet
+              - text: .
+        - generic [ref=e176]:
+          - generic [ref=e177]:
+            - img [ref=e178]
+            - generic [ref=e181]: Paiement sécurisé
+          - generic [ref=e182]:
+            - img [ref=e183]
+            - generic [ref=e187]: Cadeau dans chaque colis
+        - generic [ref=e188]:
+          - generic [ref=e189]:
+            - img [ref=e190]
+            - generic [ref=e192]:
+              - generic [ref=e193]: Échantillons offerts
+              - generic [ref=e194]: Dans chaque commande
+          - generic [ref=e195]:
+            - img [ref=e196]
+            - generic [ref=e201]:
+              - generic [ref=e202]: Commande expédiée en 24h
+              - generic [ref=e203]: Livrée sous 3 jours ouvrés
+        - generic [ref=e204]:
+          - img "Chronopost" [ref=e206]
+          - img "Colissimo" [ref=e208]
+          - img "GLS" [ref=e210]
+    - generic [ref=e211]:
+      - generic [ref=e212]:
+        - generic [ref=e213]:
+          - generic [ref=e214] [cursor=pointer]: Caractéristiques
+          - generic [ref=e215] [cursor=pointer]: Description
+          - generic [ref=e216] [cursor=pointer]: Légalité
+        - generic [ref=e219]:
+          - generic [ref=e220]:
+            - generic [ref=e221]: 🚫
+            - text: THC
+          - generic [ref=e222]: < 0,3%
+      - generic [ref=e224]: Avis clients
+      - generic [ref=e225]:
+        - generic [ref=e226]: Produits similaires
+        - generic [ref=e227]:
+          - link "small bud moonrock fleurs cbd SMALL BUD MOONROCK à partir de 2,62 €/g (5)" [ref=e228] [cursor=pointer]:
+            - /url: http://localhost:8080/produit/small-bud-moonrock/
+            - img "small bud moonrock fleurs cbd" [ref=e230]
+            - generic [ref=e231]: SMALL BUD MOONROCK
+            - generic [ref=e232]: à partir de 2,62 €/g
+            - generic [ref=e233]:
+              - generic [ref=e234]:
+                - img [ref=e235]
+                - img [ref=e237]
+                - img [ref=e239]
+                - img [ref=e241]
+                - img [ref=e243]
+              - generic [ref=e245]: (5)
+          - link "BIG SKUNK FLEUR DE CBD BIG SKUNK à partir de 3,52 €/g (9)" [ref=e246] [cursor=pointer]:
+            - /url: http://localhost:8080/produit/big-skunk/
+            - img "BIG SKUNK FLEUR DE CBD" [ref=e248]
+            - generic [ref=e249]: BIG SKUNK
+            - generic [ref=e250]: à partir de 3,52 €/g
+            - generic [ref=e251]:
+              - generic [ref=e252]:
+                - img [ref=e253]
+                - img [ref=e255]
+                - img [ref=e257]
+                - img [ref=e259]
+                - img [ref=e261]
+              - generic [ref=e263]: (9)
+          - link "SMALL BUD BERRIES FLEUR DE CBD SMALL BUD BERRIES à partir de 1,57 €/g (28)" [ref=e264] [cursor=pointer]:
+            - /url: http://localhost:8080/produit/small-bud-berries/
+            - img "SMALL BUD BERRIES FLEUR DE CBD" [ref=e266]
+            - generic [ref=e267]: SMALL BUD BERRIES
+            - generic [ref=e268]: à partir de 1,57 €/g
+            - generic [ref=e269]:
+              - generic [ref=e270]:
+                - img [ref=e271]
+                - img [ref=e273]
+                - img [ref=e275]
+                - img [ref=e277]
+                - img [ref=e279]
+              - generic [ref=e281]: (28)
+          - link "BUBBLEGUM FLEUR DE CBD BUBBLEGUM à partir de 2,56 €/g (12)" [ref=e282] [cursor=pointer]:
+            - /url: http://localhost:8080/produit/bubblegum/
+            - img "BUBBLEGUM FLEUR DE CBD" [ref=e284]
+            - generic [ref=e285]: BUBBLEGUM
+            - generic [ref=e286]: à partir de 2,56 €/g
+            - generic [ref=e287]:
+              - generic [ref=e288]:
+                - img [ref=e289]
+                - img [ref=e291]
+                - img [ref=e293]
+                - img [ref=e295]
+                - img [ref=e297]
+              - generic [ref=e299]: (12)
+    - generic [ref=e301]:
+      - generic [ref=e302]:
+        - combobox "Choisir le format" [ref=e303] [cursor=pointer]:
+          - option "1 g" [selected]
+          - option "4 g"
+          - option "10 g"
+          - option "20 g"
+          - option "50 g"
+          - option "100 g"
+        - generic [ref=e304]: 4,51 €/g
+      - generic [ref=e305]: 4,51 €
+      - button "Ajouter" [ref=e306] [cursor=pointer]:
+        - text: Ajouter
+        - img [ref=e307]
+  - contentinfo [ref=e310]:
+    - generic [ref=e311]:
+      - generic [ref=e312]:
+        - heading "CONTACT" [level=5] [ref=e313]
+        - list [ref=e314]:
+          - listitem [ref=e315]:
+            - link "06 70 73 89 02" [ref=e316] [cursor=pointer]:
+              - /url: tel:0670738902
+              - img [ref=e317]
+              - text: 06 70 73 89 02
+          - listitem [ref=e319]:
+            - link "cbdoo@cbdoo.shop" [ref=e320] [cursor=pointer]:
+              - /url: http://localhost:8080/produit/g13-haze/
+              - img [ref=e321]
+              - text: cbdoo@cbdoo.shop
+      - generic [ref=e323]:
+        - heading "CBDOO" [level=5] [ref=e324]
+        - list [ref=e325]:
+          - listitem [ref=e326]:
+            - generic [ref=e327] [cursor=pointer]: Qui sommes-nous
+          - listitem [ref=e328]:
+            - generic [ref=e329] [cursor=pointer]: Livraison
+          - listitem [ref=e330]:
+            - generic [ref=e331] [cursor=pointer]: Nos avis
+          - listitem [ref=e332]:
+            - generic [ref=e333] [cursor=pointer]: Parrainage
+          - listitem [ref=e334]:
+            - generic [ref=e335] [cursor=pointer]: FAQ
+      - generic [ref=e336]:
+        - heading "INFORMATIONS LÉGALES" [level=5] [ref=e337]
+        - list [ref=e338]:
+          - listitem [ref=e339]:
+            - generic [ref=e340] [cursor=pointer]: Conditions Générales de Vente
+          - listitem [ref=e341]:
+            - generic [ref=e342] [cursor=pointer]: Mentions légales
+          - listitem [ref=e343]:
+            - generic [ref=e344] [cursor=pointer]: Plan du site
+      - generic [ref=e345]:
+        - generic [ref=e346]:
+          - link "Facebook" [ref=e347] [cursor=pointer]:
+            - /url: https://www.facebook.com/localhost:8080/
+            - link "Facebook" [ref=e348]
+          - link "Instagram" [ref=e351] [cursor=pointer]:
+            - /url: https://www.instagram.com/Cbdoofr/
+            - link "Instagram" [ref=e352]
+        - generic [ref=e359]:
+          - link "Youtube" [ref=e360] [cursor=pointer]:
+            - /url: https://www.youtube.com/channel/UC9onUqp-f2cIIvlT0k7RyzA/videos
+            - link "Youtube" [ref=e361]
+          - link "X" [ref=e365] [cursor=pointer]:
+            - /url: https://twitter.com/cbdoo1
+            - link "X" [ref=e366]
+        - link "Telegram" [ref=e371] [cursor=pointer]:
+          - /url: https://t.me/CBDOO_FR
+          - link "Telegram" [ref=e372]
+      - img [ref=e377]
+    - paragraph [ref=e386]:
+      - text: Nos produits ne sont pas des médicaments.
+      - text: 🔞 Vente interdite aux moins de 18 ans
+    - paragraph [ref=e387]: © Copyright 2019-2026 GoElephant sp. z o.o. - Tous droits réservés
+  - img [ref=e390] [cursor=pointer]

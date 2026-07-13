@@ -1,0 +1,386 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - paragraph [ref=e4]:
+      - strong [ref=e5]: 🔥🔥🔥 -30% with code SUMMER30 🔥🔥🔥
+      - text: (excluding accessories)
+    - 'complementary "Language selected: English" [ref=e6]'
+  - generic [ref=e11]:
+    - link "Icon search" [ref=e12] [cursor=pointer]
+    - textbox "Search" [ref=e13]
+    - link "Icon close" [ref=e14] [cursor=pointer]
+  - banner [ref=e15]:
+    - generic [ref=e17]:
+      - link [ref=e19] [cursor=pointer]:
+        - /url: https://cbdoo.fr/en/
+        - img "CBDOO - Online CBD Store" [ref=e20]
+      - navigation [ref=e22]:
+        - list [ref=e23]:
+          - listitem [ref=e24]:
+            - link "CBD flowers" [ref=e25] [cursor=pointer]:
+              - /url: https://cbdoo.fr/en/produits-CBD/fleurs-de-cbd/
+          - listitem [ref=e26]:
+            - link "CBD RESINS" [ref=e27] [cursor=pointer]:
+              - /url: https://cbdoo.fr/en/produits-CBD/resines-cbd/
+          - listitem [ref=e28]:
+            - link "AAAA+" [ref=e29] [cursor=pointer]:
+              - /url: https://cbdoo.fr/en/produits-CBD/aaaa/
+          - listitem [ref=e30]:
+            - link "CBD HYDROPONICS" [ref=e31] [cursor=pointer]:
+              - /url: https://cbdoo.fr/en/produits-CBD/cbd-hydroponique/
+          - listitem [ref=e32]:
+            - link "TRIM CBD" [ref=e33] [cursor=pointer]:
+              - /url: https://cbdoo.fr/en/produits-CBD/trim-cbd/
+          - listitem [ref=e34]:
+            - link "CBD OILS" [ref=e35] [cursor=pointer]:
+              - /url: https://cbdoo.fr/en/produits-CBD/huiles-de-cbd/
+          - listitem [ref=e36]:
+            - link "CBD DERIVATIVES" [ref=e37] [cursor=pointer]:
+              - /url: https://cbdoo.fr/en/produits-CBD/derives-cbd/
+            - list:
+              - listitem:
+                - link "10-OH-HHC":
+                  - /url: https://cbdoo.fr/en/produits-CBD/derives-cbd/10-oh-hhc/
+              - listitem:
+                - link "CBDP":
+                  - /url: https://cbdoo.fr/en/produits-CBD/derives-cbd/cbdp/
+              - listitem:
+                - link "THM":
+                  - /url: https://cbdoo.fr/en/produits-CBD/derives-cbd/thm/
+              - listitem:
+                - link "THCN":
+                  - /url: https://cbdoo.fr/en/produits-CBD/derives-cbd/thcn/
+              - listitem:
+                - link "MCPN":
+                  - /url: https://cbdoo.fr/en/produits-CBD/derives-cbd/mcpn/
+              - listitem:
+                - link "THV":
+                  - /url: https://cbdoo.fr/en/produits-CBD/derives-cbd/thv/
+          - listitem [ref=e38]:
+            - link "CBD CONCENTRATES" [ref=e39] [cursor=pointer]:
+              - /url: https://cbdoo.fr/en/produits-CBD/concentres-cbd/
+          - listitem [ref=e40]:
+            - link "BOX CBD" [ref=e41] [cursor=pointer]:
+              - /url: https://cbdoo.fr/en/produits-CBD/box-decouverte/
+          - listitem [ref=e42]:
+            - link "CBD CLEARANCE SALE" [ref=e43] [cursor=pointer]:
+              - /url: https://cbdoo.fr/en/produits-CBD/cbd-destockage/
+          - listitem [ref=e44]:
+            - link "ACCESSORIES" [ref=e45] [cursor=pointer]:
+              - /url: https://cbdoo.fr/en/produits-CBD/accessoires/
+          - listitem [ref=e46]:
+            - link "CBD WELLNESS" [ref=e47] [cursor=pointer]:
+              - /url: https://cbdoo.fr/en/produits-CBD/bien-etre-cbd/
+            - list:
+              - listitem:
+                - link "CBD COSMETICS":
+                  - /url: https://cbdoo.fr/en/produits-CBD/bien-etre-cbd/cosmetiques-cbd/
+              - listitem:
+                - link "CBD CAPSULES":
+                  - /url: https://cbdoo.fr/en/produits-CBD/bien-etre-cbd/gelules-cbd/
+              - listitem:
+                - link "CBD NUTRITION":
+                  - /url: https://cbdoo.fr/en/produits-CBD/bien-etre-cbd/nutrition-cbd/
+          - listitem [ref=e48]:
+            - link "Blog" [ref=e49] [cursor=pointer]:
+              - /url: https://cbdoo.fr/en/blog-actualite-cbd/
+      - list [ref=e51]:
+        - listitem [ref=e52]:
+          - link [ref=e53] [cursor=pointer]
+        - listitem [ref=e56]:
+          - link [ref=e57] [cursor=pointer]
+          - list:
+            - listitem:
+              - link "Login":
+                - /url: https://cbdoo.fr/en/mon-compte/
+        - listitem [ref=e61]:
+          - generic [ref=e62]: "0"
+          - link [ref=e63] [cursor=pointer]
+          - list:
+            - listitem:
+              - generic:
+                - generic:
+                  - generic: 0 items
+                  - link "view cart":
+                    - /url: https://cbdoo.fr/en/cart/
+                - paragraph: Your basket is empty.
+  - generic [ref=e70]:
+    - generic [ref=e71]:
+      - link "Home 🌿" [ref=e72] [cursor=pointer]:
+        - /url: https://cbdoo.fr/en/
+      - text: ">"
+      - link "AAAA+" [ref=e73] [cursor=pointer]:
+        - /url: https://cbdoo.fr/en/produits-CBD/aaaa/
+      - text: "> WeNeed — TARMAC"
+    - generic [ref=e74]:
+      - generic [ref=e76]:
+        - generic [ref=e77]: 🔥 NEW ARRIVAL 🔥
+        - generic [ref=e81]:
+          - img "tarmac big bud cbd flower" [ref=e83]
+          - img "tarmac buds group" [ref=e85]
+        - generic [ref=e87]:
+          - button [ref=e88] [cursor=pointer]:
+            - img "tarmac big bud cbd flower" [ref=e89]
+          - button [ref=e90] [cursor=pointer]:
+            - img "tarmac buds group" [ref=e91]
+          - button [ref=e92] [cursor=pointer]
+      - generic [ref=e93]:
+        - generic [ref=e94]:
+          - heading "WeNeed — TARMAC" [level=1] [ref=e95]
+          - paragraph [ref=e97]:
+            - text: "Impossible to mistake it for any other:"
+            - strong [ref=e98]: Tarmac
+            - text: "stands out first and foremost with its deep purple hues, rarely seen at this level of intensity in a CBD flower. On the nose, a modern profile embraces the contrast: sweet fruit at the start, a full-bodied finish with hints of gasoline, true to its name. Grown indoors hydroponically under LEDs by WeNeed, it boasts a high terpene concentration and impeccable trim. For those who want a flower that makes a statement, both visually and aromatically."
+        - generic [ref=e99]:
+          - generic [ref=e100]:
+            - generic [ref=e105]: CBD
+            - emphasis [ref=e106]: 25,37 %
+          - generic [ref=e107]:
+            - generic [ref=e112]: THC
+            - emphasis [ref=e113]: < 0,2 %
+          - generic [ref=e114]:
+            - generic [ref=e119]: Culture
+            - emphasis [ref=e120]: Indoor hydro LED
+          - generic [ref=e121]:
+            - generic [ref=e127]: Genetic
+            - emphasis [ref=e128]: Indica
+          - generic [ref=e129]:
+            - generic [ref=e133]: Taste
+            - emphasis [ref=e134]: Fruity, sweet, gas
+        - generic [ref=e135]:
+          - generic [ref=e136]:
+            - generic [ref=e137]: Choose your format
+            - generic [ref=e140]:
+              - generic [ref=e141] [cursor=pointer]:
+                - radio "1G €9.90/g 9,90 €" [checked]
+                - generic [ref=e142]:
+                  - generic [ref=e143]: 1G
+                  - generic [ref=e144]: €9.90/g
+                - generic [ref=e145]: 9,90 €
+              - generic [ref=e147] [cursor=pointer]:
+                - radio "-14% 4G €8.50/g 39,60 € 34,00 €"
+                - generic [ref=e148]: "-14%"
+                - generic [ref=e149]:
+                  - generic [ref=e150]: 4G
+                  - generic [ref=e151]: €8.50/g
+                - generic [ref=e152]:
+                  - generic [ref=e153]: 39,60 €
+                  - generic [ref=e154]: 34,00 €
+              - generic [ref=e155] [cursor=pointer]:
+                - radio "-24% 10G €7.50/g 99,00 € 75,00 €"
+                - generic [ref=e156]: "-24%"
+                - generic [ref=e157]:
+                  - generic [ref=e158]: 10G
+                  - generic [ref=e159]: €7.50/g
+                - generic [ref=e160]:
+                  - generic [ref=e161]: 99,00 €
+                  - generic [ref=e162]: 75,00 €
+              - generic [ref=e163] [cursor=pointer]:
+                - radio "-29% 20G €7.00/g 198,00 € 140,00 €"
+                - generic [ref=e164]: "-29%"
+                - generic [ref=e165]:
+                  - generic [ref=e166]: 20G
+                  - generic [ref=e167]: €7.00/g
+                - generic [ref=e168]:
+                  - generic [ref=e169]: 198,00 €
+                  - generic [ref=e170]: 140,00 €
+              - generic [ref=e171] [cursor=pointer]:
+                - radio "-35% 50G €6.40/g 495,00 € 320,00 €"
+                - generic [ref=e172]: "-35%"
+                - generic [ref=e173]:
+                  - generic [ref=e174]: 50G
+                  - generic [ref=e175]: €6.40/g
+                - generic [ref=e176]:
+                  - generic [ref=e177]: 495,00 €
+                  - generic [ref=e178]: 320,00 €
+              - generic [ref=e179] [cursor=pointer]:
+                - radio "-40% 100G €5.90/g 990,00 € 590,00 €"
+                - generic [ref=e180]: "-40%"
+                - generic [ref=e181]:
+                  - generic [ref=e182]: 100G
+                  - generic [ref=e183]: €5.90/g
+                - generic [ref=e184]:
+                  - generic [ref=e185]: 990,00 €
+                  - generic [ref=e186]: 590,00 €
+          - button "Add to basket" [ref=e188] [cursor=pointer]
+          - generic [ref=e195]:
+            - generic [ref=e196]:
+              - generic [ref=e197]: ⏳
+              - strong [ref=e199]: FREE delivery on orders over €50.00
+            - generic [ref=e200]:
+              - generic [ref=e201]: ⚡
+              - generic [ref=e202]:
+                - text: Order now for delivery from
+                - strong [ref=e203]: Monday, July 13th
+                - text: .
+        - generic [ref=e205]:
+          - generic [ref=e206]: Secure payment
+          - generic [ref=e211]: A gift is included in every package.
+        - generic [ref=e217]:
+          - generic [ref=e221]:
+            - generic [ref=e222]: Samples offered
+            - generic [ref=e223]: In each order
+          - generic [ref=e224]:
+            - generic [ref=e230]:
+              - generic [ref=e231]: Delivery in 1 to 2 business days
+              - generic [ref=e232]: Shipped the same day if ordered before 2 PM
+            - generic [ref=e233]:
+              - img "Chronopost" [ref=e235]
+              - img "Colissimo" [ref=e237]
+              - img "GLS" [ref=e239]
+    - generic [ref=e240]:
+      - generic [ref=e241]:
+        - generic [ref=e242]:
+          - generic [ref=e243] [cursor=pointer]: Features
+          - generic [ref=e244] [cursor=pointer]: Description
+          - generic [ref=e245] [cursor=pointer]: Legality
+        - generic [ref=e247]:
+          - generic [ref=e248]:
+            - generic [ref=e249]:
+              - generic [ref=e250]: 🚫
+              - text: THC
+            - generic [ref=e251]: < 0,2 %
+          - generic [ref=e252]:
+            - generic [ref=e253]:
+              - generic [ref=e254]: 💚
+              - text: CBD
+            - generic [ref=e255]: 25.37%
+          - generic [ref=e256]:
+            - generic [ref=e257]: 👅
+            - generic [ref=e259]: Fruity, sweet, gassy
+            - text: taste
+          - generic [ref=e260]:
+            - generic [ref=e261]:
+              - generic [ref=e262]: 💨
+              - text: "Aromatic intensity:"
+            - generic [ref=e263]: Very strong
+          - generic [ref=e264]:
+            - generic [ref=e265]: 🏠
+            - generic [ref=e267]: Indoor hydroponic LED
+            - text: growing
+          - generic [ref=e268]:
+            - generic [ref=e269]: 🧬
+            - generic [ref=e271]: Indica
+            - text: Genetics
+          - generic [ref=e272]:
+            - generic [ref=e273]: ✂️
+            - generic [ref=e275]: Manual
+            - text: Manicure
+          - generic [ref=e276]:
+            - generic [ref=e277]:
+              - generic [ref=e278]: ⏳
+              - text: "Drying time:"
+            - generic [ref=e279]: 2 weeks
+          - generic [ref=e280]:
+            - generic [ref=e281]:
+              - generic [ref=e282]: 🫙
+              - text: Curing
+            - generic [ref=e283]: for 1 month
+          - generic [ref=e284]:
+            - generic [ref=e285]:
+              - generic [ref=e286]: 🥦
+              - text: "Head size:"
+            - generic [ref=e287]: Medium to large
+          - generic [ref=e288]:
+            - generic [ref=e289]: 🤚
+            - generic [ref=e291]: Dense, frosty
+            - text: texture
+          - generic [ref=e292]:
+            - generic [ref=e293]: 😌
+            - generic [ref=e295]: Powerful, relaxing
+            - text: effects
+      - generic [ref=e296]:
+        - generic [ref=e297]: Similar products
+        - generic [ref=e298]:
+          - link "god father og bud WENEED — GOD FATHER OG from € 5.9/g" [ref=e299] [cursor=pointer]:
+            - /url: https://cbdoo.fr/en/produit/weneed-god-father-og/
+            - img "god father og bud" [ref=e301]
+            - generic [ref=e302]: WENEED — GOD FATHER OG
+            - generic [ref=e303]: from € 5.9/g
+          - link "solero cream hydro WENEED — SOLERO CREAM from € 5.9/g" [ref=e316] [cursor=pointer]:
+            - /url: https://cbdoo.fr/en/produit/weneed-solero-cream/
+            - img "solero cream hydro" [ref=e318]
+            - generic [ref=e319]: WENEED — SOLERO CREAM
+            - generic [ref=e320]: from € 5.9/g
+          - link "WeNeed — Apple Sauce WENEED — APPLE SAUCE from € 5.9/g" [ref=e333] [cursor=pointer]:
+            - /url: https://cbdoo.fr/en/produit/weneed-apple-sauce/
+            - img "WeNeed — Apple Sauce" [ref=e335]
+            - generic [ref=e336]: WENEED — APPLE SAUCE
+            - generic [ref=e337]: from € 5.9/g
+          - link "Bangkok Blaze Big Bud WENEED — BANGKOK BLAZE from € 5.9/g" [ref=e350] [cursor=pointer]:
+            - /url: https://cbdoo.fr/en/produit/weneed-bangkok-blaze/
+            - img "Bangkok Blaze Big Bud" [ref=e352]
+            - generic [ref=e353]: WENEED — BANGKOK BLAZE
+            - generic [ref=e354]: from € 5.9/g
+    - generic [ref=e368]:
+      - generic [ref=e369]:
+        - img "tarmac big bud cbd flower" [ref=e370]
+        - generic [ref=e371]: WeNeed — TARMAC
+      - generic [ref=e373]:
+        - combobox "Choisir le format" [ref=e375] [cursor=pointer]:
+          - option "1G" [selected]
+          - option "4G"
+          - option "10G"
+          - option "20G"
+          - option "50G"
+          - option "100G"
+        - generic [ref=e376]:
+          - generic [ref=e377]: 9,90 €
+          - generic [ref=e378]: 9,90 €/g
+        - button "Ajouter au panier" [ref=e379] [cursor=pointer]:
+          - generic [ref=e380]: Add to basket
+  - contentinfo [ref=e387]:
+    - generic [ref=e388]:
+      - generic [ref=e389]:
+        - heading "CONTACT" [level=5] [ref=e390]
+        - list [ref=e391]:
+          - listitem [ref=e392]:
+            - link "06 70 73 89 02" [ref=e393] [cursor=pointer]:
+              - /url: tel:0670738902
+          - listitem [ref=e396]:
+            - link "cbdoo@cbdoo.shop" [ref=e397] [cursor=pointer]:
+              - /url: https://cbdoo.fr/en/produit/weneed-tarmac/
+      - generic [ref=e400]:
+        - heading "CBDOO" [level=5] [ref=e401]
+        - list [ref=e402]:
+          - listitem [ref=e403]:
+            - generic [ref=e404] [cursor=pointer]: Who we are
+          - listitem [ref=e405]:
+            - generic [ref=e406] [cursor=pointer]: Delivery
+          - listitem [ref=e407]:
+            - generic [ref=e408] [cursor=pointer]: Our reviews
+          - listitem [ref=e409]:
+            - generic [ref=e410] [cursor=pointer]: Sponsorship
+          - listitem [ref=e411]:
+            - generic [ref=e412] [cursor=pointer]: FAQ
+          - listitem [ref=e413]:
+            - generic [ref=e414] [cursor=pointer]: B2B
+      - generic [ref=e415]:
+        - heading "LEGAL INFORMATION" [level=5] [ref=e416]
+        - list [ref=e417]:
+          - listitem [ref=e418]:
+            - generic [ref=e419] [cursor=pointer]: Terms & Conditions
+          - listitem [ref=e420]:
+            - generic [ref=e421] [cursor=pointer]: Terms of use
+          - listitem [ref=e422]:
+            - generic [ref=e423] [cursor=pointer]: Site map
+      - generic [ref=e424]:
+        - generic [ref=e425]:
+          - link [ref=e426] [cursor=pointer]:
+            - /url: https://www.facebook.com/cbdoo.fr/
+            - link "Facebook" [ref=e427]
+          - link [ref=e430] [cursor=pointer]:
+            - /url: https://www.instagram.com/Cbdoofr/
+            - link "Instagram" [ref=e431]
+        - generic [ref=e438]:
+          - link [ref=e439] [cursor=pointer]:
+            - /url: https://www.youtube.com/channel/UC9onUqp-f2cIIvlT0k7RyzA/videos
+            - link "Youtube" [ref=e440]
+          - link [ref=e444] [cursor=pointer]:
+            - /url: https://twitter.com/cbdoo1
+            - link "X" [ref=e445]
+        - link [ref=e450] [cursor=pointer]:
+          - /url: https://t.me/CBDOO_FR
+          - link "Telegram" [ref=e451]
+    - paragraph [ref=e465]: Our products are not medicines.🔞 Sale forbidden to under 18s.
+    - paragraph [ref=e466]: © Copyright 2019-2026 GoElephant sp. z o.o. - All rights reserved
+  - generic [ref=e467]: CBDOO at your service

@@ -1,0 +1,602 @@
+- generic [active] [ref=f2e1]:
+  - generic [ref=f2e3]:
+    - paragraph [ref=f2e4]:
+      - strong [ref=f2e5]: 🔥🔥🔥 -20% avec le code SUMMER20 🔥🔥🔥
+      - text: (sauf accessoires)
+    - 'complementary "Language selected: French" [ref=f2e6]'
+  - generic [ref=f2e11]:
+    - link "Icone recherche" [ref=f2e12] [cursor=pointer]
+    - textbox "Chercher" [ref=f2e13]
+    - link "Icone fermer" [ref=f2e14] [cursor=pointer]
+  - banner [ref=f2e15]:
+    - generic [ref=f2e16]:
+      - generic [ref=f2e17]:
+        - link "CBDOO - Boutique CBD en ligne" [ref=f2e19] [cursor=pointer]:
+          - /url: https://cbdoo.fr/
+          - img "CBDOO - Boutique CBD en ligne" [ref=f2e20]
+        - navigation [ref=f2e22]:
+          - list [ref=f2e23]:
+            - listitem [ref=f2e24]:
+              - link "Fleurs de CBD" [ref=f2e25] [cursor=pointer]:
+                - /url: https://cbdoo.fr/produits-CBD/fleurs-de-cbd/
+            - listitem [ref=f2e26]:
+              - link "RÉSINES CBD" [ref=f2e27] [cursor=pointer]:
+                - /url: https://cbdoo.fr/produits-CBD/resines-cbd/
+            - listitem [ref=f2e28]:
+              - link "AAAA+" [ref=f2e29] [cursor=pointer]:
+                - /url: https://cbdoo.fr/produits-CBD/aaaa/
+            - listitem [ref=f2e30]:
+              - link "CBD HYDROPONIQUE" [ref=f2e31] [cursor=pointer]:
+                - /url: https://cbdoo.fr/produits-CBD/cbd-hydroponique/
+            - listitem [ref=f2e32]:
+              - link "TRIM CBD" [ref=f2e33] [cursor=pointer]:
+                - /url: https://cbdoo.fr/produits-CBD/trim-cbd/
+            - listitem [ref=f2e34]:
+              - link "HUILES CBD" [ref=f2e35] [cursor=pointer]:
+                - /url: https://cbdoo.fr/produits-CBD/huiles-de-cbd/
+            - listitem [ref=f2e36]:
+              - link "DÉRIVÉS CBD" [ref=f2e37] [cursor=pointer]:
+                - /url: https://cbdoo.fr/produits-CBD/derives-cbd/
+              - list:
+                - listitem:
+                  - link "10-OH-HHC":
+                    - /url: https://cbdoo.fr/produits-CBD/derives-cbd/10-oh-hhc/
+                - listitem:
+                  - link "CBDP":
+                    - /url: https://cbdoo.fr/produits-CBD/derives-cbd/cbdp/
+                - listitem:
+                  - link "THM":
+                    - /url: https://cbdoo.fr/produits-CBD/derives-cbd/thm/
+                - listitem:
+                  - link "THCN":
+                    - /url: https://cbdoo.fr/produits-CBD/derives-cbd/thcn/
+                - listitem:
+                  - link "MCPN":
+                    - /url: https://cbdoo.fr/produits-CBD/derives-cbd/mcpn/
+                - listitem:
+                  - link "THV":
+                    - /url: https://cbdoo.fr/produits-CBD/derives-cbd/thv/
+            - listitem [ref=f2e38]:
+              - link "CONCENTRÉS CBD" [ref=f2e39] [cursor=pointer]:
+                - /url: https://cbdoo.fr/produits-CBD/concentres-cbd/
+            - listitem [ref=f2e40]:
+              - link "BOX CBD" [ref=f2e41] [cursor=pointer]:
+                - /url: https://cbdoo.fr/produits-CBD/box-decouverte/
+            - listitem [ref=f2e42]:
+              - link "DÉSTOCKAGE CBD" [ref=f2e43] [cursor=pointer]:
+                - /url: https://cbdoo.fr/produits-CBD/cbd-destockage/
+            - listitem [ref=f2e44]:
+              - link "ACCESSOIRES" [ref=f2e45] [cursor=pointer]:
+                - /url: https://cbdoo.fr/produits-CBD/accessoires/
+            - listitem [ref=f2e46]:
+              - link "BIEN-ÊTRE CBD" [ref=f2e47] [cursor=pointer]:
+                - /url: https://cbdoo.fr/produits-CBD/bien-etre-cbd/
+              - list:
+                - listitem:
+                  - link "COSMÉTIQUES CBD":
+                    - /url: https://cbdoo.fr/produits-CBD/bien-etre-cbd/cosmetiques-cbd/
+                - listitem:
+                  - link "GÉLULES CBD":
+                    - /url: https://cbdoo.fr/produits-CBD/bien-etre-cbd/gelules-cbd/
+                - listitem:
+                  - link "NUTRITION CBD":
+                    - /url: https://cbdoo.fr/produits-CBD/bien-etre-cbd/nutrition-cbd/
+            - listitem [ref=f2e48]:
+              - link "Blog" [ref=f2e49] [cursor=pointer]:
+                - /url: https://cbdoo.fr/blog-actualite-cbd/
+        - list [ref=f2e51]:
+          - listitem [ref=f2e52]:
+            - link [ref=f2e53] [cursor=pointer]
+          - listitem [ref=f2e56]:
+            - link [ref=f2e57] [cursor=pointer]
+            - list:
+              - listitem:
+                - link "Se connecter":
+                  - /url: https://cbdoo.fr/mon-compte/
+          - listitem [ref=f2e61]:
+            - generic [ref=f2e62]: "0"
+            - link [ref=f2e63] [cursor=pointer]
+            - list:
+              - listitem:
+                - generic:
+                  - generic:
+                    - generic: 0 article
+                    - link "voir panier":
+                      - /url: https://cbdoo.fr/cart/
+                  - paragraph: Votre panier est vide.
+      - generic [ref=f2e70]:
+        - text: Une question ?
+        - link "06 70 73 89 02" [ref=f2e71] [cursor=pointer]:
+          - /url: tel:+33670738902
+    - generic [ref=f2e72]:
+      - text: Une question ?
+      - link "06 70 73 89 02" [ref=f2e73] [cursor=pointer]:
+        - /url: tel:+33670738902
+  - main [ref=f2e74]:
+    - generic [ref=f2e76]:
+      - generic [ref=f2e77]:
+        - article [ref=f2e78]:
+          - generic [ref=f2e79]:
+            - 'heading "Cosmétique CBD : effets prouvés, bienfaits sur la peau, comment bien choisir" [level=1] [ref=f2e80]'
+            - navigation "Breadcrumb" [ref=f2e81]:
+              - list [ref=f2e82]:
+                - link "Accueil 🌿" [ref=f2e83] [cursor=pointer]:
+                  - /url: https://cbdoo.fr/
+                - text: ">"
+                - link "Blog sur le CBD" [ref=f2e84] [cursor=pointer]:
+                  - /url: https://cbdoo.fr/blog-actualite-cbd/
+                - text: "> Cosmétique CBD : effets prouvés, bienfaits sur la peau, comment bien choisir"
+          - img "gamme de produit cosmétique CBD" [ref=f2e86]
+          - generic [ref=f2e87]:
+            - generic [ref=f2e88]: Temps de lecture ⌛ 5 min
+            - generic [ref=f2e89]:
+              - paragraph [ref=f2e90]: "Sommaire :"
+              - list [ref=f2e91]:
+                - listitem [ref=f2e92]:
+                  - 'link "Cosmétique au CBD : est-ce que ça agit vraiment sur la peau ?" [ref=f2e93] [cursor=pointer]':
+                    - /url: "#cosmetique-au-cbd-est-ce-que-ca-agit-vraiment-sur-la-peau"
+                - listitem [ref=f2e94]:
+                  - link "Les 4 effets bénéfiques prouvés du CBD en application cutanée :" [ref=f2e95] [cursor=pointer]:
+                    - /url: "#les-4-effets-benefiques-prouves-du-cbd-en-application-cutanee"
+                - listitem [ref=f2e96]:
+                  - link "Les différents formats de cosmétiques CBD" [ref=f2e97] [cursor=pointer]:
+                    - /url: "#les-differents-formats-de-cosmetiques-cbd"
+                - listitem [ref=f2e98]:
+                  - link "Quels sont les critères pour bien choisir son cosmétique CBD ?" [ref=f2e99] [cursor=pointer]:
+                    - /url: "#quels-sont-les-criteres-pour-bien-choisir-son-cosmetique-cbd"
+                - listitem [ref=f2e100]:
+                  - link "Comment utiliser les produits topiques au CBD" [ref=f2e101] [cursor=pointer]:
+                    - /url: "#comment-utiliser-les-produits-topiques-au-cbd"
+                - listitem [ref=f2e102]:
+                  - 'link "Cosmétique CBD : est-ce légal en France en 2026 ?" [ref=f2e103] [cursor=pointer]':
+                    - /url: "#cosmetique-cbd-est-ce-legal-en-france-en-2026"
+                - listitem [ref=f2e104]:
+                  - link "Conclusion" [ref=f2e105] [cursor=pointer]:
+                    - /url: "#conclusion"
+          - generic [ref=f2e106]:
+            - paragraph [ref=f2e107]:
+              - text: Le cannabidiol s’est déjà invité dans une longue liste de produits, mais saviez-vous qu’il est aussi disponible dans les produits pour la peau ? Crèmes, baumes, sérums, huiles visage,
+              - strong [ref=f2e108]: les produits cosmétiques au CBD cartonnent
+              - text: ", et ce n’est pas un hasard. Avec"
+              - link "l’interdiction des édibles CBD prévue en mai 2026" [ref=f2e109] [cursor=pointer]:
+                - /url: https://cbdoo.fr/interdiction-edible-france/
+              - text: ", de plus en plus de consommateurs se tournent vers les applications topiques, qui restent parfaitement légales et offrent des bénéfices ciblés sur la peau."
+            - paragraph [ref=f2e110]:
+              - strong [ref=f2e111]: Les produits pour la peau au CBD
+              - text: vous intéressent ? Mais vous vous demandez si ça fonctionne réellement ? Comment ça fonctionne et quel est le bon produit pour vous ? Dans cet article, on répond à toutes ces questions et bien d’autres encore !
+            - paragraph [ref=f2e112]
+            - paragraph [ref=f2e113]:
+              - link "Nos cosmétiques CBD" [ref=f2e114] [cursor=pointer]:
+                - /url: https://cbdoo.fr/produits-CBD/bien-etre-cbd/
+            - paragraph [ref=f2e115]
+            - paragraph [ref=f2e116]
+            - 'heading "Cosmétique au CBD : est-ce que ça agit vraiment sur la peau ?" [level=2] [ref=f2e117]'
+            - paragraph [ref=f2e118]:
+              - text: La réponse courte est oui, clairement, et ce n’est pas seulement une affirmation marketing mais bel et bien une réponse scientifiquement documentée. En effet, au début des années 2000, on a découvert que
+              - strong [ref=f2e119]: la peau possédait son propre système endocannabinoïde !
+            - paragraph [ref=f2e120]: "Ce réseau de récepteurs cutanés, composé des mêmes récepteurs CB1, CB2, TRPV1, PPAR-γ… que le réseau interne, est présent dans les kératinocytes, les sébocytes, les follicules pileux et même les cellules immunitaires de la peau. Et comme le système interne, le système cutané joue un rôle clé dans la régulation de l’inflammation, mais pas que : il joue un rôle dans la duplication des cellules, dans la production de sébum et dans la réponse aux agressions extérieures."
+            - paragraph [ref=f2e121]:
+              - text: Ce que montre la première étude exhaustive sur le sujet, réalisée en 2009 et publiée dans
+              - emphasis [ref=f2e122]: Trends in Pharmacological Sciences (1)
+              - text: ", c’est qu’en appliquant du CBD directement sur la peau, on active ce système localement, sans passer par la circulation sanguine générale."
+            - paragraph [ref=f2e123]:
+              - text: En clair,
+              - strong [ref=f2e124]: les produits topiques au CBD ont une action protectrice, régulatrice et anti-inflammatoire,
+              - text: sans effet psychoactif, et aucun risque de test salivaire positif.
+            - heading "Les 4 effets bénéfiques prouvés du CBD en application cutanée :" [level=2] [ref=f2e125]
+            - heading "Régulation du sébum et lutte contre l’acné" [level=3] [ref=f2e126]
+            - paragraph [ref=f2e127]:
+              - text: C’est l’un des bénéfices sur la peau les plus intéressants et les plus étudiés. Plusieurs études, comme celle publiée en 2014 dans le
+              - emphasis [ref=f2e128]: Journal of Clinical Investigation (2)
+              - text: ", ont démontré que"
+              - strong [ref=f2e129]: le cannabidiol avait sur la peau un effet sébostatique et anti-inflammatoire
+              - text: ": il réduit la production de sébum et réduit les irritations, donc moins de boutons et de rougeurs."
+            - paragraph [ref=f2e130]:
+              - text: "Il est particulièrement intéressant pour les peaux grasses à tendance acnéique. Pour aller plus loin sur le sujet, consultez notre article dédié :"
+              - link "Se débarrasser de l’acné grâce au CBD" [ref=f2e131] [cursor=pointer]:
+                - /url: https://cbdoo.fr/se-debarrasser-de-lacne-grace-au-cbd/
+              - text: .
+            - paragraph [ref=f2e132]:
+              - img "femme qui se met de pommade CBD sur le visage" [ref=f2e133]
+            - heading "Apaisement des inflammations cutanées (eczéma, psoriasis, rosacée)" [level=3] [ref=f2e134]
+            - paragraph [ref=f2e135]:
+              - text: Dans une étude publiée en 2019 dans
+              - emphasis [ref=f2e136]: Clinical Therapeutics (3)
+              - text: ", une équipe de chercheurs a étudié les effets d’une pommade enrichie au CBD pendant 3 mois sur des patients souffrant de psoriasis, dermatite atopique et cicatrices résultantes. Ils ont pu constater une"
+              - strong [ref=f2e137]: amélioration significative de l’hydratation, de l’élasticité et une réduction des démangeaisons et de l’inflammation
+              - text: ", et tout ça sans effets secondaires notables."
+            - paragraph [ref=f2e138]:
+              - text: "Si vous êtes aussi sujet à l’eczéma ou au psoriasis, accédez à notre article complet :"
+              - link "Le CBD contre l’eczéma et le psoriasis." [ref=f2e139] [cursor=pointer]:
+                - /url: https://cbdoo.fr/le-cbd-contre-leczema-et-le-psoriasis/
+            - heading "Effet antioxydant et anti-âge" [level=3] [ref=f2e140]
+            - paragraph [ref=f2e141]:
+              - text: Un autre sujet phare de la cosmétique, les crèmes anti-âge. Une étude publiée en 2020 dans
+              - emphasis [ref=f2e142]: Redox Biology (4)
+              - text: a mis en évidence l’action du CBD comme activateur du système Nrf2, un système antioxydant naturel du corps qui protège les cellules contre le stress oxydatif. Appliqués régulièrement, certains produits
+              - strong [ref=f2e143]: topiques contenant du cannabidiol aident à neutraliser les radicaux libres
+              - text: responsables des rides, des taches et de la perte d’élasticité. C’est l’une des raisons pour lesquelles on trouve de plus en plus de sérums anti-âge au CBD dans les pharmacies et parapharmacies.
+            - heading "Soulagement de la douleur et des inflammations musculaires" [level=3] [ref=f2e144]
+            - paragraph [ref=f2e145]:
+              - text: Une autre étude, publiée dans l’
+              - emphasis [ref=f2e146]: European Journal of Pain
+              - text: "en 2016 (5), a démontré qu’une application cutanée du CBD pouvait permettre de réduire l’inflammation et les effets associés, notamment lorsqu’elle résulte de l’arthrite ou des inflammations des articulations. Une bonne nouvelle pour ceux qui seraient déçus par l’interdiction des huiles et des gélules :"
+              - strong [ref=f2e147]: l’action anti-inflammatoire du CBD sur les muscles et les articulations peut également être obtenue par les pommades
+              - text: .
+            - paragraph [ref=f2e148]
+            - paragraph
+            - generic [ref=f2e150]:
+              - listitem [ref=f2e151]:
+                - 'link "🔥 -10% 🔥 Crème visage jour nuit à base de chanvre BIEN-ÊTRE CBD CRÈME CBD VISAGE JOUR/NUIT Le prix initial était : 19,99 €. Le prix actuel est : 17,99 €." [ref=f2e152] [cursor=pointer]':
+                  - /url: https://cbdoo.fr/produit/creme-cbd-visage-jour-nuit/
+                  - generic [ref=f2e153]: 🔥 -10% 🔥
+                  - img "Crème visage jour nuit à base de chanvre" [ref=f2e155]
+                  - generic [ref=f2e156]:
+                    - generic [ref=f2e157]: BIEN-ÊTRE CBD
+                    - heading "CRÈME CBD VISAGE JOUR/NUIT" [level=3] [ref=f2e158]
+                    - generic [ref=f2e160]:
+                      - deletion [ref=f2e161]:
+                        - generic [ref=f2e163]: 19,99 €
+                      - generic [ref=f2e164]: "Le prix initial était : 19,99 €."
+                      - insertion [ref=f2e165]:
+                        - generic [ref=f2e167]: 17,99 €
+                      - generic [ref=f2e168]: "Le prix actuel est : 17,99 €."
+                - link [ref=f2e170] [cursor=pointer]
+              - listitem [ref=f2e177]:
+                - 'link "🔥 -10% 🔥 Savon au chanvre BIEN-ÊTRE CBD SAVON AU CHANVRE Note 5.00 sur 5 (1 avis) Le prix initial était : 14,99 €. Le prix actuel est : 13,49 €." [ref=f2e178] [cursor=pointer]':
+                  - /url: https://cbdoo.fr/produit/savon-au-chanvre/
+                  - generic [ref=f2e179]: 🔥 -10% 🔥
+                  - img "Savon au chanvre" [ref=f2e181]
+                  - generic [ref=f2e182]:
+                    - generic [ref=f2e183]: BIEN-ÊTRE CBD
+                    - heading "SAVON AU CHANVRE" [level=3] [ref=f2e184]
+                    - generic [ref=f2e185]:
+                      - generic [ref=f2e186]:
+                        - img "Note 5.00 sur 5"
+                      - generic [ref=f2e188]: (1 avis)
+                    - generic [ref=f2e190]:
+                      - deletion [ref=f2e191]:
+                        - generic [ref=f2e193]: 14,99 €
+                      - generic [ref=f2e194]: "Le prix initial était : 14,99 €."
+                      - insertion [ref=f2e195]:
+                        - generic [ref=f2e197]: 13,49 €
+                      - generic [ref=f2e198]: "Le prix actuel est : 13,49 €."
+                - link [ref=f2e200] [cursor=pointer]
+            - heading "Les différents formats de cosmétiques CBD" [level=2] [ref=f2e207]
+            - paragraph [ref=f2e208]:
+              - text: Il existe
+              - strong [ref=f2e209]: plusieurs types de produits cosmétiques au CBD,
+              - text: "parce que tous n’ont pas les mêmes objectifs ni les mêmes propriétés. Voici un tableau récapitulatif pour trouver rapidement le type de produit le plus adapté pour vous :"
+            - table [ref=f2e210]:
+              - rowgroup [ref=f2e211]:
+                - row "Format Indication principale Texture Zone d’application" [ref=f2e212]:
+                  - cell "Format" [ref=f2e213]:
+                    - strong [ref=f2e214]: Format
+                  - cell "Indication principale" [ref=f2e215]:
+                    - strong [ref=f2e216]: Indication principale
+                  - cell "Texture" [ref=f2e217]:
+                    - strong [ref=f2e218]: Texture
+                  - cell "Zone d’application" [ref=f2e219]:
+                    - strong [ref=f2e220]: Zone d’application
+              - rowgroup [ref=f2e221]:
+                - row "Crème CBD Hydratation quotidienne, peaux sensibles Légère, fondante Visage, corps" [ref=f2e222]:
+                  - cell "Crème CBD" [ref=f2e223]
+                  - cell "Hydratation quotidienne, peaux sensibles" [ref=f2e224]
+                  - cell "Légère, fondante" [ref=f2e225]
+                  - cell "Visage, corps" [ref=f2e226]
+                - row "Baume CBD Douleurs musculaires, articulaires, eczéma Riche, beurrée Zones ciblées" [ref=f2e227]:
+                  - cell "Baume CBD" [ref=f2e228]
+                  - cell "Douleurs musculaires, articulaires, eczéma" [ref=f2e229]
+                  - cell "Riche, beurrée" [ref=f2e230]
+                  - cell "Zones ciblées" [ref=f2e231]
+                - row "Sérum CBD Anti-âge, anti-rides, éclat Fluide, pénétration rapide Visage, contour des yeux" [ref=f2e232]:
+                  - cell "Sérum CBD" [ref=f2e233]
+                  - cell "Anti-âge, anti-rides, éclat" [ref=f2e234]
+                  - cell "Fluide, pénétration rapide" [ref=f2e235]
+                  - cell "Visage, contour des yeux" [ref=f2e236]
+                - row "Huile visage CBD Nutrition profonde, peaux sèches/matures Huileuse Visage le soir" [ref=f2e237]:
+                  - cell "Huile visage CBD" [ref=f2e238]
+                  - cell "Nutrition profonde, peaux sèches/matures" [ref=f2e239]
+                  - cell "Huileuse" [ref=f2e240]
+                  - cell "Visage le soir" [ref=f2e241]
+                - row "Roll-on CBD Tensions ponctuelles (cou, tempes) Liquide Application précise" [ref=f2e242]:
+                  - cell "Roll-on CBD" [ref=f2e243]
+                  - cell "Tensions ponctuelles (cou, tempes)" [ref=f2e244]
+                  - cell "Liquide" [ref=f2e245]
+                  - cell "Application précise" [ref=f2e246]
+                - row "Savon / gel douche CBD Routine quotidienne, peaux à problèmes Mousse Corps complet" [ref=f2e247]:
+                  - cell "Savon / gel douche CBD" [ref=f2e248]
+                  - cell "Routine quotidienne, peaux à problèmes" [ref=f2e249]
+                  - cell "Mousse" [ref=f2e250]
+                  - cell "Corps complet" [ref=f2e251]
+            - heading "Quels sont les critères pour bien choisir son cosmétique CBD ?" [level=2] [ref=f2e252]
+            - list [ref=f2e253]:
+              - listitem [ref=f2e254]:
+                - strong [ref=f2e255]: La concentration
+                - text: ": affichée en milligrammes, celle-ci doit être mise en rapport avec la contenance totale du flacon, selon…"
+              - listitem [ref=f2e256]:
+                - strong [ref=f2e257]: Le spectre complet
+                - text: ": grâce à l’effet d’entourage, un produit contenant moins de CBD mais avec un spectre complet est toujours meilleur que l’inverse, un produit contenant beaucoup de CBD mais aucun autre cannabinoïde."
+              - listitem [ref=f2e258]:
+                - strong [ref=f2e259]: Une composition bio
+                - text: ": comme tout autre produit cosmétique, il vaut toujours mieux privilégier un produit sans alcool, sans parabènes ni produits pétrochimiques. Les formules vegan et bio sont toujours à privilégier."
+            - heading "Comment utiliser les produits topiques au CBD" [level=2] [ref=f2e260]
+            - paragraph [ref=f2e261]:
+              - text: Le CBD topique fonctionne par cumul. Une application unique ne fera souvent pas grand-chose. On considère que les effets se font sentir
+              - strong [ref=f2e262]: en 4 à 6 semaines lorsqu’ils sont intégrés dans une routine régulière
+              - text: .
+            - paragraph [ref=f2e263]: Pour plus de détails sur la récurrence et le meilleur moment pour l’utilisation de chaque produit, référez-vous toujours aux instructions données par le fabricant.
+            - paragraph [ref=f2e264]: Le sérum CBD, la crème hydratante CBD et l’huile visage CBD sont en général utilisés en petite dose matin et soir.
+            - paragraph [ref=f2e265]: Les baumes s’appliquent directement sur la zone douloureuse ou enflammée.
+            - paragraph [ref=f2e266]:
+              - img "un homme qui se met de la pommade CBD contre l'arthrose" [ref=f2e267]
+            - 'heading "Cosmétique CBD : est-ce légal en France en 2026 ?" [level=2] [ref=f2e268]'
+            - paragraph [ref=f2e269]: Oui, et c’est même l’un des rares formats du CBD qui n’est touché par aucune restriction. La cosmétique CBD est encadrée par le règlement européen sur les cosmétiques (CE n°1223/2009) et le portail CPNP (Cosmetic Products Notification Portal).
+            - paragraph [ref=f2e270]:
+              - strong [ref=f2e271]: Tant que le produit respecte le seuil de THC inférieur à 0,3
+              - text: "% et qu’il est notifié au CPNP, il est parfaitement légal à la vente et à l’usage."
+            - heading "Conclusion" [level=2] [ref=f2e272]
+            - paragraph [ref=f2e273]:
+              - strong [ref=f2e274]: La cosmétique CBD n’est pas un effet de mode
+              - text: ": c’est une catégorie en pleine maturation, soutenue par une littérature scientifique de plus en plus solide. Avec l’interdiction des édibles, elle s’impose comme l’alternative la plus sûre, légale et durable pour profiter des bienfaits du CBD au quotidien."
+            - paragraph [ref=f2e275]: Découvrez une sélection de crèmes, baumes, sérums et huiles visage CBD soigneusement choisis, rigoureusement testés et notés 9,7/10 par nos clients, rendez-vous sur notre catégorie cosmétique CBD. Et comme toujours chez CBDOO, livraison offerte dès 50 € et un petit cadeau dans chaque commande 🎁
+            - paragraph [ref=f2e276]: À très vite !
+            - paragraph [ref=f2e277]
+            - heading "Sources :" [level=5] [ref=f2e278]
+            - list [ref=f2e279]:
+              - listitem [ref=f2e280]: "The endocannabinoid system of the skin in health and disease: novel perspectives and therapeutic opportunities : https://pubmed.ncbi.nlm.nih.gov/19608284/"
+              - listitem [ref=f2e281]: "Cannabidiol exerts sebostatic and antiinflammatory effects on human sebocytes : https://www.jci.org/articles/view/64628"
+              - listitem [ref=f2e282]: "A therapeutic effect of cbd-enriched ointment in inflammatory skin diseases and cutaneous scars : https://pubmed.ncbi.nlm.nih.gov/30993303/"
+              - listitem [ref=f2e283]: "Cannabidiol induces antioxidant pathways in keratinocytes by targeting BACH1 : https://pubmed.ncbi.nlm.nih.gov/31518892/"
+              - listitem [ref=f2e284]: Transdermal cannabidiol reduces inflammation and pain-related behaviours in a rat model of arthritis https://pubmed.ncbi.nlm.nih.gov/26517407/
+        - complementary [ref=f2e285]:
+          - generic [ref=f2e286]:
+            - generic [ref=f2e287]:
+              - heading "Articles récents" [level=3] [ref=f2e288]
+              - generic [ref=f2e289]:
+                - article [ref=f2e290]:
+                  - 'link "weeneed-bannière best cbd WeNeed x CBDOO : les fleurs CBD les plus primées d''Europe bientôt disponibles chez nous 18 juin 2026" [ref=f2e291] [cursor=pointer]':
+                    - /url: https://cbdoo.fr/weneed-x-cbdoo/
+                    - img "weeneed-bannière best cbd" [ref=f2e292]
+                    - generic [ref=f2e294]:
+                      - 'heading "WeNeed x CBDOO : les fleurs CBD les plus primées d''Europe bientôt disponibles chez nous" [level=3] [ref=f2e295]'
+                      - time [ref=f2e296]: 18 juin 2026
+                - article [ref=f2e297]:
+                  - 'link "gamme de produit cosmétique CBD Cosmétique CBD : effets prouvés, bienfaits sur la peau, comment bien choisir 20 mai 2026" [ref=f2e298] [cursor=pointer]':
+                    - /url: https://cbdoo.fr/cosmetique-cbd/
+                    - img "gamme de produit cosmétique CBD" [ref=f2e299]
+                    - generic [ref=f2e301]:
+                      - 'heading "Cosmétique CBD : effets prouvés, bienfaits sur la peau, comment bien choisir" [level=3] [ref=f2e302]'
+                      - time [ref=f2e303]: 20 mai 2026
+                - article [ref=f2e304]:
+                  - 'link "huiles, gummies, tisanes interdites en france Gummies, cookies, huiles, gélules CBD : la fin des édibles programmée en mai ? 11 mai 2026" [ref=f2e305] [cursor=pointer]':
+                    - /url: https://cbdoo.fr/interdiction-edible-france/
+                    - img "huiles, gummies, tisanes interdites en france" [ref=f2e306]
+                    - generic [ref=f2e308]:
+                      - 'heading "Gummies, cookies, huiles, gélules CBD : la fin des édibles programmée en mai ?" [level=3] [ref=f2e309]'
+                      - time [ref=f2e310]: 11 mai 2026
+            - generic [ref=f2e311]:
+              - heading "Actualités CBD" [level=3] [ref=f2e312]
+              - generic [ref=f2e313]:
+                - article [ref=f2e314]:
+                  - link "cbd et yoga" [ref=f2e315] [cursor=pointer]:
+                    - /url: https://cbdoo.fr/cbd-et-yoga-une-action-combinee-pour-trouver-lapaisement/
+                    - img "cbd et yoga" [ref=f2e316]
+                  - 'link "CBD et Yoga : une action combinée pour trouver l’apaisement" [ref=f2e317] [cursor=pointer]':
+                    - /url: https://cbdoo.fr/cbd-et-yoga-une-action-combinee-pour-trouver-lapaisement/
+                - article [ref=f2e318]:
+                  - link "plants de THC-jd" [ref=f2e319] [cursor=pointer]:
+                    - /url: https://cbdoo.fr/thc-jd-quelle-est-cette-nouvelle-molecule-disponible-sur-le-marche/
+                    - img "plants de THC-jd" [ref=f2e320]
+                  - 'link "THC-JD : quelle est cette nouvelle molécule ?" [ref=f2e321] [cursor=pointer]':
+                    - /url: https://cbdoo.fr/thc-jd-quelle-est-cette-nouvelle-molecule-disponible-sur-le-marche/
+                - article [ref=f2e322]:
+                  - link "Liste des cannabinoide présent dans le THM et les molécules associées" [ref=f2e323] [cursor=pointer]:
+                    - /url: https://cbdoo.fr/cbg-cbn-cbc-cbdp-decouvrez-les-composes-du-thm/
+                    - img "Liste des cannabinoide présent dans le THM et les molécules associées" [ref=f2e324]
+                  - link "CBG, CBN, CBC, CBDP découvrez les composés du THM" [ref=f2e325] [cursor=pointer]:
+                    - /url: https://cbdoo.fr/cbg-cbn-cbc-cbdp-decouvrez-les-composes-du-thm/
+                - article [ref=f2e326]:
+                  - link "localisation cannabis sur une carte" [ref=f2e327] [cursor=pointer]:
+                    - /url: https://cbdoo.fr/ou-trouver-beuh/
+                    - img "localisation cannabis sur une carte" [ref=f2e328]
+                  - link "Où trouver de la beuh ?" [ref=f2e329] [cursor=pointer]:
+                    - /url: https://cbdoo.fr/ou-trouver-beuh/
+                - article [ref=f2e330]:
+                  - link "Fleurs de cannabis couverte de terpène" [ref=f2e331] [cursor=pointer]:
+                    - /url: https://cbdoo.fr/qu-est-ce-que-les-terpenes/
+                    - img "Fleurs de cannabis couverte de terpène" [ref=f2e332]
+                  - link "Qu’est-ce que les terpènes ?" [ref=f2e333] [cursor=pointer]:
+                    - /url: https://cbdoo.fr/qu-est-ce-que-les-terpenes/
+            - generic [ref=f2e334]:
+              - heading "Catégories" [level=3] [ref=f2e335]
+              - list [ref=f2e336]:
+                - listitem [ref=f2e337]:
+                  - link "Actualités" [ref=f2e338] [cursor=pointer]:
+                    - /url: https://cbdoo.fr/blog-actualite-cbd/?category=articles-dactualite
+                - listitem [ref=f2e339]:
+                  - link "Articles pour comprendre" [ref=f2e340] [cursor=pointer]:
+                    - /url: https://cbdoo.fr/blog-actualite-cbd/?category=articles-pour-comprendre
+                - listitem [ref=f2e341]:
+                  - link "Consommation du CBD" [ref=f2e342] [cursor=pointer]:
+                    - /url: https://cbdoo.fr/blog-actualite-cbd/?category=consommation-du-cbd
+                - listitem [ref=f2e343]:
+                  - link "Dictionnaire et définition CBD" [ref=f2e344] [cursor=pointer]:
+                    - /url: https://cbdoo.fr/blog-actualite-cbd/?category=dictionnaire-et-definition-cbd
+                - listitem [ref=f2e345]:
+                  - link "Histoire & variétés du CBD" [ref=f2e346] [cursor=pointer]:
+                    - /url: https://cbdoo.fr/blog-actualite-cbd/?category=histoire-varietes-du-cbd
+                - listitem [ref=f2e347]:
+                  - link "Législation du CBD" [ref=f2e348] [cursor=pointer]:
+                    - /url: https://cbdoo.fr/blog-actualite-cbd/?category=definitions-legislation-cbd
+                - listitem [ref=f2e349]:
+                  - link "Les effets du CBD" [ref=f2e350] [cursor=pointer]:
+                    - /url: https://cbdoo.fr/blog-actualite-cbd/?category=les-effets-du-cbd
+                - listitem [ref=f2e351]:
+                  - link "Nouveaux cannabinoïdes" [ref=f2e352] [cursor=pointer]:
+                    - /url: https://cbdoo.fr/blog-actualite-cbd/?category=nouveaux-cannabinoides
+                - listitem [ref=f2e353]:
+                  - link "Santé et bien-être" [ref=f2e354] [cursor=pointer]:
+                    - /url: https://cbdoo.fr/blog-actualite-cbd/?category=sante-bien-etre
+      - generic [ref=f2e355]:
+        - heading "Nos Produits CBD" [level=2] [ref=f2e356]
+        - list [ref=f2e357]:
+          - listitem [ref=f2e358]:
+            - 'link "🔥 -10% 🔥 CRÈME DE DOUHCE AU CHANVRE BIEN-ÊTRE CBD CREME DE DOUCHE A L’HUILE DE CHANVRE Le prix initial était : 10,99 €. Le prix actuel est : 9,89 €." [ref=f2e359] [cursor=pointer]':
+              - /url: https://cbdoo.fr/produit/creme-de-douche-a-lhuile-de-chanvre/
+              - generic [ref=f2e360]: 🔥 -10% 🔥
+              - img "CRÈME DE DOUHCE AU CHANVRE" [ref=f2e362]
+              - generic [ref=f2e363]:
+                - generic [ref=f2e364]: BIEN-ÊTRE CBD
+                - heading "CREME DE DOUCHE A L’HUILE DE CHANVRE" [level=3] [ref=f2e365]
+                - generic [ref=f2e367]:
+                  - deletion [ref=f2e368]:
+                    - generic [ref=f2e370]: 10,99 €
+                  - generic [ref=f2e371]: "Le prix initial était : 10,99 €."
+                  - insertion [ref=f2e372]:
+                    - generic [ref=f2e374]: 9,89 €
+                  - generic [ref=f2e375]: "Le prix actuel est : 9,89 €."
+            - link [ref=f2e377] [cursor=pointer]
+          - listitem [ref=f2e384]:
+            - 'link "🔥 -10% 🔥 Shampoing chanvre BIEN-ÊTRE CBD SHAMPOING NOURRISSANT AU CHANVRE Le prix initial était : 19,99 €. Le prix actuel est : 17,99 €." [ref=f2e385] [cursor=pointer]':
+              - /url: https://cbdoo.fr/produit/shampoing-nourrissant-au-chanvre/
+              - generic [ref=f2e386]: 🔥 -10% 🔥
+              - img "Shampoing chanvre" [ref=f2e388]
+              - generic [ref=f2e389]:
+                - generic [ref=f2e390]: BIEN-ÊTRE CBD
+                - heading "SHAMPOING NOURRISSANT AU CHANVRE" [level=3] [ref=f2e391]
+                - generic [ref=f2e393]:
+                  - deletion [ref=f2e394]:
+                    - generic [ref=f2e396]: 19,99 €
+                  - generic [ref=f2e397]: "Le prix initial était : 19,99 €."
+                  - insertion [ref=f2e398]:
+                    - generic [ref=f2e400]: 17,99 €
+                  - generic [ref=f2e401]: "Le prix actuel est : 17,99 €."
+            - link [ref=f2e403] [cursor=pointer]
+          - listitem [ref=f2e410]:
+            - 'link "🔥 -10% 🔥 Crème main à l''huile de chanvre BIEN-ÊTRE CBD SAVON LIQUIDE A L’HUILE DE CHANVRE Le prix initial était : 9,99 €. Le prix actuel est : 8,99 €." [ref=f2e411] [cursor=pointer]':
+              - /url: https://cbdoo.fr/produit/savon-liquide-a-lhuile-de-chanvre/
+              - generic [ref=f2e412]: 🔥 -10% 🔥
+              - img "Crème main à l'huile de chanvre" [ref=f2e414]
+              - generic [ref=f2e415]:
+                - generic [ref=f2e416]: BIEN-ÊTRE CBD
+                - heading "SAVON LIQUIDE A L’HUILE DE CHANVRE" [level=3] [ref=f2e417]
+                - generic [ref=f2e419]:
+                  - deletion [ref=f2e420]:
+                    - generic [ref=f2e422]: 9,99 €
+                  - generic [ref=f2e423]: "Le prix initial était : 9,99 €."
+                  - insertion [ref=f2e424]:
+                    - generic [ref=f2e426]: 8,99 €
+                  - generic [ref=f2e427]: "Le prix actuel est : 8,99 €."
+            - link [ref=f2e429] [cursor=pointer]
+          - listitem [ref=f2e436]:
+            - 'link "🔥 -10% 🔥 Pomade hydratante au CBD BIEN-ÊTRE CBD POMMADE HYDRATANTE CBD Le prix initial était : 9,99 €. Le prix actuel est : 8,99 €." [ref=f2e437] [cursor=pointer]':
+              - /url: https://cbdoo.fr/produit/pommade-hydratante-cbd/
+              - generic [ref=f2e438]: 🔥 -10% 🔥
+              - img "Pomade hydratante au CBD" [ref=f2e440]
+              - generic [ref=f2e441]:
+                - generic [ref=f2e442]: BIEN-ÊTRE CBD
+                - heading "POMMADE HYDRATANTE CBD" [level=3] [ref=f2e443]
+                - generic [ref=f2e445]:
+                  - deletion [ref=f2e446]:
+                    - generic [ref=f2e448]: 9,99 €
+                  - generic [ref=f2e449]: "Le prix initial était : 9,99 €."
+                  - insertion [ref=f2e450]:
+                    - generic [ref=f2e452]: 8,99 €
+                  - generic [ref=f2e453]: "Le prix actuel est : 8,99 €."
+            - link [ref=f2e455] [cursor=pointer]
+      - generic [ref=f2e462]:
+        - generic [ref=f2e463]:
+          - heading "Nous vous conseillons de poursuivre votre lecture par ces articles" [level=2] [ref=f2e464]
+          - img [ref=f2e465]
+        - generic [ref=f2e466]:
+          - article [ref=f2e467]:
+            - link "Trouble du déficit de l’attention avec ou sans hyperactivité (TDAH) et CBD" [ref=f2e469] [cursor=pointer]:
+              - /url: https://cbdoo.fr/trouble-du-deficit-de-lattention-avec-ou-sans-hyperactivite-tdah-et-cbd/
+              - img "TDAH-CBD-cannabidiol" [ref=f2e470]
+            - generic [ref=f2e471]:
+              - link "Trouble du déficit de l’attention avec ou sans hyperactivité (TDAH) et CBD" [ref=f2e473] [cursor=pointer]:
+                - /url: https://cbdoo.fr/trouble-du-deficit-de-lattention-avec-ou-sans-hyperactivite-tdah-et-cbd/
+                - heading "Trouble du déficit de l’attention avec ou sans hyperactivité (TDAH) et CBD" [level=3] [ref=f2e474]
+              - paragraph [ref=f2e476]: "Qu’est-ce-que le TDAH ? Le TDAH désigne le trouble de déficit de l’attention avec ou sans hyperactivité. Il est aussi évoqué sous l’acronyme DAAH : déficit de l’attention avec hyperactivité. Il s’agit d’une affection neurologique qui se manifeste, soit par : de l’inattention : soit la difficulté à se concentrer, à être attentif , et donc à […]"
+          - article [ref=f2e477]:
+            - link "Le CBD et le sommeil" [ref=f2e479] [cursor=pointer]:
+              - /url: https://cbdoo.fr/le-cbd-et-le-sommeil/
+              - img "cbd et sommeil" [ref=f2e480]
+            - generic [ref=f2e481]:
+              - link "Le CBD et le sommeil" [ref=f2e483] [cursor=pointer]:
+                - /url: https://cbdoo.fr/le-cbd-et-le-sommeil/
+                - heading "Le CBD et le sommeil" [level=3] [ref=f2e484]
+              - paragraph [ref=f2e486]: Difficultés à bien dormir, trop de pensées au moment de l’endormissement, insomnies, somnambulismes … Les troubles du sommeil sont fréquents et nombreux. Selon l’étude de l’Institut National du Sommeil et de la Vigilance menée en 2021[1], les Français dorment en moyenne 6H41 en semaine et 7H33 le week-end. Ces chiffres représentent une baisse de […]
+          - article [ref=f2e487]:
+            - 'link "Indica ou Sativa : quelles sont différences entre ces deux variétés ?" [ref=f2e489] [cursor=pointer]':
+              - /url: https://cbdoo.fr/indica-vs-sativa-differences-effets-culture-et-caracteristiques/
+              - img "indica vs sativa" [ref=f2e490]
+            - generic [ref=f2e491]:
+              - 'link "Indica ou Sativa : quelles sont différences entre ces deux variétés ?" [ref=f2e493] [cursor=pointer]':
+                - /url: https://cbdoo.fr/indica-vs-sativa-differences-effets-culture-et-caracteristiques/
+                - 'heading "Indica ou Sativa : quelles sont différences entre ces deux variétés ?" [level=3] [ref=f2e494]'
+              - paragraph [ref=f2e496]: indoor, outdoor, greenhouse, indica et sativa… Le monde du CBD est rempli de termes techniques propres à la culture végétale. Entre la génétique, le mode de culture et les cannabinoïdes, il peut parfois être difficile de s’y retrouver, surtout pour les novices. Nous avons déjà vu les différences qu’il peut y avoir entre les modes […]
+  - contentinfo [ref=f2e497]:
+    - generic [ref=f2e498]:
+      - generic [ref=f2e499]:
+        - heading "CONTACT" [level=5] [ref=f2e500]
+        - list [ref=f2e501]:
+          - listitem [ref=f2e502]:
+            - link "06 70 73 89 02" [ref=f2e503] [cursor=pointer]:
+              - /url: tel:0670738902
+              - img [ref=f2e504]
+              - text: 06 70 73 89 02
+          - listitem [ref=f2e506]:
+            - link "cbdoo@cbdoo.shop" [ref=f2e507] [cursor=pointer]:
+              - /url: https://cbdoo.fr/indica-vs-sativa-differences-effets-culture-et-caracteristiques/
+              - img [ref=f2e508]
+              - text: cbdoo@cbdoo.shop
+      - generic [ref=f2e510]:
+        - heading "CBDOO" [level=5] [ref=f2e511]
+        - list [ref=f2e512]:
+          - listitem [ref=f2e513]:
+            - generic [ref=f2e514] [cursor=pointer]: Qui sommes-nous
+          - listitem [ref=f2e515]:
+            - generic [ref=f2e516] [cursor=pointer]: Livraison
+          - listitem [ref=f2e517]:
+            - generic [ref=f2e518] [cursor=pointer]: Nos avis
+          - listitem [ref=f2e519]:
+            - generic [ref=f2e520] [cursor=pointer]: Parrainage
+          - listitem [ref=f2e521]:
+            - generic [ref=f2e522] [cursor=pointer]: FAQ
+      - generic [ref=f2e523]:
+        - heading "INFORMATIONS LÉGALES" [level=5] [ref=f2e524]
+        - list [ref=f2e525]:
+          - listitem [ref=f2e526]:
+            - generic [ref=f2e527] [cursor=pointer]: Conditions Générales de Vente
+          - listitem [ref=f2e528]:
+            - generic [ref=f2e529] [cursor=pointer]: Mentions légales
+          - listitem [ref=f2e530]:
+            - generic [ref=f2e531] [cursor=pointer]: Plan du site
+      - generic [ref=f2e532]:
+        - generic [ref=f2e533]:
+          - link "Facebook" [ref=f2e534] [cursor=pointer]:
+            - /url: https://www.facebook.com/cbdoo.fr/
+            - link "Facebook" [ref=f2e535]
+          - link "Instagram" [ref=f2e538] [cursor=pointer]:
+            - /url: https://www.instagram.com/Cbdoofr/
+            - link "Instagram" [ref=f2e539]
+        - generic [ref=f2e546]:
+          - link "Youtube" [ref=f2e547] [cursor=pointer]:
+            - /url: https://www.youtube.com/channel/UC9onUqp-f2cIIvlT0k7RyzA/videos
+            - link "Youtube" [ref=f2e548]
+          - link "X" [ref=f2e552] [cursor=pointer]:
+            - /url: https://twitter.com/cbdoo1
+            - link "X" [ref=f2e553]
+        - link "Telegram" [ref=f2e558] [cursor=pointer]:
+          - /url: https://t.me/CBDOO_FR
+          - link "Telegram" [ref=f2e559]
+      - img [ref=f2e564]
+    - paragraph [ref=f2e573]:
+      - text: Nos produits ne sont pas des médicaments.
+      - text: 🔞 Vente interdite aux moins de 18 ans
+    - paragraph [ref=f2e574]: © Copyright 2019-2026 GoElephant sp. z o.o. - Tous droits réservés
+  - generic [ref=f2e576] [cursor=pointer]:
+    - generic [ref=f2e577]: CBDOO à votre écoute
+    - img [ref=f2e578]

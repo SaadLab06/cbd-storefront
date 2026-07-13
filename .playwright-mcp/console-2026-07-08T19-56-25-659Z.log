@@ -1,0 +1,14 @@
+[    2594ms] [LOG] JQMIGRATE: Migrate is installed, version 3.4.1 @ https://cbdoo.fr/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1:1
+[    2596ms] [WARNING] Scripts that have a dependency on [wc-settings, wc-blocks-checkout] must be loaded in the footer, klaviyo-klaviyo-checkout-block-editor-script was registered to load in the header, but has been switched to load in the footer instead. See https://github.com/woocommerce/woocommerce-gutenberg-products-block/pull/5059 @ wc-settings-dep-in-header-js-after:1
+[    2597ms] [WARNING] Scripts that have a dependency on [wc-settings, wc-blocks-checkout] must be loaded in the footer, klaviyo-klaviyo-checkout-block-view-script was registered to load in the header, but has been switched to load in the footer instead. See https://github.com/woocommerce/woocommerce-gutenberg-products-block/pull/5059 @ wc-settings-dep-in-header-js-after:2
+[    2973ms] [LOG] CBDOO Gifts init @ https://cbdoo.fr/wp-content/plugins/cbdoo-gifts/assets/js/main.min.js?ver=2.1:0
+[    2973ms] [LOG] Modal init @ https://cbdoo.fr/wp-content/themes/cbdoo/assets/js/main.bundle.min.js?ver=3.0.5:0
+[    2974ms] [LOG] MiniCart init @ https://cbdoo.fr/wp-content/themes/cbdoo/assets/js/main.bundle.min.js?ver=3.0.5:4
+[    2975ms] [LOG] Banner init @ https://cbdoo.fr/wp-content/themes/cbdoo/assets/js/main.bundle.min.js?ver=3.0.5:0
+[    2976ms] [LOG] links [span.obflink, span.obflink, span.obflink, span.obflink, span.obflink, span.obflink, span.obflink, span.obflink] @ https://cbdoo.fr/wp-content/themes/cbdoo/assets/js/main.bundle.min.js?ver=3.0.5:0
+[    2977ms] [LOG] MobileMenu init @ https://cbdoo.fr/wp-content/themes/cbdoo/assets/js/main.bundle.min.js?ver=3.0.5:4
+[    2978ms] [LOG] searchbar init @ https://cbdoo.fr/wp-content/themes/cbdoo/assets/js/main.bundle.min.js?ver=3.0.5:4
+[    2978ms] [LOG] SearchBar initOpen: {searchBar: div#search-bar.fixed.left-0.z-[10000].w-full.h-[182px].flex.justify-center.items-center.gap-default…, headerIconsCount: 2} @ https://cbdoo.fr/wp-content/themes/cbdoo/assets/js/main.bundle.min.js?ver=3.0.5:4
+[    2980ms] [LOG] Homepage init @ https://cbdoo.fr/wp-content/themes/cbdoo/assets/js/main.bundle.min.js?ver=3.0.5:4
+[    3288ms] [WARNING] [Meta Pixel] - Duplicate Pixel ID: 482525474688832. @ https://connect.facebook.net/en_US/fbevents.js:187
+[    3631ms] [LOG] [GRC] Widgets handler loaded @ https://widgets.guaranteed-reviews.com/static/widgets.min.js:0

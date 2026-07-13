@@ -1,0 +1,14 @@
+[   30799ms] [LOG] JQMIGRATE: Migrate is installed, version 3.4.1 @ http://localhost:8080/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1:1
+[   31000ms] [LOG] CBDOO Gifts init @ http://localhost:8080/wp-content/plugins/cbdoo-gifts/assets/js/main.min.js?ver=2.1:0
+[   31000ms] [LOG] Modal init @ http://localhost:8080/wp-content/themes/cbdoo/assets/js/main.bundle.min.js?ver=3.0.5:0
+[   31000ms] [LOG] MiniCart init @ http://localhost:8080/wp-content/themes/cbdoo/assets/js/main.bundle.min.js?ver=3.0.5:4
+[   31001ms] [LOG] Banner init @ http://localhost:8080/wp-content/themes/cbdoo/assets/js/main.bundle.min.js?ver=3.0.5:0
+[   31001ms] [LOG] links [span.obflink, span.obflink, span.obflink, span.obflink, span.obflink, span.obflink, span.obflink, span.obflink, span.obflink] @ http://localhost:8080/wp-content/themes/cbdoo/assets/js/main.bundle.min.js?ver=3.0.5:0
+[   31002ms] [LOG] MobileMenu init @ http://localhost:8080/wp-content/themes/cbdoo/assets/js/main.bundle.min.js?ver=3.0.5:4
+[   31002ms] [LOG] searchbar init @ http://localhost:8080/wp-content/themes/cbdoo/assets/js/main.bundle.min.js?ver=3.0.5:4
+[   31003ms] [LOG] SearchBar initOpen: {searchBar: div#search-bar.fixed.left-0.z-[10000].w-full.h-[182px].flex.justify-center.items-center.gap-default…, headerIconsCount: 2} @ http://localhost:8080/wp-content/themes/cbdoo/assets/js/main.bundle.min.js?ver=3.0.5:4
+[   31005ms] [LOG] Homepage init @ http://localhost:8080/wp-content/themes/cbdoo/assets/js/main.bundle.min.js?ver=3.0.5:4
+[   32117ms] [WARNING] [Meta pixel] 854250329985087 is unavailable on this website due to it's traffic permission settings. Go to https://www.facebook.com/business/help/572690630080597 to learn more. @ https://connect.facebook.net/en_US/fbevents.js:187
+[   32118ms] [WARNING] [Meta Pixel] - Duplicate Pixel ID: 482525474688832. @ https://connect.facebook.net/en_US/fbevents.js:187
+[   32883ms] [WARNING] [Meta pixel] 854250329985087 is unavailable on this website due to it's traffic permission settings. Go to https://www.facebook.com/business/help/572690630080597 to learn more. @ https://connect.facebook.net/en_US/fbevents.js:187
+[   33013ms] [LOG] [GRC] Widgets handler loaded @ https://widgets.guaranteed-reviews.com/static/widgets.min.js:0

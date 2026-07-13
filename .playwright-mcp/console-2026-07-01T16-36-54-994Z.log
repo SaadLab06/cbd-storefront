@@ -1,0 +1,50 @@
+[    1571ms] [LOG] JQMIGRATE: Migrate is installed, version 3.4.1 @ https://cdn-dppdf.nitrocdn.com/rOULEzOQDtFyDByXjlqDQbvKDoGriJDS/assets/static/optimized/rev-902d1e4/cbdoo.fr/combinedJs/render-blocking-nitro-min-f8427f993b0434d0c141376e30b18579-nitro.js:2
+[    1571ms] [WARNING] Scripts that have a dependency on [wc-settings, wc-blocks-checkout] must be loaded in the footer, klaviyo-klaviyo-checkout-block-editor-script was registered to load in the header, but has been switched to load in the footer instead. See https://github.com/woocommerce/woocommerce-gutenberg-products-block/pull/5059 @ wc-settings-dep-in-header-js-after:1
+[    1571ms] [WARNING] Scripts that have a dependency on [wc-settings, wc-blocks-checkout] must be loaded in the footer, klaviyo-klaviyo-checkout-block-view-script was registered to load in the header, but has been switched to load in the footer instead. See https://github.com/woocommerce/woocommerce-gutenberg-products-block/pull/5059 @ wc-settings-dep-in-header-js-after:2
+[    1582ms] [LOG] CBDOO Gifts init @ https://cdn-dppdf.nitrocdn.com/rOULEzOQDtFyDByXjlqDQbvKDoGriJDS/assets/static/optimized/rev-902d1e4/cbdoo.fr/combinedJs/render-blocking-nitro-min-244c41cebd961a981a4ab5ddf5f7fd3a-nitro.js:1
+[    1582ms] [LOG] Modal init @ https://cdn-dppdf.nitrocdn.com/rOULEzOQDtFyDByXjlqDQbvKDoGriJDS/assets/static/optimized/rev-902d1e4/cbdoo.fr/combinedJs/render-blocking-nitro-min-2b814447821169ef33a821af04d76b7c-nitro.js:1
+[    1583ms] [LOG] MiniCart init @ https://cdn-dppdf.nitrocdn.com/rOULEzOQDtFyDByXjlqDQbvKDoGriJDS/assets/static/optimized/rev-902d1e4/cbdoo.fr/combinedJs/render-blocking-nitro-min-2b814447821169ef33a821af04d76b7c-nitro.js:5
+[    1583ms] [LOG] Banner init @ https://cdn-dppdf.nitrocdn.com/rOULEzOQDtFyDByXjlqDQbvKDoGriJDS/assets/static/optimized/rev-902d1e4/cbdoo.fr/combinedJs/render-blocking-nitro-min-2b814447821169ef33a821af04d76b7c-nitro.js:1
+[    1583ms] [LOG] links [span.obflink, span.obflink, span.obflink, span.obflink, span.obflink, span.obflink, span.obflink, span.obflink] @ https://cdn-dppdf.nitrocdn.com/rOULEzOQDtFyDByXjlqDQbvKDoGriJDS/assets/static/optimized/rev-902d1e4/cbdoo.fr/combinedJs/render-blocking-nitro-min-2b814447821169ef33a821af04d76b7c-nitro.js:1
+[    1584ms] [LOG] MobileMenu init @ https://cdn-dppdf.nitrocdn.com/rOULEzOQDtFyDByXjlqDQbvKDoGriJDS/assets/static/optimized/rev-902d1e4/cbdoo.fr/combinedJs/render-blocking-nitro-min-2b814447821169ef33a821af04d76b7c-nitro.js:5
+[    1584ms] [LOG] searchbar init @ https://cdn-dppdf.nitrocdn.com/rOULEzOQDtFyDByXjlqDQbvKDoGriJDS/assets/static/optimized/rev-902d1e4/cbdoo.fr/combinedJs/render-blocking-nitro-min-2b814447821169ef33a821af04d76b7c-nitro.js:5
+[    1584ms] [LOG] SearchBar initOpen: {searchBar: div#search-bar.fixed.left-0.z-[10000].w-full.h-[182px].flex.justify-center.items-center.gap-default…, headerIconsCount: 2} @ https://cdn-dppdf.nitrocdn.com/rOULEzOQDtFyDByXjlqDQbvKDoGriJDS/assets/static/optimized/rev-902d1e4/cbdoo.fr/combinedJs/render-blocking-nitro-min-2b814447821169ef33a821af04d76b7c-nitro.js:5
+[    1584ms] [LOG] Homepage init @ https://cdn-dppdf.nitrocdn.com/rOULEzOQDtFyDByXjlqDQbvKDoGriJDS/assets/static/optimized/rev-902d1e4/cbdoo.fr/combinedJs/render-blocking-nitro-min-2b814447821169ef33a821af04d76b7c-nitro.js:5
+[    2539ms] [LOG] [GRC] Widgets handler loaded @ https://cdn-dppdf.nitrocdn.com/rOULEzOQDtFyDByXjlqDQbvKDoGriJDS/assets/static/optimized/rev-902d1e4/cbdoo.fr/combinedJs/render-blocking-nitro-min-0d76c62a4e28cf3a6b5b680a029d6c9a-nitro.js:1
+[    3319ms] [WARNING] Alpine Expression Error: summary is not defined
+
+Expression: "summary"
+
+ JSHandle@node @ https://widgets.guaranteed-reviews.com/static/assets/js/alpine.min.js:0
+[    3320ms] [WARNING] Alpine Expression Error: summary is not defined
+
+Expression: "summary ? summary.text : ''"
+
+ JSHandle@node @ https://widgets.guaranteed-reviews.com/static/assets/js/alpine.min.js:0
+[    3363ms] ReferenceError: summary is not defined
+    at [Alpine] summary (eval at <anonymous> (https://widgets.guaranteed-reviews.com/static/assets/js/alpine.min.js:5:665), <anonymous>:3:32)
+    at https://widgets.guaranteed-reviews.com/static/assets/js/alpine.min.js:5:1068
+    at rr (https://widgets.guaranteed-reviews.com/static/assets/js/alpine.min.js:1:5076)
+    at https://widgets.guaranteed-reviews.com/static/assets/js/alpine.min.js:5:34791
+    at r (https://widgets.guaranteed-reviews.com/static/assets/js/alpine.min.js:5:18286)
+    at Object.Qr [as effect] (https://widgets.guaranteed-reviews.com/static/assets/js/alpine.min.js:5:18074)
+    at D (https://widgets.guaranteed-reviews.com/static/assets/js/alpine.min.js:1:392)
+    at https://widgets.guaranteed-reviews.com/static/assets/js/alpine.min.js:1:505
+    at Function.<anonymous> (https://widgets.guaranteed-reviews.com/static/assets/js/alpine.min.js:5:34785)
+    at r (https://widgets.guaranteed-reviews.com/static/assets/js/alpine.min.js:5:2323)
+[    3364ms] ReferenceError: summary is not defined
+    at [Alpine] summary ? summary.text : '' (eval at <anonymous> (https://widgets.guaranteed-reviews.com/static/assets/js/alpine.min.js:5:665), <anonymous>:3:32)
+    at https://widgets.guaranteed-reviews.com/static/assets/js/alpine.min.js:5:1068
+    at rr (https://widgets.guaranteed-reviews.com/static/assets/js/alpine.min.js:1:5076)
+    at https://widgets.guaranteed-reviews.com/static/assets/js/alpine.min.js:5:32862
+    at r (https://widgets.guaranteed-reviews.com/static/assets/js/alpine.min.js:5:18286)
+    at Object.Qr [as effect] (https://widgets.guaranteed-reviews.com/static/assets/js/alpine.min.js:5:18074)
+    at D (https://widgets.guaranteed-reviews.com/static/assets/js/alpine.min.js:1:392)
+    at https://widgets.guaranteed-reviews.com/static/assets/js/alpine.min.js:1:505
+    at Function.<anonymous> (https://widgets.guaranteed-reviews.com/static/assets/js/alpine.min.js:5:32855)
+    at r (https://widgets.guaranteed-reviews.com/static/assets/js/alpine.min.js:5:2323)
+[    3894ms] [WARNING] [Meta Pixel] - Duplicate Pixel ID: 482525474688832. @ https://connect.facebook.net/en_US/fbevents.js:187
+[  279303ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://b.clarity.ms/collect:0
+[  279309ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://b.clarity.ms/collect:0
+[  279311ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://b.clarity.ms/collect:0
+[  279314ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://b.clarity.ms/collect:0

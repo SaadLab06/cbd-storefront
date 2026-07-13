@@ -1,0 +1,487 @@
+- generic [active] [ref=e1]:
+  - paragraph [ref=e4]:
+    - strong [ref=e5]: 🔥🔥🔥 -20% avec le code SUMMER20 🔥🔥🔥
+    - text: (sauf accessoires)
+  - generic [ref=e8]:
+    - link "Icone recherche" [ref=e9] [cursor=pointer]
+    - textbox "Chercher" [ref=e10]
+    - link "Icone fermer" [ref=e11] [cursor=pointer]
+  - banner [ref=e12]:
+    - generic [ref=e14]:
+      - link "CBDOO - Boutique CBD en ligne" [ref=e16] [cursor=pointer]:
+        - /url: http://localhost:8080/
+        - img "CBDOO - Boutique CBD en ligne" [ref=e17]
+      - navigation [ref=e19]:
+        - list [ref=e20]:
+          - listitem [ref=e21]:
+            - link "BOUTIQUE CBD" [ref=e22] [cursor=pointer]:
+              - /url: http://localhost:8080/
+          - listitem [ref=e23]:
+            - link "Fleurs de CBD" [ref=e24] [cursor=pointer]:
+              - /url: http://localhost:8080/produits-CBD/fleurs-de-cbd/
+          - listitem [ref=e25]:
+            - link "RÉSINES CBD" [ref=e26] [cursor=pointer]:
+              - /url: http://localhost:8080/produits-CBD/resines-cbd/
+          - listitem [ref=e27]:
+            - link "CBD HYDROPONIQUE" [ref=e28] [cursor=pointer]:
+              - /url: http://localhost:8080/produits-CBD/cbd-hydroponique/
+          - listitem [ref=e29]:
+            - link "TRIM CBD" [ref=e30] [cursor=pointer]:
+              - /url: http://localhost:8080/produits-CBD/trim-cbd/
+          - listitem [ref=e31]:
+            - link "HUILES CBD" [ref=e32] [cursor=pointer]:
+              - /url: http://localhost:8080/produits-CBD/huiles-de-cbd/
+          - listitem [ref=e33]:
+            - link "DÉRIVÉS CBD" [ref=e34] [cursor=pointer]:
+              - /url: http://localhost:8080/produits-CBD/derives-cbd/
+            - list:
+              - listitem:
+                - link "10-OH-HHC":
+                  - /url: http://localhost:8080/produits-CBD/derives-cbd/10-oh-hhc/
+              - listitem:
+                - link "CBDP":
+                  - /url: http://localhost:8080/produits-CBD/derives-cbd/cbdp/
+              - listitem:
+                - link "THM":
+                  - /url: http://localhost:8080/produits-CBD/derives-cbd/thm/
+              - listitem:
+                - link "THCN":
+                  - /url: http://localhost:8080/produits-CBD/derives-cbd/thcn/
+              - listitem:
+                - link "MCPN":
+                  - /url: http://localhost:8080/produits-CBD/derives-cbd/mcpn/
+              - listitem:
+                - link "THV":
+                  - /url: http://localhost:8080/produits-CBD/derives-cbd/thv/
+          - listitem [ref=e35]:
+            - link "CONCENTRÉS CBD" [ref=e36] [cursor=pointer]:
+              - /url: http://localhost:8080/produits-CBD/concentres-cbd/
+          - listitem [ref=e37]:
+            - link "BOX CBD" [ref=e38] [cursor=pointer]:
+              - /url: http://localhost:8080/produits-CBD/box-decouverte/
+          - listitem [ref=e39]:
+            - link "DÉSTOCKAGE CBD" [ref=e40] [cursor=pointer]:
+              - /url: http://localhost:8080/produits-CBD/cbd-destockage/
+          - listitem [ref=e41]:
+            - link "ACCESSOIRES" [ref=e42] [cursor=pointer]:
+              - /url: http://localhost:8080/produits-CBD/accessoires/
+          - listitem [ref=e43]:
+            - link "BIEN-ÊTRE CBD" [ref=e44] [cursor=pointer]:
+              - /url: http://localhost:8080/produits-CBD/bien-etre-cbd/
+            - list:
+              - listitem:
+                - link "COSMÉTIQUES CBD":
+                  - /url: http://localhost:8080/produits-CBD/bien-etre-cbd/cosmetiques-cbd/
+              - listitem:
+                - link "GÉLULES CBD":
+                  - /url: http://localhost:8080/produits-CBD/bien-etre-cbd/gelules-cbd/
+              - listitem:
+                - link "NUTRITION CBD":
+                  - /url: http://localhost:8080/produits-CBD/bien-etre-cbd/nutrition-cbd/
+          - listitem [ref=e45]:
+            - link "Blog" [ref=e46] [cursor=pointer]:
+              - /url: http://localhost:8080/blog-actualite-cbd/
+      - list [ref=e48]:
+        - listitem [ref=e49]:
+          - link [ref=e50] [cursor=pointer]
+        - listitem [ref=e53]:
+          - link [ref=e54] [cursor=pointer]
+          - list:
+            - listitem:
+              - link "Se connecter":
+                - /url: http://localhost:8080/mon-compte/
+        - listitem [ref=e58]:
+          - generic [ref=e59]: "0"
+          - link [ref=e60] [cursor=pointer]
+          - list:
+            - listitem:
+              - generic:
+                - generic:
+                  - generic: 0 article
+                  - link "voir panier":
+                    - /url: http://localhost:8080/cart/
+                - paragraph: Votre panier est vide.
+  - main [ref=e68]:
+    - navigation "Breadcrumb" [ref=e71]:
+      - link "Accueil 🌿" [ref=e72] [cursor=pointer]:
+        - /url: http://localhost:8080
+      - text: ">"
+      - link "ACHAT FLEURS DE CBD" [ref=e73] [cursor=pointer]:
+        - /url: http://localhost:8080/produits-CBD/fleurs-de-cbd/
+      - text: "> G13 HAZE"
+    - generic [ref=e74]:
+      - generic [ref=e75]:
+        - generic [ref=e76]:
+          - generic [ref=e77]: 🔥 NOUVEAU LOT -40% 🔥
+          - link "G13 HAZE FLEUR DE CBD" [ref=e82] [cursor=pointer]:
+            - /url: http://localhost:8080/wp-content/uploads/2024/05/G13-HAZE.jpeg
+            - img "G13 HAZE FLEUR DE CBD" [ref=e83]
+        - generic [ref=e85]:
+          - heading "G13 HAZE" [level=1] [ref=e86]
+          - generic [ref=e87]:
+            - img "Avis Vérifiés" [ref=e88]
+            - generic [ref=e89]:
+              - img [ref=e91]
+              - img [ref=e99]
+            - link "52 avis" [ref=e106] [cursor=pointer]:
+              - /url: "#"
+          - generic [ref=e107]:
+            - paragraph [ref=e108]:
+              - text: Notre
+              - strong [ref=e109]: G13 Haze
+              - text: présente de belles buds polleneuse vertes claires, craquantes ! Laissez-vous séduire par son odeur fruitée, aux douces notes boisées, qui vous offre une expérience relaxante et apaisante, ainsi qu’une sensation de calme et de bien-être. C’est une variété exceptionnelleet un véritable coup de coeur de l’equipe !
+            - generic [ref=e110]:
+              - generic [ref=e111]:
+                - img [ref=e113]
+                - img [ref=e120]
+                - img [ref=e125]
+                - img [ref=e131]
+                - img [ref=e135]
+                - img [ref=e138]
+                - img [ref=e160]
+              - generic [ref=e165]:
+                - generic [ref=e166]: 100% légal
+                - generic [ref=e167]: Manucure manuelle
+                - generic [ref=e168]: Aucun ajout chimique
+                - generic [ref=e169]:
+                  - text: 100%
+                  - text: naturel
+                - generic [ref=e170]: INDOOR Culture
+                - generic [ref=e171]: Taux THC
+                - generic [ref=e172]: SATIVA
+          - generic [ref=e173]:
+            - generic [ref=e176]:
+              - generic [ref=e178] [cursor=pointer]:
+                - text: "1"
+                - text: gramme
+              - generic [ref=e180] [cursor=pointer]:
+                - text: "4"
+                - text: grammes
+              - generic [ref=e182] [cursor=pointer]:
+                - text: "10"
+                - text: grammes
+              - generic [ref=e184] [cursor=pointer]:
+                - text: "20"
+                - text: grammes
+              - generic [ref=e186] [cursor=pointer]:
+                - text: "50"
+                - text: grammes
+              - generic [ref=e188] [cursor=pointer]:
+                - text: "100"
+                - text: grammes
+            - generic [ref=e189]:
+              - alert [ref=e190]:
+                - paragraph [ref=e192]: 5,06 € le gramme 3,03 € le gramme
+                - generic [ref=e194]:
+                  - deletion [ref=e195]:
+                    - generic [ref=e197]: 101,14 €
+                  - generic [ref=e198]: "Le prix initial était : 101,14 €."
+                  - insertion [ref=e199]:
+                    - generic [ref=e201]: 60,68 €
+                  - generic [ref=e202]: "Le prix actuel est : 60,68 €."
+                - paragraph [ref=e204]: En stock
+              - generic [ref=e205]:
+                - generic [ref=e206]:
+                  - generic [ref=e207] [cursor=pointer]: "-"
+                  - generic [ref=e208]: quantité de G13 HAZE
+                  - spinbutton "Quantité de produits" [ref=e209]: "1"
+                  - generic [ref=e210] [cursor=pointer]: +
+                - button "Ajouter au panier" [ref=e211] [cursor=pointer]
+          - generic [ref=e213]:
+            - text: "Catégorie :"
+            - link "ACHAT FLEURS DE CBD" [ref=e214] [cursor=pointer]:
+              - /url: http://localhost:8080/produits-CBD/fleurs-de-cbd/
+      - complementary [ref=e215]:
+        - generic [ref=e216]:
+          - generic [ref=e217]:
+            - img [ref=e219]
+            - paragraph [ref=e220]:
+              - text: Livraison offerte à partir de 50€
+              - text: (délai 1 à 2 jours)
+          - generic [ref=e221]:
+            - img [ref=e223]
+            - paragraph [ref=e224]: Expédition dans la journée si commande avant 14h00
+          - generic [ref=e225]:
+            - img [ref=e227]
+            - paragraph [ref=e228]: Réception garantie
+          - generic [ref=e229] [cursor=pointer]:
+            - img [ref=e231]
+            - paragraph [ref=e232]:
+              - text: Nombreux cadeaux
+              - img [ref=e233]
+        - generic [ref=e235]: 10% de réduction et livraison en point relais offerte avec le code promo NOUVEAU
+      - tabpanel [ref=e237]:
+        - generic [ref=e238]:
+          - 'heading "Découvrez une fleur de CBD mythique : la G13 haze" [level=2] [ref=e239]'
+          - list [ref=e240]:
+            - listitem [ref=e241]: "THC : < 0.2 %"
+            - listitem [ref=e242]: "CBD : < 20 %"
+            - listitem [ref=e243]: "Goût : Épicée, florale"
+            - listitem [ref=e244]: "Culture : Indoor"
+            - listitem [ref=e245]: "Parents : –"
+            - listitem [ref=e246]: "Curing : 3 mois"
+            - listitem [ref=e247]: "Temps de séchage : 2 semaines"
+            - listitem [ref=e248]: "Génétique : Sativa"
+            - listitem [ref=e249]: "Taille des têtes : Moyenne"
+            - listitem [ref=e250]: "Texture : Craquante"
+            - listitem [ref=e251]: "Puissance en bouche : Forte"
+            - listitem [ref=e252]: "Effet : Puissant, énergisant et relaxant"
+          - paragraph [ref=e253]:
+            - text: Partez pour une exploration sensorielle intense avec la
+            - strong [ref=e254]: G13 Haze
+            - text: ": une fleur à 15 % de CBD cultivée en indoor, remarquée pour son"
+            - strong [ref=e255]: profil aromatique riche et ses effets équilibrés
+            - text: .
+          - paragraph [ref=e256]: Vous voulez en apprendre plus ? Voici les principales caractéristiques qui font de ce produit un must-have, tant pour les consommateurs chevronnés que pour les novices.
+          - 'heading "G13 Haze : une expérience délicieusement raffinée" [level=2] [ref=e257]'
+          - paragraph [ref=e258]: Les fleurs de G13 Haze, ce sont d’abord de belles buds pollinées d’une jolie couleur vert clair, couvertes de pistils orangés et de trichomes presque étincelants. Des fleurs compactes et craquantes, aussi agréables au toucher qu’au visuel.
+          - paragraph [ref=e259]: Mais si ces fleurs sont autant appréciées, c’est surtout pour leur palette aromatique complexe et nuancée. Au nez, on remarque des notes florales et épicées, avec des touches subtiles d’agrumes et de pin acidulé.
+          - paragraph [ref=e260]:
+            - text: En bouche, la G13 Haze l’arôme de la G13 est plus nuancée et complexe, ses saveurs sont douces et sucrées, légèrement épicées et terreuses, avec des
+            - strong [ref=e261]: nuances de fruits exotiques et d’agrumes
+            - text: ", héritage de sa lignée Haze. Enfin l’expérience sucrée et acidulée se prolonge sur des notes terreuses et légèrement mentholées."
+          - heading "Des effets qui stimulent la bonne humeur" [level=2] [ref=e262]
+          - paragraph [ref=e263]:
+            - text: Au niveau des effets, la G13 Haze se distingue par sa grande polyvalence. Cette variété à
+            - strong [ref=e264]: dominance sativa, à 15 % de CBD
+            - text: ", est connue pour la douce sensation de relaxation mêlée à une légère euphorie qu’elle procure."
+          - paragraph [ref=e265]:
+            - strong [ref=e266]: D’après les avis, cette fleur de CBD produirait une sensation de décontraction
+            - text: musculaire et mentale, sans entraîner de somnolence ni de fatigue. En parallèle, elle ferait émerger un léger sentiment de bonne humeur et d’énergie, contribuant au lâcher-prise et aidant à faire oublier le stress et l’anxiété.
+          - paragraph [ref=e267]:
+            - text: Cette
+            - strong [ref=e268]: combinaison de détente et de positives vibes
+            - text: en fait une excellente option pour marquer une pause en fin de journée. Moins relaxante que la
+            - link "Super Royal Haze" [ref=e269] [cursor=pointer]:
+              - /url: http://localhost:8080/produit/super-royal-haze/
+            - text: ", mais plus énergisante que la"
+            - link "Banana Moon" [ref=e270] [cursor=pointer]:
+              - /url: http://localhost:8080/produit/banana-moon/
+            - text: ", la"
+            - strong [ref=e271]: G13 Haze favoriserait la concentration, l’inspiration et la bonne humeur
+            - text: . Elle s’adapte parfaitement à des activités sociales, artistiques ou intellectuelles.
+          - 'heading "La G13 Haze : un croisement légendaire" [level=2] [ref=e272]'
+          - paragraph [ref=e273]:
+            - text: Les origines de la G13 Haze sont aussi mystérieuses qu’intéressantes. Selon l’une des légendes qui a d’ailleurs forgé sa notoriété, la G13 Haze serait issue d’un croisement
+            - strong [ref=e274]: entre une Haze californienne et la G13
+            - text: ". Cette dernière serait elle-même issue de recherches top secrètes menées par le gouvernement américain dans le but de créer un plant de cannabis parfait et super puissant. C’est de là que viendrait son nom, la 13ᵉ variété créée par le gouvernement : la G13. Un clone original aurait été « volé » par un technicien et propagé dans le monde clandestin."
+          - paragraph [ref=e275]:
+            - text: Bien qu’amusante, il y a peu de chances que cette histoire soit vraie. D’autres conjectures, plus réalistes, racontent que cette variété serait issue d’un croisement entre
+            - strong [ref=e276]: l’Hawaiian Haze et l’Afghane G13
+            - text: ", donnant un hybride à dominance sativa."
+          - paragraph [ref=e277]:
+            - text: Qu’elle soit issue d’un projet gouvernemental top secret ou d’une simple hybridation, la G13 Haze est devenue une véritable star des années 2000, r
+            - strong [ref=e278]: emportant plusieurs prix, notamment lors de la High Times Cannabis Cup 2006
+            - text: en tant que meilleure sativa. On la retrouve d’ailleurs en tant que parent de variétés devenues tout aussi iconiques, telles que la
+            - link "Liberty Haze" [ref=e279] [cursor=pointer]:
+              - /url: http://localhost:8080/produit/liberty-haze/
+            - text: ou la LSD.
+          - heading "La composition intense des fleurs de G13 Haze" [level=2] [ref=e280]
+          - paragraph [ref=e281]: Cultivée en intérieur selon des méthodes biologiques respectueuses de la plante et de l’environnement, et dans des conditions optimales à l’abri des agressions extérieures, la G13 Haze développe des effets particulièrement intenses.
+          - paragraph [ref=e282]:
+            - text: Elle atteint naturellement
+            - strong [ref=e283]: une forte concentration en CBD
+            - text: ", ainsi qu’en cannabinoïdes mineurs tels que le CBDA, le CBGA, le CBC, le CBN ou le CBG, tout en maintenant une"
+            - strong [ref=e284]: faible teneur en THC.
+          - paragraph [ref=e285]: Le tout, sans aucun ajout de produits synthétiques, de terpènes artificiels ni de CBD en poudre.
+          - heading "Où acheter la fameuse sativa G13 Haze ?" [level=2] [ref=e286]
+          - paragraph [ref=e287]:
+            - text: À l’instar de tous nos produits, cette
+            - strong [ref=e288]: fleur sativa pas chère
+            - text: est disponible sur notre
+            - link "boutique de CBD en ligne" [ref=e289] [cursor=pointer]:
+              - /url: http://localhost:8080/
+            - text: . Vous pouvez vous en procurer en pochon de 1, 4, 10, 20, 50 et 100 grammes. Peu importe la contenance de votre emballage, avec CBDOO, vous êtes sûr de bénéficier des meilleurs tarifs du marché. Nous vous garantissons un
+            - strong [ref=e290]: excellent rapport qualité/prix sur tous nos produits
+            - text: .
+          - paragraph [ref=e291]:
+            - text: De plus, l’
+            - strong [ref=e292]: achat en ligne de G13 Haze
+            - text: sur notre CBD Shop vous donne droit à divers avantages. Livraison rapide, sécurisée et gratuite à partir de 50 euros d’achat. Réduction de 10 % sur votre premier achat. Un cadeau de votre choix à chaque commande effectuée sur notre site. Et divers moyens de paiement. Nous nous engageons à vous offrir une expérience d’achat fluide et agréable.
+          - heading "Nos exigences en termes de qualité et de traçabilité" [level=2] [ref=e293]
+          - paragraph [ref=e294]:
+            - text: Nos
+            - link "fleurs de CBD puissantes et pas chères" [ref=e295] [cursor=pointer]:
+              - /url: http://localhost:8080/produits-CBD/fleurs-de-cbd/
+            - text: ont un taux de THC inférieur à 0,2 %, attesté par au moins un laboratoire indépendant.
+            - strong [ref=e296]: La G13 Haze est donc un produit légal et libre à la vente
+            - text: .
+          - paragraph [ref=e297]:
+            - text: Pour autant, cette variété n’est pas un médicament et
+            - strong [ref=e298]: ne peut se substituer à un traitement médical
+            - text: . Elle est interdite aux mineurs, aux femmes enceintes et allaitantes.
+          - paragraph [ref=e299]: "Nos produits sont authentiques : ils proviennent uniquement de fournisseurs contrôlés et sont issus de variétés de chanvre autorisées par l’Union Européenne."
+      - generic [ref=e300]:
+        - heading "Produits similaires" [level=2] [ref=e301]
+        - list [ref=e303]:
+          - listitem [ref=e304]:
+            - link "🔥 -40% 🔥 PEACH SHERBET" [ref=e305] [cursor=pointer]:
+              - /url: http://localhost:8080/produit/peach-sherbet/
+              - generic [ref=e306]: 🔥 -40% 🔥
+              - img "PEACH SHERBET" [ref=e308]
+            - generic [ref=e309]:
+              - link "ACHAT FLEURS DE CBD PEACH SHERBET" [ref=e310] [cursor=pointer]:
+                - /url: http://localhost:8080/produit/peach-sherbet/
+                - generic [ref=e311]: ACHAT FLEURS DE CBD
+                - heading "PEACH SHERBET" [level=3] [ref=e312]
+              - generic [ref=e313]:
+                - link "Note 5.00 sur 5" [ref=e314] [cursor=pointer]:
+                  - /url: http://localhost:8080/produit/peach-sherbet/
+                  - generic [ref=e315]:
+                    - img "Note 5.00 sur 5"
+                - link "(2 avis clients)" [ref=e317] [cursor=pointer]:
+                  - /url: "#reviews"
+              - generic [ref=e318]: à partir de 3 €/g
+            - generic [ref=e319]:
+              - combobox "Choisir une variation" [ref=e320]:
+                - option "1g - 5,80 €" [selected]
+                - option "4g - 19,76 €"
+                - option "10g - 44,35 €"
+                - option "20g - 80,29 €"
+                - option "50g - 166,95 €"
+                - option "100g - 301,39 €"
+              - link [ref=e321] [cursor=pointer]
+          - listitem [ref=e328]:
+            - link "🔥 SMALL BUD -50% 🔥 FROZEN INFERNO FLEUR DE CBD PREMIUM" [ref=e329] [cursor=pointer]:
+              - /url: http://localhost:8080/produit/frozen-inferno/
+              - generic [ref=e330]: 🔥 SMALL BUD -50% 🔥
+              - img "FROZEN INFERNO FLEUR DE CBD PREMIUM" [ref=e332]
+            - generic [ref=e333]:
+              - link "ACHAT FLEURS DE CBD FROZEN INFERNO" [ref=e334] [cursor=pointer]:
+                - /url: http://localhost:8080/produit/frozen-inferno/
+                - generic [ref=e335]: ACHAT FLEURS DE CBD
+                - heading "FROZEN INFERNO" [level=3] [ref=e336]
+              - generic [ref=e337]:
+                - link "Note 4.18 sur 5" [ref=e338] [cursor=pointer]:
+                  - /url: http://localhost:8080/produit/frozen-inferno/
+                  - generic [ref=e339]:
+                    - img "Note 4.18 sur 5"
+                - link "(17 avis clients)" [ref=e341] [cursor=pointer]:
+                  - /url: "#reviews"
+              - generic [ref=e342]: à partir de 2,1 €/g
+            - generic [ref=e343]:
+              - combobox "Choisir une variation" [ref=e344]:
+                - option "1g - 4,11 €" [selected]
+                - option "4g - 15,64 €"
+                - option "10g - 34,08 €"
+                - option "20g - 55,57 €"
+                - option "50g - 116,87 €"
+                - option "100g - 212,94 €"
+              - link [ref=e345] [cursor=pointer]
+          - listitem [ref=e352]:
+            - link "❤️🔥 -25% 🔥❤️ AMNESIA FLEUR DE CBD" [ref=e353] [cursor=pointer]:
+              - /url: http://localhost:8080/produit/amnesia-haze/
+              - generic [ref=e354]: ❤️🔥 -25% 🔥❤️
+              - img "AMNESIA FLEUR DE CBD" [ref=e356]
+            - generic [ref=e357]:
+              - link "ACHAT FLEURS DE CBD AMNESIA HAZE" [ref=e358] [cursor=pointer]:
+                - /url: http://localhost:8080/produit/amnesia-haze/
+                - generic [ref=e359]: ACHAT FLEURS DE CBD
+                - heading "AMNESIA HAZE" [level=3] [ref=e360]
+              - generic [ref=e361]:
+                - link "Note 4.88 sur 5" [ref=e362] [cursor=pointer]:
+                  - /url: http://localhost:8080/produit/amnesia-haze/
+                  - generic [ref=e363]:
+                    - img "Note 4.88 sur 5"
+                - link "(25 avis clients)" [ref=e365] [cursor=pointer]:
+                  - /url: "#reviews"
+              - generic [ref=e366]: à partir de 2,9 €/g
+            - generic [ref=e367]:
+              - combobox "Choisir une variation" [ref=e368]:
+                - option "1g - 5,78 €" [selected]
+                - option "4g - 21,78 €"
+                - option "10g - 49,38 €"
+                - option "20g - 76,55 €"
+                - option "50g - 162,78 €"
+                - option "100g - 294,84 €"
+              - link [ref=e369] [cursor=pointer]
+          - listitem [ref=e376]:
+            - link "🔥 -30% 🔥 ZERO GRAVITY FLEUR DE CBD 0% THC" [ref=e377] [cursor=pointer]:
+              - /url: http://localhost:8080/produit/zero-gravity-0-thc/
+              - generic [ref=e378]: 🔥 -30% 🔥
+              - img "ZERO GRAVITY FLEUR DE CBD 0% THC" [ref=e380]
+            - generic [ref=e381]:
+              - link "ACHAT FLEURS DE CBD ZERO GRAVITY 0% THC" [ref=e382] [cursor=pointer]:
+                - /url: http://localhost:8080/produit/zero-gravity-0-thc/
+                - generic [ref=e383]: ACHAT FLEURS DE CBD
+                - heading "ZERO GRAVITY 0% THC" [level=3] [ref=e384]
+              - generic [ref=e385]:
+                - link "Note 5.00 sur 5" [ref=e386] [cursor=pointer]:
+                  - /url: http://localhost:8080/produit/zero-gravity-0-thc/
+                  - generic [ref=e387]:
+                    - img "Note 5.00 sur 5"
+                - link "(2 avis clients)" [ref=e389] [cursor=pointer]:
+                  - /url: "#reviews"
+              - generic [ref=e390]: à partir de 4,4 €/g
+            - generic [ref=e391]:
+              - combobox "Choisir une variation" [ref=e392]:
+                - option "1g - 7,54 €" [selected]
+                - option "4g - 26,11 €"
+                - option "10g - 55,28 €"
+                - option "20g - 102,24 €"
+                - option "50g - 242,55 €"
+                - option "100g - 444,68 €"
+              - link [ref=e393] [cursor=pointer]
+  - contentinfo [ref=e400]:
+    - generic [ref=e401]:
+      - generic [ref=e402]:
+        - heading "CONTACT" [level=5] [ref=e403]
+        - list [ref=e404]:
+          - listitem [ref=e405]:
+            - link "06 70 73 89 02" [ref=e406] [cursor=pointer]:
+              - /url: tel:0670738902
+              - img [ref=e407]
+              - text: 06 70 73 89 02
+          - listitem [ref=e409]:
+            - link "cbdoo@cbdoo.shop" [ref=e410] [cursor=pointer]:
+              - /url: http://localhost:8080/produit/g13-haze/
+              - img [ref=e411]
+              - text: cbdoo@cbdoo.shop
+      - generic [ref=e413]:
+        - heading "CBDOO" [level=5] [ref=e414]
+        - list [ref=e415]:
+          - listitem [ref=e416]:
+            - generic [ref=e417] [cursor=pointer]: Qui sommes-nous
+          - listitem [ref=e418]:
+            - generic [ref=e419] [cursor=pointer]: Livraison
+          - listitem [ref=e420]:
+            - generic [ref=e421] [cursor=pointer]: Nos avis
+          - listitem [ref=e422]:
+            - generic [ref=e423] [cursor=pointer]: Parrainage
+          - listitem [ref=e424]:
+            - generic [ref=e425] [cursor=pointer]: FAQ
+      - generic [ref=e426]:
+        - heading "INFORMATIONS LÉGALES" [level=5] [ref=e427]
+        - list [ref=e428]:
+          - listitem [ref=e429]:
+            - generic [ref=e430] [cursor=pointer]: Conditions Générales de Vente
+          - listitem [ref=e431]:
+            - generic [ref=e432] [cursor=pointer]: Mentions légales
+          - listitem [ref=e433]:
+            - generic [ref=e434] [cursor=pointer]: Plan du site
+      - generic [ref=e435]:
+        - generic [ref=e436]:
+          - link "Facebook" [ref=e437] [cursor=pointer]:
+            - /url: https://www.facebook.com/localhost:8080/
+            - link "Facebook" [ref=e438]
+          - link "Instagram" [ref=e441] [cursor=pointer]:
+            - /url: https://www.instagram.com/Cbdoofr/
+            - link "Instagram" [ref=e442]
+        - generic [ref=e449]:
+          - link "Youtube" [ref=e450] [cursor=pointer]:
+            - /url: https://www.youtube.com/channel/UC9onUqp-f2cIIvlT0k7RyzA/videos
+            - link "Youtube" [ref=e451]
+          - link "X" [ref=e455] [cursor=pointer]:
+            - /url: https://twitter.com/cbdoo1
+            - link "X" [ref=e456]
+        - link "Telegram" [ref=e461] [cursor=pointer]:
+          - /url: https://t.me/CBDOO_FR
+          - link "Telegram" [ref=e462]
+      - img [ref=e467]
+    - paragraph [ref=e476]:
+      - text: Nos produits ne sont pas des médicaments.
+      - text: 🔞 Vente interdite aux moins de 18 ans
+    - paragraph [ref=e477]: © Copyright 2019-2026 GoElephant sp. z o.o. - Tous droits réservés
+  - generic [ref=e479] [cursor=pointer]:
+    - generic [ref=e480]: CBDOO à votre écoute
+    - img [ref=e481]

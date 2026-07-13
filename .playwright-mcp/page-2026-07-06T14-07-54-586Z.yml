@@ -1,0 +1,279 @@
+- generic [active] [ref=f2e1]:
+  - paragraph [ref=f2e4]:
+    - strong [ref=f2e5]: 🔥🔥🔥 -20% avec le code SUMMER20 🔥🔥🔥
+    - text: (sauf accessoires)
+  - generic [ref=f2e8]:
+    - link "Icone recherche" [ref=f2e9] [cursor=pointer]
+    - textbox "Chercher" [ref=f2e10]
+    - link "Icone fermer" [ref=f2e11] [cursor=pointer]
+  - banner [ref=f2e12]:
+    - generic [ref=f2e14]:
+      - link "CBDOO - Boutique CBD en ligne" [ref=f2e16] [cursor=pointer]:
+        - /url: http://localhost:8080/
+        - img "CBDOO - Boutique CBD en ligne" [ref=f2e17]
+      - navigation [ref=f2e19]:
+        - list [ref=f2e20]:
+          - listitem [ref=f2e21]:
+            - link "BOUTIQUE CBD" [ref=f2e22] [cursor=pointer]:
+              - /url: http://localhost:8080/
+          - listitem [ref=f2e23]:
+            - link "Fleurs de CBD" [ref=f2e24] [cursor=pointer]:
+              - /url: http://localhost:8080/produits-CBD/fleurs-de-cbd/
+          - listitem [ref=f2e25]:
+            - link "RÉSINES CBD" [ref=f2e26] [cursor=pointer]:
+              - /url: http://localhost:8080/produits-CBD/resines-cbd/
+          - listitem [ref=f2e27]:
+            - link "CBD HYDROPONIQUE" [ref=f2e28] [cursor=pointer]:
+              - /url: http://localhost:8080/produits-CBD/cbd-hydroponique/
+          - listitem [ref=f2e29]:
+            - link "TRIM CBD" [ref=f2e30] [cursor=pointer]:
+              - /url: http://localhost:8080/produits-CBD/trim-cbd/
+          - listitem [ref=f2e31]:
+            - link "HUILES CBD" [ref=f2e32] [cursor=pointer]:
+              - /url: http://localhost:8080/produits-CBD/huiles-de-cbd/
+          - listitem [ref=f2e33]:
+            - link "DÉRIVÉS CBD" [ref=f2e34] [cursor=pointer]:
+              - /url: http://localhost:8080/produits-CBD/derives-cbd/
+            - list:
+              - listitem:
+                - link "10-OH-HHC":
+                  - /url: http://localhost:8080/produits-CBD/derives-cbd/10-oh-hhc/
+              - listitem:
+                - link "CBDP":
+                  - /url: http://localhost:8080/produits-CBD/derives-cbd/cbdp/
+              - listitem:
+                - link "THM":
+                  - /url: http://localhost:8080/produits-CBD/derives-cbd/thm/
+              - listitem:
+                - link "THCN":
+                  - /url: http://localhost:8080/produits-CBD/derives-cbd/thcn/
+              - listitem:
+                - link "MCPN":
+                  - /url: http://localhost:8080/produits-CBD/derives-cbd/mcpn/
+              - listitem:
+                - link "THV":
+                  - /url: http://localhost:8080/produits-CBD/derives-cbd/thv/
+          - listitem [ref=f2e35]:
+            - link "CONCENTRÉS CBD" [ref=f2e36] [cursor=pointer]:
+              - /url: http://localhost:8080/produits-CBD/concentres-cbd/
+          - listitem [ref=f2e37]:
+            - link "BOX CBD" [ref=f2e38] [cursor=pointer]:
+              - /url: http://localhost:8080/produits-CBD/box-decouverte/
+          - listitem [ref=f2e39]:
+            - link "DÉSTOCKAGE CBD" [ref=f2e40] [cursor=pointer]:
+              - /url: http://localhost:8080/produits-CBD/cbd-destockage/
+          - listitem [ref=f2e41]:
+            - link "ACCESSOIRES" [ref=f2e42] [cursor=pointer]:
+              - /url: http://localhost:8080/produits-CBD/accessoires/
+          - listitem [ref=f2e43]:
+            - link "BIEN-ÊTRE CBD" [ref=f2e44] [cursor=pointer]:
+              - /url: http://localhost:8080/produits-CBD/bien-etre-cbd/
+            - list:
+              - listitem:
+                - link "COSMÉTIQUES CBD":
+                  - /url: http://localhost:8080/produits-CBD/bien-etre-cbd/cosmetiques-cbd/
+              - listitem:
+                - link "GÉLULES CBD":
+                  - /url: http://localhost:8080/produits-CBD/bien-etre-cbd/gelules-cbd/
+              - listitem:
+                - link "NUTRITION CBD":
+                  - /url: http://localhost:8080/produits-CBD/bien-etre-cbd/nutrition-cbd/
+          - listitem [ref=f2e45]:
+            - link "Blog" [ref=f2e46] [cursor=pointer]:
+              - /url: http://localhost:8080/blog-actualite-cbd/
+      - list [ref=f2e48]:
+        - listitem [ref=f2e49]:
+          - link [ref=f2e50] [cursor=pointer]
+        - listitem [ref=f2e53]:
+          - link [ref=f2e54] [cursor=pointer]
+          - list:
+            - listitem:
+              - link "Se connecter":
+                - /url: http://localhost:8080/mon-compte/
+        - listitem [ref=f2e58]:
+          - generic [ref=f2e59]: "0"
+          - link [ref=f2e60] [cursor=pointer]
+          - list:
+            - listitem:
+              - generic:
+                - generic:
+                  - generic: 0 article
+                  - link "voir panier":
+                    - /url: http://localhost:8080/cart/
+                - paragraph: Votre panier est vide.
+  - generic [ref=f2e67]:
+    - generic [ref=f2e68]:
+      - link "Accueil 🌿" [ref=f2e69] [cursor=pointer]:
+        - /url: http://localhost:8080
+      - text: ">"
+      - link "ACCESSOIRES" [ref=f2e70] [cursor=pointer]:
+        - /url: http://localhost:8080/produits-CBD/accessoires/
+      - text: "> VAPORISATEUR PAX 3 KIT COMPLET"
+    - generic [ref=f2e71]:
+      - generic [ref=f2e73]:
+        - generic [ref=f2e75]:
+          - img "Vapo CBD pax 3 kit" [ref=f2e77]
+          - img "Vapo CBD pax3" [ref=f2e79]
+          - img "Vapo CBD pax 3 - homme" [ref=f2e81]
+        - generic [ref=f2e82]:
+          - button "Vapo CBD pax 3 kit" [ref=f2e83] [cursor=pointer]:
+            - img "Vapo CBD pax 3 kit" [ref=f2e84]
+          - button "Vapo CBD pax3" [ref=f2e85] [cursor=pointer]:
+            - img "Vapo CBD pax3" [ref=f2e86]
+          - button "Vapo CBD pax 3 - homme" [ref=f2e87] [cursor=pointer]:
+            - img "Vapo CBD pax 3 - homme" [ref=f2e88]
+      - generic [ref=f2e89]:
+        - generic [ref=f2e90]:
+          - heading "VAPORISATEUR PAX 3 KIT COMPLET" [level=1] [ref=f2e91]
+          - generic [ref=f2e92]:
+            - paragraph [ref=f2e93]: VAPORISATEUR PAX3 – Kit Complet
+            - paragraph [ref=f2e94]: La meilleure performance pour profiter de tous les terpènes présents dans vos fleurs de CBD et bénéficier des meilleurs arômes, sans inhalation toxique.
+            - paragraph
+        - generic [ref=f2e96]:
+          - img [ref=f2e98]
+          - generic [ref=f2e101]: THC
+          - emphasis [ref=f2e102]: < 0,3%
+        - paragraph [ref=f2e104]: Rupture de stock
+        - generic [ref=f2e106]:
+          - generic [ref=f2e107]:
+            - img [ref=f2e108]
+            - generic [ref=f2e111]: Paiement sécurisé
+          - generic [ref=f2e112]:
+            - img [ref=f2e113]
+            - generic [ref=f2e117]: Cadeau dans chaque colis
+        - generic [ref=f2e118]:
+          - generic [ref=f2e119]:
+            - img [ref=f2e120]
+            - generic [ref=f2e122]:
+              - generic [ref=f2e123]: Échantillons offerts
+              - generic [ref=f2e124]: Dans chaque commande
+          - generic [ref=f2e125]:
+            - img [ref=f2e126]
+            - generic [ref=f2e131]:
+              - generic [ref=f2e132]: Livraison en 1 à 2 jours ouvrés
+              - generic [ref=f2e133]: Expédiée le jour même si commande avant 14h00
+            - generic [ref=f2e134]:
+              - img "Chronopost" [ref=f2e136]
+              - img "Colissimo" [ref=f2e138]
+              - img "GLS" [ref=f2e140]
+    - generic [ref=f2e141]:
+      - generic [ref=f2e142]:
+        - generic [ref=f2e143]:
+          - generic [ref=f2e144] [cursor=pointer]: Caractéristiques
+          - generic [ref=f2e145] [cursor=pointer]: Description
+          - generic [ref=f2e146] [cursor=pointer]: Légalité
+        - generic [ref=f2e149]:
+          - generic [ref=f2e150]:
+            - generic [ref=f2e151]: 🚫
+            - text: THC
+          - generic [ref=f2e152]: < 0,3%
+      - generic [ref=f2e153]:
+        - generic [ref=f2e154]: Produits similaires
+        - generic [ref=f2e155]:
+          - link "Tube de protection TUBE DE PROTECTION PLASTIQUE" [ref=f2e156] [cursor=pointer]:
+            - /url: http://localhost:8080/produit/tube-de-protection-plastique/
+            - img "Tube de protection" [ref=f2e158]
+            - generic [ref=f2e159]: TUBE DE PROTECTION PLASTIQUE
+            - generic [ref=f2e161]:
+              - img [ref=f2e162]
+              - img [ref=f2e164]
+              - img [ref=f2e166]
+              - img [ref=f2e168]
+              - img [ref=f2e170]
+          - link "Porte-briquet cbdoo PORTE-BRIQUET CBDOO" [ref=f2e172] [cursor=pointer]:
+            - /url: http://localhost:8080/produit/porte-briquet-cbdoo/
+            - img "Porte-briquet cbdoo" [ref=f2e174]
+            - generic [ref=f2e175]: PORTE-BRIQUET CBDOO
+            - generic [ref=f2e177]:
+              - img [ref=f2e178]
+              - img [ref=f2e180]
+              - img [ref=f2e182]
+              - img [ref=f2e184]
+              - img [ref=f2e186]
+          - link "grand plateau amsterdam xxx GRAND PLATEAU AMSTERDAM XXX (1)" [ref=f2e188] [cursor=pointer]:
+            - /url: http://localhost:8080/produit/grand-plateau-amsterdam-xxx/
+            - img "grand plateau amsterdam xxx" [ref=f2e190]
+            - generic [ref=f2e191]: GRAND PLATEAU AMSTERDAM XXX
+            - generic [ref=f2e192]:
+              - generic [ref=f2e193]:
+                - img [ref=f2e194]
+                - img [ref=f2e196]
+                - img [ref=f2e198]
+                - img [ref=f2e200]
+                - img [ref=f2e202]
+              - generic [ref=f2e204]: (1)
+          - link "SPRAY ANTI THC SPRAY ANTI THC (1)" [ref=f2e205] [cursor=pointer]:
+            - /url: http://localhost:8080/produit/kleaner/
+            - img "SPRAY ANTI THC" [ref=f2e207]
+            - generic [ref=f2e208]: SPRAY ANTI THC
+            - generic [ref=f2e209]:
+              - generic [ref=f2e210]:
+                - img [ref=f2e211]
+                - img [ref=f2e213]
+                - img [ref=f2e215]
+                - img [ref=f2e217]
+                - img [ref=f2e219]
+              - generic [ref=f2e221]: (1)
+  - contentinfo [ref=f2e222]:
+    - generic [ref=f2e223]:
+      - generic [ref=f2e224]:
+        - heading "CONTACT" [level=5] [ref=f2e225]
+        - list [ref=f2e226]:
+          - listitem [ref=f2e227]:
+            - link "06 70 73 89 02" [ref=f2e228] [cursor=pointer]:
+              - /url: tel:0670738902
+              - img [ref=f2e229]
+              - text: 06 70 73 89 02
+          - listitem [ref=f2e231]:
+            - link "cbdoo@cbdoo.shop" [ref=f2e232] [cursor=pointer]:
+              - /url: http://localhost:8080/produit/vaporisateur-pax-3-plus/
+              - img [ref=f2e233]
+              - text: cbdoo@cbdoo.shop
+      - generic [ref=f2e235]:
+        - heading "CBDOO" [level=5] [ref=f2e236]
+        - list [ref=f2e237]:
+          - listitem [ref=f2e238]:
+            - generic [ref=f2e239] [cursor=pointer]: Qui sommes-nous
+          - listitem [ref=f2e240]:
+            - generic [ref=f2e241] [cursor=pointer]: Livraison
+          - listitem [ref=f2e242]:
+            - generic [ref=f2e243] [cursor=pointer]: Nos avis
+          - listitem [ref=f2e244]:
+            - generic [ref=f2e245] [cursor=pointer]: Parrainage
+          - listitem [ref=f2e246]:
+            - generic [ref=f2e247] [cursor=pointer]: FAQ
+      - generic [ref=f2e248]:
+        - heading "INFORMATIONS LÉGALES" [level=5] [ref=f2e249]
+        - list [ref=f2e250]:
+          - listitem [ref=f2e251]:
+            - generic [ref=f2e252] [cursor=pointer]: Conditions Générales de Vente
+          - listitem [ref=f2e253]:
+            - generic [ref=f2e254] [cursor=pointer]: Mentions légales
+          - listitem [ref=f2e255]:
+            - generic [ref=f2e256] [cursor=pointer]: Plan du site
+      - generic [ref=f2e257]:
+        - generic [ref=f2e258]:
+          - link "Facebook" [ref=f2e259] [cursor=pointer]:
+            - /url: https://www.facebook.com/localhost:8080/
+            - link "Facebook" [ref=f2e260]
+          - link "Instagram" [ref=f2e263] [cursor=pointer]:
+            - /url: https://www.instagram.com/Cbdoofr/
+            - link "Instagram" [ref=f2e264]
+        - generic [ref=f2e271]:
+          - link "Youtube" [ref=f2e272] [cursor=pointer]:
+            - /url: https://www.youtube.com/channel/UC9onUqp-f2cIIvlT0k7RyzA/videos
+            - link "Youtube" [ref=f2e273]
+          - link "X" [ref=f2e277] [cursor=pointer]:
+            - /url: https://twitter.com/cbdoo1
+            - link "X" [ref=f2e278]
+        - link "Telegram" [ref=f2e283] [cursor=pointer]:
+          - /url: https://t.me/CBDOO_FR
+          - link "Telegram" [ref=f2e284]
+      - img [ref=f2e289]
+    - paragraph [ref=f2e298]:
+      - text: Nos produits ne sont pas des médicaments.
+      - text: 🔞 Vente interdite aux moins de 18 ans
+    - paragraph [ref=f2e299]: © Copyright 2019-2026 GoElephant sp. z o.o. - Tous droits réservés
+  - generic [ref=f2e301] [cursor=pointer]:
+    - generic [ref=f2e302]: CBDOO à votre écoute
+    - img [ref=f2e303]

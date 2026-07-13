@@ -1,0 +1,19 @@
+[  175484ms] [LOG] JQMIGRATE: Migrate is installed, version 3.4.1 @ http://localhost:8080/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1:1
+[  175745ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&display=swap:0
+[  175746ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://cbdoo.fr/wp-content/uploads/2019/08/signal-2026-04-21-144347-300x300.jpeg:0
+[  175746ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://widgets.guaranteed-reviews.com/static/assets/img/cockade/fr.svg:0
+[  175747ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://cbdoo.fr/wp-content/uploads/2020/06/moonrock-1-300x300.jpeg:0
+[  175747ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://widgets.guaranteed-reviews.com/static/widgets.min.js:0
+[  175748ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://cdn.debugbear.com/V7MYRWU5Ag6R.js:0
+[  175748ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://www.googletagmanager.com/gtm.js?id=GTM-K5K244X:0
+[  175748ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://www.clarity.ms/tag/wt0qqg5zud?ref=wordpress:0
+[  175748ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://www.clarity.ms/tag/wt0qqg5zud:0
+[  175838ms] [LOG] CBDOO Gifts init @ http://localhost:8080/wp-content/plugins/cbdoo-gifts/assets/js/main.min.js?ver=2.1:0
+[  175838ms] [LOG] Modal init @ http://localhost:8080/wp-content/themes/cbdoo/assets/js/main.bundle.min.js?ver=3.0.5:0
+[  175839ms] [LOG] MiniCart init @ http://localhost:8080/wp-content/themes/cbdoo/assets/js/main.bundle.min.js?ver=3.0.5:4
+[  175840ms] [LOG] Banner init @ http://localhost:8080/wp-content/themes/cbdoo/assets/js/main.bundle.min.js?ver=3.0.5:0
+[  175840ms] [LOG] links [span.obflink, span.obflink, span.obflink, span.obflink, span.obflink, span.obflink, span.obflink, span.obflink, span.obflink] @ http://localhost:8080/wp-content/themes/cbdoo/assets/js/main.bundle.min.js?ver=3.0.5:0
+[  175840ms] [LOG] MobileMenu init @ http://localhost:8080/wp-content/themes/cbdoo/assets/js/main.bundle.min.js?ver=3.0.5:4
+[  175841ms] [LOG] searchbar init @ http://localhost:8080/wp-content/themes/cbdoo/assets/js/main.bundle.min.js?ver=3.0.5:4
+[  175841ms] [LOG] SearchBar initOpen: {searchBar: div#search-bar.fixed.left-0.z-[10000].w-full.h-[182px].flex.justify-center.items-center.gap-default…, headerIconsCount: 2} @ http://localhost:8080/wp-content/themes/cbdoo/assets/js/main.bundle.min.js?ver=3.0.5:4
+[  175842ms] [LOG] Homepage init @ http://localhost:8080/wp-content/themes/cbdoo/assets/js/main.bundle.min.js?ver=3.0.5:4
