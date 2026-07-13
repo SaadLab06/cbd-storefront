@@ -69,3 +69,15 @@ excalidraw.log
 # ---- per-repo ----
 _extracted/
 local/
+
+# ---- tooling/editor (finalize) ----
+.claude/
+.playwright-mcp/
+.impeccable/
+.cursor/
+.idea/
+.vscode/
+.obsidian/
+.claude/settings.local.json
+_extracted/
+local/
